@@ -2,6 +2,11 @@
 
 #title[Änderungsprotokoll]
 
+= v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
+
+- Die Kacheln Bildschirmaufnahme und Farbwähler in den Schnelleinstellungen wurden mit Screen Capture v0.5.0 korrigiert.
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[Versionshinweise]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - *Timer*: Countdowns, Wecker und eine Stoppuhr, mit einer Zeit-Pill und einem Panel sowie einem Timer, der auf dem Desktop angeheftet werden kann.
@@ -10,7 +15,7 @@
 - *Zeit und Datum*: Die Uhr verwendet die gemeinsamen Zeit- und Datumsformate von Remy'a.
 - *KI-Kontingent*: Es gibt keine Begrenzung mehr auf drei angeheftete Anbieter. Ist keiner angeheftet, zeigt die Leiste jeden verfolgten Anbieter. Die kompakte Pill zeigt die Reset-Zeit des engsten Fensters, wenn das Kontingent niedrig ist.
 - *Ressourcen*: Der GPU-Auslastungsverlauf bleibt gefüllt, während die Ressourcenkarte geschlossen ist. Sichtbare Widgets aktualisieren sich selbst, und Systemwerte werden nur gemessen, wenn etwas auf dem Bildschirm sie braucht.
-- Erfordert Core `v0.4.0`. #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.4.0")[Versionshinweise]
+- Erfordert Core `v0.4.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.0")[Versionshinweise]
 
 = v0.3.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -22,12 +27,12 @@
 - *OSD & Abdunklung*: Ziehen mit der Maus für die Regler der Lautstärke- und Helligkeits-Pop-ups hinzugefügt und Software-Abdunklung auf den jeweiligen Bildschirm begrenzt.
 - *Schnelleinstellungen & Tastatur*: Dunkelmodus, Flugmodus, Energiesparmodus, Mikrofonstummschaltung und die Zwischenablage-Werkzeuge von #link("/docs/launcher")[Launcher] zu den Schnelleinstellungen sowie die Launcher-Schaltflächen *Zeichen* und *Zwischenablage* zur Bildschirmtastatur hinzugefügt.
 - *Inkompatible Änderung*: Die Einstellung `remya-bar.tasks` wurde durch `remya-bar.tasks-clock` ersetzt, da Aufgaben in die Uhr-Karte gewandert sind.
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.3.0")[Versionshinweise]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.3.0")[Versionshinweise]
 
 = v0.2.1 #release-date("2026-11-18") #badge("beta", "Beta")
 
 - Lautstärke-, Stummschaltungs- und Helligkeits-Pop-ups werden nun auch angezeigt, wenn eine App im Vollbild läuft.
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.1")[Versionshinweise]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.1")[Versionshinweise]
 
 = v0.2.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -35,14 +40,14 @@
 - Gemeinsames Material-Design und Profilbild, angewendet noch bevor das Einstellungsfenster geöffnet wird.
 - Leisten, Panels und Einstellungen laufen nun gemeinsam als eine App, und Systemwert-Diagramme behalten ihren Verlauf beim Neuaufbau der Leiste.
 - Bessere Wiederherstellung beim erneuten Verbinden eines Displays.
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.0")[Versionshinweise]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.0")[Versionshinweise]
 
 = v0.1.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Erste Beta, jetzt auf Remy'a Core `v0.1.0` aufgebaut, mit eigenständigem Einstellungsfenster und Pop-ups, die auch auf Systemereignisse reagieren.
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0")[Versionshinweise]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0")[Versionshinweise]
 
 = Entwicklungsvorschauen
 
-- *`v0.1.0-dev.20261111.0` (2026-11-11)*: Benachrichtigungsverlauf über Neustarts hinweg gespeichert, Element und Panel für KI-Nutzung sowie Wiederherstellung nach Display-Trennung oder Ruhezustand. (#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[Versionshinweise])
-- *`v0.1.0-dev.20261109.0` (2026-11-09)*: erste Vorschau mit einer Leiste auf jedem Monitor, Arbeitsbereichen, Medien, Tray, Uhr, Systemwerten, Akku, NVIDIA-GPU-Werten und Schnelleinstellungen. (#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[Versionshinweise])
+- *`v0.1.0-dev.20261111.0` (2026-11-11)*: Benachrichtigungsverlauf über Neustarts hinweg gespeichert, Element und Panel für KI-Nutzung sowie Wiederherstellung nach Display-Trennung oder Ruhezustand. (#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[Versionshinweise])
+- *`v0.1.0-dev.20261109.0` (2026-11-09)*: erste Vorschau mit einer Leiste auf jedem Monitor, Arbeitsbereichen, Medien, Tray, Uhr, Systemwerten, Akku, NVIDIA-GPU-Werten und Schnelleinstellungen. (#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[Versionshinweise])

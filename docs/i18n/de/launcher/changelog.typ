@@ -10,13 +10,13 @@
 - Symbole teilen den erzeugten Emoji-Katalog und dessen Suche.
 - Das Kopieren eines Zeichens oder eines Taschenrechner-Ergebnisses schließt Launcher, wenn der Zwischenablagedienst die Kopie speichert.
 - Erfordert Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[Versionshinweise auf GitHub]
 
 = v0.1.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - Im residenten Modus geht die erste #kbd("Esc"), #kbd("Enter") oder andere Taste nach dem erneuten Öffnen von Launcher nicht mehr verloren.
 - Weiterhin gebaut auf Basis von Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.1")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.1")[Versionshinweise auf GitHub]
 
 = v0.1.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -27,7 +27,7 @@
 - Abgestimmte Bereichs-Tastenkürzel und Navigation (#kbd("Ctrl") + #kbd("1") für Alle, #kbd("Ctrl") + #kbd("2") für Apps, #kbd("Ctrl") + #kbd("8") für Zeichen; #kbd("Right") für Dateipfad- und URL-Vervollständigung; #kbd("Tab") zum Wechseln von Web-Suchmaschinen).
 - Dauerhafte Favicons im Web-Verlauf über Sitzungen hinweg.
 - Vereinheitlichte Auswahlsteuerelemente in Material Design 3 Expressive in den Datei- und Web-Einstellungen.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0")[Versionshinweise auf GitHub]
 
 = v0.1.0-dev.20261118.0 #release-date("2026-11-18") #badge("dev", "Dev")
 
@@ -36,4 +36,4 @@
 - Dateien: Suche nach Name und Inhalt, Vorschauen und Aktionen.
 - Web: optionale Browserprofile und Suchmaschinen-Schlüsselwörter.
 - Taschenrechner, Offline-Emoji-18 & Symbole sowie Zwischenablageverlauf.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Versionshinweise auf GitHub]

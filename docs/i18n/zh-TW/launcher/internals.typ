@@ -55,4 +55,4 @@
 
 Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell。採用 PolyForm Noncommercial 1.0.0 授權條款。
 
-原始碼：#link("https://github.com/remyhuang03/remya-launcher")[remyhuang03/remya-launcher]。
+原始碼：#link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher]。

@@ -12,7 +12,7 @@
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Screen Capture，並在 Hyprland 中為截圖、錄影與取色器設定快捷鍵。",
-      "sourceHash": "44b0bfd950c12d68"
+      "sourceHash": "238d2f1e9e490f79"
     },
     "screenshots": {
       "title": "截圖與編輯",
@@ -37,7 +37,7 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Screen Capture 各個版本的變更紀錄。",
-      "sourceHash": "38049ddf2a98a9d3"
+      "sourceHash": "d3cb44fe74c44424"
     },
     "whats-next": {
       "title": "後續規劃",
@@ -52,7 +52,7 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "偏好設定儲存方式、相依套件、背景服務與技術架構。",
-      "sourceHash": "544ae819f6384de3"
+      "sourceHash": "12c61eea6409b020"
     }
   }
 }

@@ -18,7 +18,7 @@ Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。請先安裝�
     #raw("sudo pacman -S grim wl-clipboard gtk-layer-shell wayland wayland-protocols inter-font fontconfig\nsudo pacman -S gpu-screen-recorder ffmpeg mpv libepoxy", block: true, lang: "fish")
   ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
     #archive-install("screen-capture")
     請確認您的發行版已安裝 `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font` 與 `fontconfig`；若要使用螢幕錄影與影片剪輯功能，還需安裝 `gpu-screen-recorder`、`ffmpeg`、`mpv` 與 `libepoxy`。
   ]),

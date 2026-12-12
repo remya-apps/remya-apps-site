@@ -36,5 +36,5 @@ Para paneles integrados verificados que siguen siendo visibles con brillo sin pr
 - *Instalaciones desde fuente* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, con una regla polkit por usuario.
 
 #note[
-  Core no realiza ninguna migración automática desde el paquete todo-en-uno de Settings anterior a la separación. Consulta #link("https://github.com/remyhuang03/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para conocer las rutas exactas de los archivos.
+  Core no realiza ninguna migración automática desde el paquete todo-en-uno de Settings anterior a la separación. Consulta #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para conocer las rutas exactas de los archivos.
 ]

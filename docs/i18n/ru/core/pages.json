@@ -12,12 +12,12 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Core из AUR или архива релиза перед любым другим приложением Remy'a.",
-      "sourceHash": "b1279f4c97862568"
+      "sourceHash": "eccfb28855d48935"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Core.",
-      "sourceHash": "11bcaba69b19eabb"
+      "sourceHash": "9d04a65118647254"
     },
     "architecture": {
       "title": "Архитектура",
@@ -37,7 +37,7 @@
     "dbus-and-files": {
       "title": "D-Bus и файлы",
       "description": "Куда Core устанавливает файлы, какие сервисы регистрирует и какие файлы Hyprland записывает.",
-      "sourceHash": "501752d34c8e6354"
+      "sourceHash": "87e01bf77cc4f21c"
     }
   }
 }

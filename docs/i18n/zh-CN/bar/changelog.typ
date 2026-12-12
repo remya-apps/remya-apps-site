@@ -2,6 +2,11 @@
 
 #title[更新日志]
 
+= v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
+
+- 修复了快捷设置中的录屏与取色器入口，以配合 Screen Capture v0.5.0。
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[发布说明]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - *计时器*：倒计时、闹钟与秒表，带有时间胶囊与面板，并可将一个计时器固定到桌面。
@@ -10,7 +15,7 @@
 - *时间与日期*：时钟使用共享的 Remy'a 时间与日期格式。
 - *AI 额度*：不再限制最多固定三个服务商。未固定任何服务商时，状态栏会显示每一个已追踪的服务商。额度偏低时，紧凑胶囊会显示最紧迫时间窗口的重置时间。
 - *资源*：资源卡片关闭期间，GPU 利用率历史仍保持填充。可见的小组件会自行更新，系统指标仅在屏幕上有内容需要时才采样。
-- 需要 Core `v0.4.0`。#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.4.0")[发布说明]
+- 需要 Core `v0.4.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.0")[发布说明]
 
 = v0.3.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -22,12 +27,12 @@
 - *OSD 与调暗*：支持通过鼠标拖拽音量和亮度浮层滑块，并将软件调暗限定在所选输出显示器上。
 - *快捷设置与键盘*：在快捷设置中新增深色模式、飞行模式、省电模式、麦克风静音与 #link("/docs/launcher")[Launcher] 剪贴板工具，并在屏幕键盘上增加了 Launcher 的 *字符* 与 *剪贴板* 按钮。
 - *破坏性变更*：随着任务模块迁入时钟卡片，使用 `remya-bar.tasks-clock` 偏好设置替代了原有的 `remya-bar.tasks`。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.3.0")[发布说明]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.3.0")[发布说明]
 
 = v0.2.1 #release-date("2026-11-18") #badge("beta", "Beta")
 
 - 音量、静音与亮度浮层现可在应用全屏时正常显示。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.1")[发布说明]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.1")[发布说明]
 
 = v0.2.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -35,14 +40,14 @@
 - 共享 Material 主题与个人头像，会在设置窗口打开前预先生效。
 - 状态栏、面板与设置现作为同一个应用协同运行，状态栏重建时系统状态图表会保留历史数据。
 - 提升了显示器重新连接后的恢复稳定性。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.0")[发布说明]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.0")[发布说明]
 
 = v0.1.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - 首个 Beta 版本，现基于 Remy'a Core `v0.1.0` 构建，配备独立设置窗口以及可响应系统事件的弹出浮层。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0")[发布说明]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0")[发布说明]
 
 = 开发预览版
 
-- *`v0.1.0-dev.20261111.0`（2026-11-11）*：重启后保留的通知历史、AI 用量项目与面板，以及显示器断开或电脑休眠唤醒后的恢复能力。（#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[发布说明]）
-- *`v0.1.0-dev.20261109.0`（2026-11-09）*：首个开发预览版，包含每台显示器上的状态栏、工作区、媒体、托盘、时钟、系统状态、电池、NVIDIA GPU 状态以及快捷设置。（#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[发布说明]）
+- *`v0.1.0-dev.20261111.0`（2026-11-11）*：重启后保留的通知历史、AI 用量项目与面板，以及显示器断开或电脑休眠唤醒后的恢复能力。（#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[发布说明]）
+- *`v0.1.0-dev.20261109.0`（2026-11-09）*：首个开发预览版，包含每台显示器上的状态栏、工作区、媒体、托盘、时钟、系统状态、电池、NVIDIA GPU 状态以及快捷设置。（#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[发布说明]）

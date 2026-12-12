@@ -10,13 +10,13 @@
 - Символы используют сгенерированный каталог эмодзи и его поиск.
 - Копирование символа или ответа калькулятора закрывает Launcher, когда служба буфера обмена сохраняет копию.
 - Требуется Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[Примечания к релизу на GitHub]
 
 = v0.1.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - В резидентном режиме первое нажатие #kbd("Esc"), #kbd("Enter") или другой клавиши после повторного открытия Launcher больше не теряется.
 - По-прежнему собран на базе Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.1")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.1")[Примечания к релизу на GitHub]
 
 = v0.1.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -27,7 +27,7 @@
 - Унифицированные горячие клавиши областей и навигация (#kbd("Ctrl") + #kbd("1") для «Все», #kbd("Ctrl") + #kbd("2") для «Приложения», #kbd("Ctrl") + #kbd("8") для «Символы»; #kbd("Right") для автодополнения пути к файлу и URL; #kbd("Tab") для переключения поисковых систем в разделе Веб).
 - Сохранение фавиконок веб-истории между сессиями.
 - Унифицированные элементы выбора Material Design 3 Expressive в настройках Файлов и Веба.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0")[Примечания к релизу на GitHub]
 
 = v0.1.0-dev.20261118.0 #release-date("2026-11-18") #badge("dev", "Dev")
 
@@ -36,4 +36,4 @@
 - Файлы: поиск по имени и содержимому, предпросмотр и действия.
 - Веб: опциональные профили браузеров и ключевые слова поисковых систем.
 - Калькулятор, офлайн-база Emoji 18 и символов, а также история буфера обмена.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Примечания к релизу на GitHub]

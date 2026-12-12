@@ -36,5 +36,5 @@ Core записывает только перечисленные ниже до�
 - *Установка из исходников* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update` с правилом polkit для конкретного пользователя.
 
 #note[
-  Core не выполняет автоматической миграции со старого единого пакета Settings до разделения. Точные пути к файлам см. в #link("https://github.com/remyhuang03/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
+  Core не выполняет автоматической миграции со старого единого пакета Settings до разделения. Точные пути к файлам см. в #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
 ]

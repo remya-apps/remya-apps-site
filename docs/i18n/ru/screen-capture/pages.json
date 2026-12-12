@@ -12,7 +12,7 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Screen Capture и назначьте клавиши для скриншотов, записи и пипетки цвета в Hyprland.",
-      "sourceHash": "44b0bfd950c12d68"
+      "sourceHash": "238d2f1e9e490f79"
     },
     "screenshots": {
       "title": "Скриншоты и редактирование",
@@ -37,7 +37,7 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Screen Capture.",
-      "sourceHash": "38049ddf2a98a9d3"
+      "sourceHash": "d3cb44fe74c44424"
     },
     "whats-next": {
       "title": "Что дальше",
@@ -52,7 +52,7 @@
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Хранение параметров, зависимости, фоновый сервис и стек технологий.",
-      "sourceHash": "544ae819f6384de3"
+      "sourceHash": "12c61eea6409b020"
     }
   }
 }

@@ -12,7 +12,7 @@
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Bar, richte den Autostart ein und konfiguriere Hyprland-Tastenkombinationen.",
-      "sourceHash": "f33dac0cef75f055"
+      "sourceHash": "7a0d5fcc6cc30ba9"
     },
     "using-bar": {
       "title": "Bar verwenden",
@@ -27,7 +27,7 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Bar-Release geändert hat.",
-      "sourceHash": "2b53858fbb06ac6d"
+      "sourceHash": "eb1dc34271f58ed7"
     },
     "cli": {
       "title": "Befehlszeile",

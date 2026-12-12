@@ -2,6 +2,11 @@
 
 #title[変更履歴]
 
+= v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
+
+- Screen Capture v0.5.0 に合わせて、クイック設定の画面録画タイルとカラーピッカータイルを修正しました。
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[リリースノート]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - *タイマー*: カウントダウン、アラーム、ストップウォッチ。Time ピルとパネル、デスクトップにピン留めできるタイマーを備えます。
@@ -10,7 +15,7 @@
 - *時刻と日付*: 時計は共有の Remy'a 時刻・日付形式を使います。
 - *AI 使用量*: ピン留めは 3 プロバイダーまで、という制限はなくなりました。何もピン留めしていない場合、バーは追跡中のすべてのプロバイダーを表示します。残量が少ないとき、コンパクトピルは最も厳しいウィンドウのリセット時刻を表示します。
 - *リソース*: Resources カードを閉じている間も、GPU 使用率の履歴は塗りつぶされたままです。表示中のウィジェットはそれぞれ更新し、画面上の何かが必要とするときだけシステム指標をサンプリングします。
-- Core `v0.4.0` が必要です。#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.4.0")[リリースノート]
+- Core `v0.4.0` が必要です。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.0")[リリースノート]
 
 = v0.3.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -22,12 +27,12 @@
 - *OSD と減光*: 音量・輝度ポップアップスライダーのマウスドラッグを追加し、ソフトウェア減光を選択された出力に限定しました。
 - *クイック設定とキーボード*: クイック設定にダークモード、機内モード、省電力モード、マイクミュート、#link("/docs/launcher")[Launcher] クリップボードツールを追加し、オンスクリーンキーボードに Launcher の *Characters* と *Clipboard* ボタンを追加しました。
 - *破壊的変更*: Tasks が時計カード内に移動したことに伴い、`remya-bar.tasks` 設定を `remya-bar.tasks-clock` に置き換えました。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.3.0")[リリースノート]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.3.0")[リリースノート]
 
 = v0.2.1 #release-date("2026-11-18") #badge("beta", "Beta")
 
 - アプリがフルスクリーン表示中でも、音量、ミュート、輝度のポップアップが表示されるようになりました。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.1")[リリースノート]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.1")[リリースノート]
 
 = v0.2.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -35,14 +40,14 @@
 - 共有 Material テーマとプロフィール画像が、設定ウィンドウを開く前に適用されるようになりました。
 - バー、パネル、設定が 1 つのアプリとして動作するようになり、バーが再構築されてもシステム統計グラフの履歴が保持されます。
 - ディスプレイ再接続時の復帰処理を改善しました。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.2.0")[リリースノート]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.2.0")[リリースノート]
 
 = v0.1.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Remy'a Core `v0.1.0` 上に構築された初のベータ版。スタンドアロン設定ウィンドウと、システムイベントにも反応するポップアップを備えています。
-- #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0")[リリースノート]
+- #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0")[リリースノート]
 
 = 開発プレビュー
 
-- *`v0.1.0-dev.20261111.0` (2026-11-11)*: 再起動をまたいで保持される通知履歴、AI 使用量項目とパネル、ディスプレイ切断やコンピューターのスリープからの復帰処理。（#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[リリースノート]）
-- *`v0.1.0-dev.20261109.0` (2026-11-09)*: 各モニター上のバー、ワークスペース、メディア、トレイ、時計、システム統計、バッテリー、NVIDIA GPU 統計、クイック設定を備えた初のプレビュー。（#link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[リリースノート]）
+- *`v0.1.0-dev.20261111.0` (2026-11-11)*: 再起動をまたいで保持される通知履歴、AI 使用量項目とパネル、ディスプレイ切断やコンピューターのスリープからの復帰処理。（#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261111.0")[リリースノート]）
+- *`v0.1.0-dev.20261109.0` (2026-11-09)*: 各モニター上のバー、ワークスペース、メディア、トレイ、時計、システム統計、バッテリー、NVIDIA GPU 統計、クイック設定を備えた初のプレビュー。（#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.1.0-dev.20261109.0")[リリースノート]）

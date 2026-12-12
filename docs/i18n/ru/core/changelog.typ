@@ -10,7 +10,7 @@
 - USB-ключи безопасности: список и удаление обнаруживаемых passkey. Сессии киоска с одним приложением, с вложенным предпросмотром и опциональной сессией входа.
 - Экспорт и восстановление общей темы Material, а также общие предпросмотры файлов и текста для приложений Remy'a.
 - Фоновый сервис использует меньше памяти после reload.
-- #link("https://github.com/remyhuang03/remya-core/releases/tag/v0.4.0")[Примечания к релизу]
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.4.0")[Примечания к релизу]
 
 = v0.3.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -18,7 +18,7 @@
 - Изоляция затемнения дисплеев по отдельным выводам через `hyprsunset` и опциональная переменная окружения `REMYA_BACKLIGHT_RAW_ONE` для панелей, проверенных при сырой подсветке `1`.
 - Единые элементы выбора MD3E (`SettingsSegmentedButton` и `SettingChoice`) в `remya_ui`.
 - Оболочки разработки NixOS (`shell.nix`, `nix/flutter-shell.nix`) и руководство по отладке.
-- #link("https://github.com/remyhuang03/remya-core/releases/tag/v0.3.0")[Примечания к релизу]
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.3.0")[Примечания к релизу]
 
 = v0.2.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -26,9 +26,9 @@
 - Выбор дисплея, к которому относится сенсорный экран.
 - Отображение статуса шифрования каждого дискового тома (только чтение).
 - Повышенная надёжность: таймауты ожидания учётных данных и автоматическое переподключение приложений к живым обновлениям.
-- #link("https://github.com/remyhuang03/remya-core/releases/tag/v0.2.0")[Примечания к релизу]
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.2.0")[Примечания к релизу]
 
 = v0.1.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Первая самостоятельная бета, выделенная из Settings: фоновый сервис, инструмент командной строки `remya`, хранилище параметров приложений, аккуратная работа с системными настройками и опциональный системный обновитель.
-- #link("https://github.com/remyhuang03/remya-core/releases/tag/v0.1.0")[Примечания к релизу]
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.1.0")[Примечания к релизу]

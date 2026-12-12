@@ -36,5 +36,5 @@ Core 仅会写入 `$XDG_CONFIG_HOME/hypr/` 下以下明确记录的文件，并�
 - *源码安装*（`sudo python tool/install_system_updater.py`）：`/usr/local/libexec/remya-core-update`，附带按用户生效的 polkit 规则。
 
 #note[
-  Core 不会从拆分前的一体化 Settings 包自动迁移配置。准确的文件路径请参阅 #link("https://github.com/remyhuang03/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[迁移现有配置]。
+  Core 不会从拆分前的一体化 Settings 包自动迁移配置。准确的文件路径请参阅 #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[迁移现有配置]。
 ]

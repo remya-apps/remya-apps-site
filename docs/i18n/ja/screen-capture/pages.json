@@ -12,7 +12,7 @@
     "install": {
       "title": "インストールと更新",
       "description": "Screen Capture をインストールし、スクリーンショット、録画、カラーピッカーを Hyprland のキーに割り当てる方法。",
-      "sourceHash": "44b0bfd950c12d68"
+      "sourceHash": "238d2f1e9e490f79"
     },
     "screenshots": {
       "title": "スクリーンショットと編集",
@@ -37,7 +37,7 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Screen Capture の各リリースにおける変更点。",
-      "sourceHash": "38049ddf2a98a9d3"
+      "sourceHash": "d3cb44fe74c44424"
     },
     "whats-next": {
       "title": "今後の予定",
@@ -52,7 +52,7 @@
     "internals": {
       "title": "設定と内部構造",
       "description": "設定の保存場所、依存関係、バックグラウンドサービス、技術スタック。",
-      "sourceHash": "544ae819f6384de3"
+      "sourceHash": "12c61eea6409b020"
     }
   }
 }

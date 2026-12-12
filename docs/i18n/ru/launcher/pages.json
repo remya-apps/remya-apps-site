@@ -12,7 +12,7 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Launcher, включите фоновые службы и настройте горячие клавиши Hyprland.",
-      "sourceHash": "e3952f9fa388b37c"
+      "sourceHash": "ca80c87acfdcfd07"
     },
     "search": {
       "title": "Поиск и запуск",
@@ -42,7 +42,7 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Launcher.",
-      "sourceHash": "0ce232e0cb597c44"
+      "sourceHash": "b05d86760d155417"
     },
     "whats-next": {
       "title": "Что дальше",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Фоновые сервисы, хранение буфера обмена, зависимости и стек технологий.",
-      "sourceHash": "aa74f33e39090d60"
+      "sourceHash": "b79dc9056c0965bd"
     }
   }
 }

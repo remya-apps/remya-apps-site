@@ -12,7 +12,7 @@
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Bar、設定開機自動啟動，並配置 Hyprland 快捷鍵。",
-      "sourceHash": "f33dac0cef75f055"
+      "sourceHash": "7a0d5fcc6cc30ba9"
     },
     "using-bar": {
       "title": "使用 Bar",
@@ -27,7 +27,7 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Bar 各個版本的變更紀錄。",
-      "sourceHash": "2b53858fbb06ac6d"
+      "sourceHash": "eb1dc34271f58ed7"
     },
     "cli": {
       "title": "命令列",

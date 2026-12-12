@@ -100,4 +100,4 @@ GUI публикует список, когда ответили все исто
 
 Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell. Лицензия: PolyForm Noncommercial 1.0.0.
 
-Исходный код: #link("https://github.com/remyhuang03/remya-launcher")[remyhuang03/remya-launcher].
+Исходный код: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher].

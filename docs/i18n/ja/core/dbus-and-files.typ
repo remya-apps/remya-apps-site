@@ -36,5 +36,5 @@ Core は `$XDG_CONFIG_HOME/hypr/` 配下の次の文書化されたファイル�
 - *ソースインストール*（`sudo python tool/install_system_updater.py`）: `/usr/local/libexec/remya-core-update`、ユーザーごとの polkit ルール付き。
 
 #note[
-  Core は、分割前のオールインワン Settings パッケージからの自動移行を行いません。正確なファイルパスについては #link("https://github.com/remyhuang03/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] を参照してください。
+  Core は、分割前のオールインワン Settings パッケージからの自動移行を行いません。正確なファイルパスについては #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] を参照してください。
 ]

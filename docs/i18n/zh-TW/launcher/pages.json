@@ -12,7 +12,7 @@
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Launcher、啟用背景輔助服務，並設定 Hyprland 快捷鍵。",
-      "sourceHash": "e3952f9fa388b37c"
+      "sourceHash": "ca80c87acfdcfd07"
     },
     "search": {
       "title": "搜尋與啟動",
@@ -37,12 +37,12 @@
     "settings": {
       "title": "設定",
       "description": "調整剪貼簿、Emoji、檔案搜尋、網頁搜尋與主題選項。",
-      "sourceHash": "63274f5e993f4e44"
+      "sourceHash": "7910d7b514a0a967"
     },
     "changelog": {
       "title": "更新日誌",
       "description": "Launcher 各個版本的變更紀錄。",
-      "sourceHash": "0ce232e0cb597c44"
+      "sourceHash": "b05d86760d155417"
     },
     "whats-next": {
       "title": "後續規劃",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "背景服務、剪貼簿儲存方式、相依套件與技術架構。",
-      "sourceHash": "aa74f33e39090d60"
+      "sourceHash": "b79dc9056c0965bd"
     }
   }
 }

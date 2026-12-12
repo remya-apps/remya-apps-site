@@ -12,7 +12,7 @@
     "install": {
       "title": "インストールと更新",
       "description": "Bar をインストールし、自動起動と Hyprland のキーバインドを設定する方法。",
-      "sourceHash": "f33dac0cef75f055"
+      "sourceHash": "7a0d5fcc6cc30ba9"
     },
     "using-bar": {
       "title": "Bar の使い方",
@@ -27,7 +27,7 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Bar の各リリースにおける変更点。",
-      "sourceHash": "2b53858fbb06ac6d"
+      "sourceHash": "eb1dc34271f58ed7"
     },
     "cli": {
       "title": "コマンドライン",

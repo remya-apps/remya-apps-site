@@ -12,7 +12,7 @@
     "install": {
       "title": "安装与更新",
       "description": "安装 Launcher、启用后台辅助服务并配置 Hyprland 快捷键绑定。",
-      "sourceHash": "e3952f9fa388b37c"
+      "sourceHash": "ca80c87acfdcfd07"
     },
     "search": {
       "title": "搜索与启动",
@@ -37,12 +37,12 @@
     "settings": {
       "title": "设置",
       "description": "调整剪贴板、表情、文件搜索、网页与主题选项。",
-      "sourceHash": "63274f5e993f4e44"
+      "sourceHash": "7910d7b514a0a967"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Launcher 各版本的更新内容。",
-      "sourceHash": "0ce232e0cb597c44"
+      "sourceHash": "b05d86760d155417"
     },
     "whats-next": {
       "title": "后续计划",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "后台服务、剪贴板存储、系统依赖以及技术栈。",
-      "sourceHash": "aa74f33e39090d60"
+      "sourceHash": "b79dc9056c0965bd"
     }
   }
 }

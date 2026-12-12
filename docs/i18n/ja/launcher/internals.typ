@@ -100,4 +100,4 @@ GUI はすべてのソースが応答した時点、または Apps の準備が�
 
 Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell。PolyForm Noncommercial 1.0.0 ライセンス。
 
-ソース: #link("https://github.com/remyhuang03/remya-launcher")[remyhuang03/remya-launcher]。
+ソース: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher]。

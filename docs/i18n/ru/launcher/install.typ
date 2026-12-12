@@ -18,7 +18,7 @@
     #raw("sudo pacman -S gtk-layer-shell inter-font ripgrep wl-clipboard", block: true, lang: "fish")
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core `v0.4.0`, затем скачайте `remya_launcher-0.2.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] и выполните:
+    Сначала установите Core `v0.4.0`, затем скачайте `remya_launcher-0.2.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] и выполните:
     #archive-install("launcher")
     Убедитесь, что в вашей системе установлены `gtk-layer-shell` и `inter-font`, а также `ripgrep` и `wl-clipboard`, если вам нужны поиск по содержимому файлов и *Копировать файл*.
   ]),

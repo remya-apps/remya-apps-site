@@ -12,7 +12,7 @@
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Bar, configura el inicio automático y establece los atajos de teclado en Hyprland.",
-      "sourceHash": "f33dac0cef75f055"
+      "sourceHash": "7a0d5fcc6cc30ba9"
     },
     "using-bar": {
       "title": "Usar Bar",
@@ -27,7 +27,7 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Bar.",
-      "sourceHash": "2b53858fbb06ac6d"
+      "sourceHash": "eb1dc34271f58ed7"
     },
     "cli": {
       "title": "Línea de comandos",

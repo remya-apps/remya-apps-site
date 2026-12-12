@@ -12,7 +12,7 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Bar, настройте автозапуск и задайте горячие клавиши Hyprland.",
-      "sourceHash": "f33dac0cef75f055"
+      "sourceHash": "7a0d5fcc6cc30ba9"
     },
     "using-bar": {
       "title": "Использование Bar",
@@ -27,7 +27,7 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Bar.",
-      "sourceHash": "2b53858fbb06ac6d"
+      "sourceHash": "eb1dc34271f58ed7"
     },
     "cli": {
       "title": "Командная строка",

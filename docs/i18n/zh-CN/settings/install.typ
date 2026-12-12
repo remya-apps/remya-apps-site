@@ -13,7 +13,7 @@ Settings 需要 #link("/docs/core")[Remy'a Core `v0.4.0`]。请先安装或更�
     #raw("paru -S remya-core-bin remya-settings-git", block: true, lang: "fish")
   ]),
   tab("其他 Linux（发布归档包）", [
-    请先安装 Core `v0.4.0`，然后从 #link("https://github.com/remyhuang03/remya-settings/releases/tag/v0.1.0-dev.20261204.0")[GitHub Releases] 下载 `remya_settings-0.1.0-dev.20261204.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行：
+    请先安装 Core `v0.4.0`，然后从 #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261204.0")[GitHub Releases] 下载 `remya_settings-0.1.0-dev.20261204.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行：
     #archive-install("settings")
   ]),
 )

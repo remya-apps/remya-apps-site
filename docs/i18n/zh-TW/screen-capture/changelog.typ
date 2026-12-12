@@ -10,7 +10,7 @@
 - *破壞性變更*：擷取動作改為子指令。`remya_screen_capture --record` 現在是 `remya_screen_capture record`，`remya_screen_capture --color-picker` 現在是 `remya_screen_capture color`。請更新指令碼與 Hyprland 快捷鍵。`--settings [page]` 與 `--background` 維持不變。新指令：`window`、`text`、`qr` 與 `screen`（`region` 仍是預設）。
 - 關閉擷取時會釋放其覆蓋層表面。
 - 需要 Remy'a Core `v0.4.0`。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub 版本說明]
 
 = v0.4.2 #release-date("2026-11-28") #badge("beta", "Beta")
 
@@ -19,13 +19,13 @@
 - 原生視窗變更會等到 GTK 繪製完成。
 - 擷取後端啟動失敗後，截圖快捷鍵可以重試。
 - 需要 Remy'a Core `v0.3.0`。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.2")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.2")[GitHub 版本說明]
 
 = v0.4.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - 在常駐模式下，截圖快捷鍵可能顯示上一張截圖的選取範圍與動作按鈕。
 - 需要 Remy'a Core `v0.3.0`。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.1")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.1")[GitHub 版本說明]
 
 = v0.4.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -34,7 +34,7 @@
 - 更清晰的多螢幕輸出預覽、獨立的取色器模式，以及限制在起始顯示器內的區域拖曳操作。
 - 區域選取模式下放大鏡旁顯示操作提示、覆蓋層取得焦點時立即回應 `Esc` 關閉、編輯器選取控點支援調整大小游標樣式、支援 Hyprland 具名工作區，並為停靠的錄影工具列新增手把。
 - 設定介面改採來自 `remya_ui` 的統一 MD3E 選擇控制項（需要 Remy'a Core `v0.3.0`）。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.0")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.0")[GitHub 版本說明]
 
 = v0.3.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -42,15 +42,15 @@
 - 更流暢的影像編輯操作，並在影片編輯器時間軸新增逐格步進與剪輯控點。
 - 錄影工具列提供更清楚的音訊切換開關，工具列拖曳也更順暢。
 - 輔助程式無回應時能更可靠地恢復。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.3.0")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.3.0")[GitHub 版本說明]
 
 = v0.2.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - 新增獨立設定視窗（`remya_screen_capture --settings`）；錄影與取色器偏好設定改由 Remy'a Core 管理。
 - 擷取覆蓋層啟動時會立即凍結螢幕畫面。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.2.0")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.2.0")[GitHub 版本說明]
 
 = v0.1.0 #release-date("2026-11-13") #badge("beta", "Beta")
 
 - 首個 Beta 版本：支援區域、視窗與捲動截圖、標註編輯器、附帶即時繪圖的螢幕錄影、影片剪輯與匯出，以及取色器。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.1.0")[GitHub 版本說明]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.1.0")[GitHub 版本說明]

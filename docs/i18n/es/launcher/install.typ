@@ -18,7 +18,7 @@ Launcher requiere #link("/docs/core")[Remy'a Core] `v0.4.0`. Instala o actualiza
     #raw("sudo pacman -S gtk-layer-shell inter-font ripgrep wl-clipboard", block: true, lang: "fish")
   ]),
   tab("Otros Linux (Archivo de lanzamiento)", [
-    Instala Core `v0.4.0` primero, luego descarga `remya_launcher-0.2.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] y ejecuta:
+    Instala Core `v0.4.0` primero, luego descarga `remya_launcher-0.2.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] y ejecuta:
     #archive-install("launcher")
     Asegúrate de que `gtk-layer-shell` e `inter-font` estén instalados en tu sistema, además de `ripgrep` y `wl-clipboard` si quieres búsqueda en el contenido de archivos y *Copiar archivo*.
   ]),

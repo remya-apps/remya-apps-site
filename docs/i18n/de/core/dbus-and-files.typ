@@ -36,5 +36,5 @@ Für interne Panels, die verifiziert auch bei Rohhelligkeit `1` sichtbar bleiben
 - *Quellcode-Installationen* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, mit einer benutzerspezifischen Polkit-Regel.
 
 #note[
-  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remyhuang03/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
+  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
 ]

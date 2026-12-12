@@ -10,13 +10,13 @@
 - Los símbolos comparten el catálogo de emoji generado y su búsqueda.
 - Copiar un carácter, o una respuesta de la calculadora, cierra Launcher cuando el servicio del portapapeles guarda la copia.
 - Requiere Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[Notas de lanzamiento en GitHub]
 
 = v0.1.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - En modo residente, la primera #kbd("Esc"), #kbd("Enter") u otra tecla tras volver a abrir Launcher ya no se pierde.
 - Sigue compilado sobre Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.1")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.1")[Notas de lanzamiento en GitHub]
 
 = v0.1.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -27,7 +27,7 @@
 - Atajos de ámbito y navegación unificados (#kbd("Ctrl") + #kbd("1") para Todo, #kbd("Ctrl") + #kbd("2") para Aplicaciones, #kbd("Ctrl") + #kbd("8") para Caracteres; #kbd("Right") para autocompletar rutas de archivo y URLs; #kbd("Tab") para rotar motores de búsqueda web).
 - Favicons persistentes en el historial web entre sesiones.
 - Controles de elección Material Design 3 Expressive unificados en la configuración de Archivos y Web.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0")[Notas de lanzamiento en GitHub]
 
 = v0.1.0-dev.20261118.0 #release-date("2026-11-18") #badge("dev", "Dev")
 
@@ -36,4 +36,4 @@
 - Archivos: búsqueda por nombre y contenido, vistas previas y acciones.
 - Web: perfiles de navegador opcionales y palabras clave de motores de búsqueda.
 - Calculadora, Emoji 18 y Símbolos sin conexión e historial del portapapeles.
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[Notas de lanzamiento en GitHub]

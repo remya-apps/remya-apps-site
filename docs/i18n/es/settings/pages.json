@@ -12,7 +12,7 @@
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Settings, ábrelo y, opcionalmente, añade un atajo de teclado en Hyprland.",
-      "sourceHash": "d9db13a0d33033ce"
+      "sourceHash": "2903577ffbcdb5aa"
     },
     "using-settings": {
       "title": "Usar Settings",
@@ -22,7 +22,7 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Settings.",
-      "sourceHash": "c44e12929d4a8bd1"
+      "sourceHash": "19d0c24f13218174"
     },
     "whats-next": {
       "title": "Próximamente",

@@ -12,12 +12,12 @@
     "install": {
       "title": "インストールと更新",
       "description": "他の Remy'a アプリより先に、AUR またはリリースアーカイブから Core をインストールする方法。",
-      "sourceHash": "b1279f4c97862568"
+      "sourceHash": "eccfb28855d48935"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Core の各リリースにおける変更点。",
-      "sourceHash": "11bcaba69b19eabb"
+      "sourceHash": "9d04a65118647254"
     },
     "architecture": {
       "title": "アーキテクチャ",
@@ -37,7 +37,7 @@
     "dbus-and-files": {
       "title": "D-Bus とファイル",
       "description": "Core がファイルをインストールする場所、登録するサービス、書き込む Hyprland ファイル。",
-      "sourceHash": "501752d34c8e6354"
+      "sourceHash": "87e01bf77cc4f21c"
     }
   }
 }

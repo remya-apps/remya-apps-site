@@ -12,7 +12,7 @@
     "install": {
       "title": "安装与更新",
       "description": "安装 Settings、打开设置窗口并可选配置 Hyprland 快捷键绑定。",
-      "sourceHash": "d9db13a0d33033ce"
+      "sourceHash": "2903577ffbcdb5aa"
     },
     "using-settings": {
       "title": "使用 Settings",
@@ -22,7 +22,7 @@
     "changelog": {
       "title": "更新日志",
       "description": "Settings 各版本的更新内容。",
-      "sourceHash": "c44e12929d4a8bd1"
+      "sourceHash": "19d0c24f13218174"
     },
     "whats-next": {
       "title": "后续计划",

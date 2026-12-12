@@ -7,7 +7,7 @@
     "index": {
       "title": "概要",
       "description": "Remy'a Apps とは何か、どのアプリがあるか、実行に必要な環境について。",
-      "sourceHash": "69eb437f5de27e95"
+      "sourceHash": "a09563f8a49f710e"
     },
     "install": {
       "title": "インストール",
@@ -17,7 +17,7 @@
     "release-notes": {
       "title": "リリースノート",
       "description": "スイート全体の各リリースにおける変更点。",
-      "sourceHash": "63b717afa6235d12"
+      "sourceHash": "14c2f4642668b60d"
     },
     "data-locations": {
       "title": "データの保存場所",

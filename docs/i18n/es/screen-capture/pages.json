@@ -12,7 +12,7 @@
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Screen Capture y asigna teclas en Hyprland para capturas, grabación y el selector de color.",
-      "sourceHash": "44b0bfd950c12d68"
+      "sourceHash": "238d2f1e9e490f79"
     },
     "screenshots": {
       "title": "Capturas y edición",
@@ -37,7 +37,7 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Screen Capture.",
-      "sourceHash": "38049ddf2a98a9d3"
+      "sourceHash": "d3cb44fe74c44424"
     },
     "whats-next": {
       "title": "Próximamente",
@@ -52,7 +52,7 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Almacenamiento de preferencias, dependencias, servicio en segundo plano y pila tecnológica.",
-      "sourceHash": "544ae819f6384de3"
+      "sourceHash": "12c61eea6409b020"
     }
   }
 }

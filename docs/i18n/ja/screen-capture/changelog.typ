@@ -10,7 +10,7 @@
 - *破壊的変更:* キャプチャ操作はサブコマンドになりました。`remya_screen_capture --record` は `remya_screen_capture record` に、`remya_screen_capture --color-picker` は `remya_screen_capture color` になりました。スクリプトと Hyprland のキーバインドを更新してください。`--settings [page]` と `--background` は変わりません。新しいコマンドは `window`、`text`、`qr`、`screen` です（`region` は引き続きデフォルトです）。
 - キャプチャを閉じると、そのオーバーレイサーフェスが解放されます。
 - Remy'a Core `v0.4.0` が必要です。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub のリリースノート]
 
 = v0.4.2 #release-date("2026-11-28") #badge("beta", "Beta")
 
@@ -19,13 +19,13 @@
 - ネイティブウィンドウの変更は、GTK が描画を終えるまで待ちます。
 - キャプチャバックエンドの起動に失敗したあと、スクリーンショットのショートカットは再試行できます。
 - Remy'a Core `v0.3.0` が必要です。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.2")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.2")[GitHub のリリースノート]
 
 = v0.4.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - 常駐モードでは、スクリーンショットのショートカットが、直前のスクリーンショットの選択とアクションボタンを表示することがありました。
 - Remy'a Core `v0.3.0` が必要です。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.1")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.1")[GitHub のリリースノート]
 
 = v0.4.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -34,7 +34,7 @@
 - 鮮明なマルチ出力プレビュー、独立したカラーピッカーモード、開始ディスプレイに制限された領域ドラッグを追加しました。
 - 領域モードでのルーペ横のポインターヒント、オーバーレイフォーカス時の即座の `Esc` 応答、エディター選択ハンドル上のリサイズカーソル、Hyprland の名前付きワークスペース対応、ドッキング中の録画ツールバー用ハンドルを追加しました。
 - `remya_ui` の統一された MD3E 選択コントロールを使用するように設定を更新しました（Remy'a Core `v0.3.0` が必要）。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.0")[GitHub のリリースノート]
 
 = v0.3.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -42,15 +42,15 @@
 - より滑らかな画像編集に加え、動画エディターのタイムラインにコマ送りとトリムハンドルを追加しました。
 - 録画ツールバーの音声スイッチを分かりやすくし、ツールバーのドラッグを滑らかにしました。
 - ヘルパーが応答しなくなった際のキャプチャ復旧をより確実に行えるようにしました。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.3.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.3.0")[GitHub のリリースノート]
 
 = v0.2.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - 新しい専用設定ウィンドウ（`remya_screen_capture --settings`）を追加し、録画およびカラーピッカーの環境設定を Remy'a Core で保持するようになりました。
 - キャプチャオーバーレイの起動中に画面が静止するようになりました。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.2.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.2.0")[GitHub のリリースノート]
 
 = v0.1.0 #release-date("2026-11-13") #badge("beta", "Beta")
 
 - 初のベータ版: 領域・ウィンドウ・スクロールのスクリーンショット、注釈エディター、ライブ描画付き画面録画、動画トリマーと書き出し、カラーピッカーを搭載。
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.1.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.1.0")[GitHub のリリースノート]

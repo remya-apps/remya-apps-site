@@ -10,7 +10,7 @@
 - *Cambio incompatible:* las acciones de captura son subcomandos. `remya_screen_capture --record` ahora es `remya_screen_capture record`, y `remya_screen_capture --color-picker` ahora es `remya_screen_capture color`. Actualiza los scripts y los atajos de teclado de Hyprland. `--settings [page]` y `--background` no cambian. Comandos nuevos: `window`, `text`, `qr` y `screen` (`region` sigue siendo el predeterminado).
 - Descartar una captura libera sus superficies de superposición.
 - Requiere Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[Notas de lanzamiento en GitHub]
 
 = v0.4.2 #release-date("2026-11-28") #badge("beta", "Beta")
 
@@ -19,13 +19,13 @@
 - Los cambios de ventana nativos esperan a que GTK haya terminado de dibujar.
 - Si el backend de captura no consigue iniciarse, el atajo de captura puede reintentarlo.
 - Requiere Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.2")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.2")[Notas de lanzamiento en GitHub]
 
 = v0.4.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - En modo residente, el atajo de captura podía mostrar la selección de la captura anterior y sus botones de acción.
 - Requiere Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.1")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.1")[Notas de lanzamiento en GitHub]
 
 = v0.4.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -34,7 +34,7 @@
 - Vistas previas multipantalla más nítidas, modo de selector de color separado y arrastre de región limitado a la pantalla inicial.
 - Sugerencias de puntero junto a la lupa en modo región, manejo inmediato de `Esc` al enfocar la superposición, cursores de redimensionamiento en los tiradores de selección del editor, soporte de espacios de trabajo con nombre en Hyprland y un asa para la barra de grabación acoplada.
 - Configuración actualizada para usar los controles de elección MD3E unificados de `remya_ui` (requiere Remy'a Core `v0.3.0`).
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.0")[Notas de lanzamiento en GitHub]
 
 = v0.3.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -42,15 +42,15 @@
 - Edición de imágenes más fluida, además de avance cuadro a cuadro y tiradores de recorte en la línea temporal del editor de vídeo.
 - Interruptores de audio más claros en la barra de grabación y arrastre de barra más fluido.
 - La captura se recupera de forma más fiable cuando un proceso auxiliar deja de responder.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.3.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.3.0")[Notas de lanzamiento en GitHub]
 
 = v0.2.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Nueva ventana de configuración dedicada (`remya_screen_capture --settings`); ahora Remy'a Core guarda las preferencias de grabación y del selector de color.
 - La pantalla ahora se congela mientras se inicia la superposición de captura.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.2.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.2.0")[Notas de lanzamiento en GitHub]
 
 = v0.1.0 #release-date("2026-11-13") #badge("beta", "Beta")
 
 - Primera beta: capturas de región, ventana y desplazamiento, editor de anotaciones, grabación de pantalla con dibujo en vivo, recortador y exportación de vídeo y selector de color.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.1.0")[Notas de lanzamiento en GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.1.0")[Notas de lanzamiento en GitHub]

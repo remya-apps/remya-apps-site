@@ -21,7 +21,7 @@ Activa el pegado con #kbd("Ctrl") + #kbd("Enter") en la ventana anterior y gesti
 = Archivos
 
 - *Búsqueda*: qué carpetas buscar y cuáles excluir.
-- *Historial*: qué listas de archivos recientes de otras herramientas incluir.
+- *Historial*: si el historial de archivos afecta a la búsqueda (activado de forma predeterminada), si Launcher registra lo que abres y qué otras herramientas leer (`memy` para archivos y `zoxide` para carpetas de forma predeterminada). Los datos de otras herramientas solo se leen salvo que cambies el modo de escritura. También puedes establecer cuánto tiempo conservar el historial propio de Launcher, o borrarlo.
 - *Vista previa*: cuánto de un archivo cargar para la vista previa.
 - *Acciones*: tus propios comandos para el editor, la terminal y el gestor de archivos.
 

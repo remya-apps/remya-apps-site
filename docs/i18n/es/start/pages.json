@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "Qué son las aplicaciones Remy'a, cuáles existen y qué necesitas para ejecutarlas.",
-      "sourceHash": "69eb437f5de27e95"
+      "sourceHash": "a09563f8a49f710e"
     },
     "install": {
       "title": "Instalar",
@@ -17,7 +17,7 @@
     "release-notes": {
       "title": "Notas de lanzamiento",
       "description": "Qué cambió en cada lanzamiento en toda la suite.",
-      "sourceHash": "63b717afa6235d12"
+      "sourceHash": "14c2f4642668b60d"
     },
     "data-locations": {
       "title": "Ubicaciones de datos",

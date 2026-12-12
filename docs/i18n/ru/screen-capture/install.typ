@@ -18,7 +18,7 @@
     #raw("sudo pacman -S grim wl-clipboard gtk-layer-shell wayland wayland-protocols inter-font fontconfig\nsudo pacman -S gpu-screen-recorder ffmpeg mpv libepoxy", block: true, lang: "fish")
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core, затем скачайте `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] и выполните:
+    Сначала установите Core, затем скачайте `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] и выполните:
     #archive-install("screen-capture")
     Убедитесь, что в вашем дистрибутиве установлены `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` и `fontconfig`, а также `gpu-screen-recorder`, `ffmpeg`, `mpv` и `libepoxy`, если вы используете запись экрана и обрезку видео.
   ]),

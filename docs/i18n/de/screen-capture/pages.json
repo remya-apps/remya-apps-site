@@ -12,7 +12,7 @@
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Screen Capture und lege in Hyprland Tastenkürzel für Screenshots, Aufnahme und Farbwähler fest.",
-      "sourceHash": "44b0bfd950c12d68"
+      "sourceHash": "238d2f1e9e490f79"
     },
     "screenshots": {
       "title": "Screenshots & Bearbeitung",
@@ -37,7 +37,7 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Screen-Capture-Release geändert hat.",
-      "sourceHash": "38049ddf2a98a9d3"
+      "sourceHash": "d3cb44fe74c44424"
     },
     "whats-next": {
       "title": "Wie es weitergeht",
@@ -52,7 +52,7 @@
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Speicherung von Einstellungen, Abhängigkeiten, Hintergrunddienst und Tech-Stack.",
-      "sourceHash": "544ae819f6384de3"
+      "sourceHash": "12c61eea6409b020"
     }
   }
 }

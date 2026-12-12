@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.4.0` 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。请先安装或更新 Core，然后再安装或更新 Bar。
+  Bar `v0.4.1` 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。请先安装或更新 Core，然后再安装或更新 Bar。
 ]
 
 = 安装
@@ -18,7 +18,7 @@
     #raw("paru -S remya-core remya-bar", block: true, lang: "fish")
   ]),
   tab("其他 Linux（发布归档包）", [
-    请先安装 Core，然后从 #link("https://github.com/remyhuang03/remya-bar/releases/tag/v0.4.0")[GitHub Releases] 下载 `remya_bar-0.4.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`。校验下载文件、解压并运行安装脚本：
+    请先安装 Core，然后从 #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[GitHub Releases] 下载 `remya_bar-0.4.1-linux-x86_64.tar.zst` 和 `SHA256SUMS`。校验下载文件、解压并运行安装脚本：
     #archive-install("bar")
   ]),
 )

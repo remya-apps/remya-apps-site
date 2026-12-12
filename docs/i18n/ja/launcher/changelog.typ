@@ -10,13 +10,13 @@
 - 記号は、生成された絵文字カタログとその検索を共有します。
 - 文字、または電卓の答えをコピーすると、クリップボードサービスがそのコピーを保存したときに Launcher が閉じます。
 - Remy'a Core `v0.4.0` が必要です。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub のリリースノート]
 
 = v0.1.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - 常駐モードでは、Launcher を再度開いた直後の最初の #kbd("Esc")、#kbd("Enter")、またはその他のキーが失われなくなりました。
 - 引き続き Remy'a Core `v0.3.0` を対象にビルドされています。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.1")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.1")[GitHub のリリースノート]
 
 = v0.1.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -27,7 +27,7 @@
 - スコープショートカットとナビゲーションの統一（All は #kbd("Ctrl") + #kbd("1")、Apps は #kbd("Ctrl") + #kbd("2")、Chars は #kbd("Ctrl") + #kbd("8")、ファイルパスと URL 補完は #kbd("Right")、Web 検索エンジンの巡回は #kbd("Tab")）。
 - セッションをまたいで保持される Web 履歴のファビコン。
 - Files と Web 設定における統一された Material Design 3 Expressive 選択コントロール。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0")[GitHub のリリースノート]
 
 = v0.1.0-dev.20261118.0 #release-date("2026-11-18") #badge("dev", "Dev")
 
@@ -36,4 +36,4 @@
 - Files: 名前と内容の検索、プレビュー、アクション。
 - Web: オプトインのブラウザープロファイルと検索エンジンキーワード。
 - 電卓、オフラインの Emoji 18 & Symbols、クリップボード履歴。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[GitHub のリリースノート]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[GitHub のリリースノート]

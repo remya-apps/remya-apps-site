@@ -12,12 +12,12 @@
     "install": {
       "title": "安裝與更新",
       "description": "在安裝其他 Remy'a 應用程式之前，先透過 AUR 或發布封存檔安裝 Core。",
-      "sourceHash": "b1279f4c97862568"
+      "sourceHash": "eccfb28855d48935"
     },
     "changelog": {
       "title": "更新日誌",
       "description": "Core 各個版本的變更紀錄。",
-      "sourceHash": "11bcaba69b19eabb"
+      "sourceHash": "9d04a65118647254"
     },
     "architecture": {
       "title": "架構",
@@ -37,7 +37,7 @@
     "dbus-and-files": {
       "title": "D-Bus 與檔案",
       "description": "Core 安裝檔案的路徑、註冊的服務，以及會寫入哪些 Hyprland 設定檔。",
-      "sourceHash": "501752d34c8e6354"
+      "sourceHash": "87e01bf77cc4f21c"
     }
   }
 }

@@ -12,7 +12,7 @@
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Launcher, activa sus asistentes en segundo plano y configura los atajos de teclado en Hyprland.",
-      "sourceHash": "e3952f9fa388b37c"
+      "sourceHash": "ca80c87acfdcfd07"
     },
     "search": {
       "title": "Buscar y abrir",
@@ -37,12 +37,12 @@
     "settings": {
       "title": "Configuración",
       "description": "Ajusta las opciones de portapapeles, emoji, búsqueda de archivos, web y tema.",
-      "sourceHash": "63274f5e993f4e44"
+      "sourceHash": "7910d7b514a0a967"
     },
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Launcher.",
-      "sourceHash": "0ce232e0cb597c44"
+      "sourceHash": "b05d86760d155417"
     },
     "whats-next": {
       "title": "Próximamente",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Servicios en segundo plano, almacenamiento del portapapeles, dependencias y pila tecnológica.",
-      "sourceHash": "aa74f33e39090d60"
+      "sourceHash": "b79dc9056c0965bd"
     }
   }
 }

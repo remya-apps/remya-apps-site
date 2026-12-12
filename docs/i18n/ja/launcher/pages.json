@@ -12,7 +12,7 @@
     "install": {
       "title": "インストールと更新",
       "description": "Launcher をインストールし、バックグラウンドヘルパーを有効にして、Hyprland のキーバインドを設定する方法。",
-      "sourceHash": "e3952f9fa388b37c"
+      "sourceHash": "ca80c87acfdcfd07"
     },
     "search": {
       "title": "検索と起動",
@@ -42,7 +42,7 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Launcher の各リリースにおける変更点。",
-      "sourceHash": "0ce232e0cb597c44"
+      "sourceHash": "b05d86760d155417"
     },
     "whats-next": {
       "title": "今後の予定",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "設定と内部構造",
       "description": "バックグラウンドサービス、クリップボードの保存場所、依存関係、技術スタック。",
-      "sourceHash": "aa74f33e39090d60"
+      "sourceHash": "b79dc9056c0965bd"
     }
   }
 }

@@ -12,7 +12,7 @@
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Settings、開啟設定視窗，並選配 Hyprland 快捷鍵。",
-      "sourceHash": "d9db13a0d33033ce"
+      "sourceHash": "2903577ffbcdb5aa"
     },
     "using-settings": {
       "title": "使用 Settings",
@@ -22,7 +22,7 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Settings 各個版本的變更紀錄。",
-      "sourceHash": "c44e12929d4a8bd1"
+      "sourceHash": "19d0c24f13218174"
     },
     "whats-next": {
       "title": "後續規劃",

@@ -10,7 +10,7 @@
 - *Inkompatible Änderung:* Aufnahmeaktionen sind Unterbefehle. `remya_screen_capture --record` ist jetzt `remya_screen_capture record`, und `remya_screen_capture --color-picker` ist jetzt `remya_screen_capture color`. Aktualisiere Skripte und Hyprland-Tastenkombinationen. `--settings [page]` und `--background` bleiben unverändert. Neue Befehle: `window`, `text`, `qr` und `screen` (`region` bleibt der Standard).
 - Das Verwerfen einer Aufnahme gibt ihre Overlay-Flächen frei.
 - Erfordert Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[Versionshinweise auf GitHub]
 
 = v0.4.2 #release-date("2026-11-28") #badge("beta", "Beta")
 
@@ -19,13 +19,13 @@
 - Native Fensteränderungen warten, bis GTK fertig gezeichnet hat.
 - Nach einem fehlgeschlagenen Start des Aufnahme-Backends kann das Screenshot-Kürzel es erneut versuchen.
 - Erfordert Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.2")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.2")[Versionshinweise auf GitHub]
 
 = v0.4.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - Im residenten Modus konnte das Screenshot-Kürzel die Auswahl und Aktionsschaltflächen des vorherigen Screenshots zeigen.
 - Erfordert Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.1")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.1")[Versionshinweise auf GitHub]
 
 = v0.4.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -34,7 +34,7 @@
 - Schärfere Multi-Output-Vorschauen, getrennter Farbwähler-Modus und auf den Startbildschirm begrenztes Ziehen von Bereichen.
 - Zeigerhinweise neben der Lupe im Bereichsmodus, sofortige `Esc`-Verarbeitung bei Overlay-Fokus, Größenänderungs-Cursor an Auswahlgriffen im Editor, Unterstützung für benannte Hyprland-Arbeitsbereiche sowie ein Griff für die angedockte Aufnahme-Werkzeugleiste.
 - Einstellungen auf vereinheitlichte MD3E-Auswahlsteuerelemente aus `remya_ui` aktualisiert (erfordert Remy'a Core `v0.3.0`).
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.0")[Versionshinweise auf GitHub]
 
 = v0.3.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -42,15 +42,15 @@
 - Flüssigere Bildbearbeitung sowie bildweises Springen und Zuschnitt-Griffe in der Zeitleiste des Videoeditors.
 - Klarere Audio-Schalter in der Aufnahme-Werkzeugleiste und flüssigeres Ziehen der Werkzeugleiste.
 - Die Aufnahme erholt sich zuverlässiger, wenn ein Helfer nicht mehr reagiert.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.3.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.3.0")[Versionshinweise auf GitHub]
 
 = v0.2.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Neues eigenes Einstellungsfenster (`remya_screen_capture --settings`); Aufnahme- und Farbwähler-Einstellungen werden nun von Remy'a Core verwaltet.
 - Der Bildschirm friert nun ein, während das Aufnahme-Overlay startet.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.2.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.2.0")[Versionshinweise auf GitHub]
 
 = v0.1.0 #release-date("2026-11-13") #badge("beta", "Beta")
 
 - Erste Beta: Bereichs-, Fenster- und Scroll-Screenshots, Markierungseditor, Bildschirmaufnahme mit Live-Zeichnen, Videoschnitt und -export sowie Farbwähler.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.1.0")[Versionshinweise auf GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.1.0")[Versionshinweise auf GitHub]

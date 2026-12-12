@@ -10,7 +10,6 @@ Remy'a Apps は、Arch Linux 上の Hyprland 向けに作られた Material Desi
 - #link("/docs/screen-capture")[*Screen Capture*] — スクリーンショット（スクロールキャプチャと現在の画面を含む）、オフラインの文字認識、QR スキャン、注釈エディター、トリマー付き画面録画、カラーピッカー。
 - #link("/docs/launcher")[*Launcher*] — アプリ、ファイル、ウェブ検索、開いているウィンドウ、電卓、絵文字、クリップボード履歴を扱うキーボード中心のランチャー。
 - #link("/docs/settings")[*Settings*] — デスクトップ用のシステム設定アプリ、およびインストール済みの各 Remy'a アプリ独自の設定へのショートカット。
-- #link("/docs/screen-locker")[*Screen Locker*] — まだ初期デザインプレビュー段階であり、まだ公開されていないロック画面。
 
 どのアプリも *Remy'a Core* を必要とします。上のアプリのように選んで使うものではなく、任意のアプリと一緒に一度だけインストールされる小さなバックグラウンドサービスで、テーマ、アカウント、設定をアプリ間で同期します。詳細は #link("/docs/core")[Core] を参照してください。
 
@@ -23,7 +22,7 @@ Remy'a Apps は、Arch Linux 上の Hyprland 向けに作られた Material Desi
 = 成熟度
 
 #note[
-  本スイートはまだ開発初期段階にあり、成熟度はアプリごとに異なります。Core、Bar、Screen Capture、Launcher は *Beta* 段階です。Settings は *Dev* プレビューです。Screen Locker は公開リリースのない非公開 *プレビュー* です。粗削りな部分があることをご承知おきいただき、アプリより先に必ず Core をインストールまたは更新してください。
+  本スイートはまだ開発初期段階にあり、成熟度はアプリごとに異なります。Core、Bar、Screen Capture、Launcher は *Beta* 段階です。Settings は *Dev* プレビューです。粗削りな部分があることをご承知おきいただき、アプリより先に必ず Core をインストールまたは更新してください。
 ]
 
 = 次のステップ

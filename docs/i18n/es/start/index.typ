@@ -10,7 +10,6 @@ Remy'a Apps es una suite de aplicaciones de escritorio con Material Design 3 Exp
 - #link("/docs/screen-capture")[*Screen Capture*] — capturas de pantalla (incluida la captura con desplazamiento y la pantalla actual), reconocimiento de texto sin conexión, escaneo de QR, un editor de anotaciones, grabación de pantalla con recortador y un selector de color.
 - #link("/docs/launcher")[*Launcher*] — un lanzador centrado en el teclado para aplicaciones, archivos, búsqueda web, ventanas abiertas, calculadora, emojis e historial del portapapeles.
 - #link("/docs/settings")[*Settings*] — una aplicación de configuración del sistema para tu escritorio, además de un acceso directo a la configuración propia de cada aplicación Remy'a instalada.
-- #link("/docs/screen-locker")[*Screen Locker*] — una pantalla de bloqueo que aún es una vista previa de diseño temprana y todavía no está disponible.
 
 Cada aplicación también necesita *Remy'a Core*. No lo eliges como las aplicaciones anteriores: es un pequeño servicio en segundo plano que se instala una sola vez junto con cualquier aplicación y mantiene sincronizados tu tema, cuenta y configuración entre ellas. Consulta #link("/docs/core")[Core] para ver los detalles.
 
@@ -23,7 +22,7 @@ Cada aplicación también necesita *Remy'a Core*. No lo eliges como las aplicaci
 = Madurez
 
 #note[
-  La suite es joven y la madurez varía según la aplicación. Core, Bar, Screen Capture y Launcher están en *Beta*. Settings es una vista previa *Dev*. Screen Locker es una *Vista previa* privada sin lanzamiento público. Espera asperezas e instala o actualiza siempre Core antes que las aplicaciones.
+  La suite es joven y la madurez varía según la aplicación. Core, Bar, Screen Capture y Launcher están en *Beta*. Settings es una vista previa *Dev*. Espera asperezas e instala o actualiza siempre Core antes que las aplicaciones.
 ]
 
 = Siguientes pasos

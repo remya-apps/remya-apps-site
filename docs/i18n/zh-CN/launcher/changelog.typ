@@ -10,13 +10,13 @@
 - 符号与生成的表情目录及其搜索共用同一套机制。
 - 复制一个字符或计算器答案时，若剪贴板服务保存了这次复制，Launcher 会关闭。
 - 需要 Remy'a Core `v0.4.0`。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[GitHub 发布说明]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub 发布说明]
 
 = v0.1.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - 在常驻模式下，重新打开 Launcher 后的第一个 #kbd("Esc")、#kbd("Enter") 或其他按键不再被丢弃。
 - 仍基于 Remy'a Core `v0.3.0` 构建。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.1")[GitHub 发布说明]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.1")[GitHub 发布说明]
 
 = v0.1.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -27,7 +27,7 @@
 - 统一各作用域快捷键与导航操作（#kbd("Ctrl") + #kbd("1") 切换全部、#kbd("Ctrl") + #kbd("2") 切换应用、#kbd("Ctrl") + #kbd("8") 切换字符；#kbd("Right") 自动补全文件路径与 URL；#kbd("Tab") 循环切换网页搜索引擎）。
 - 跨会话持久化保留网页历史记录的网站图标。
 - 在文件与网页设置中采用统一的 Material Design 3 Expressive 选项控件。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0")[GitHub 发布说明]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0")[GitHub 发布说明]
 
 = v0.1.0-dev.20261118.0 #release-date("2026-11-18") #badge("dev", "Dev")
 
@@ -36,4 +36,4 @@
 - 文件：文件名与文件内容搜索、实时预览及快捷操作。
 - 网页：可选启用的浏览器配置文件与搜索引擎关键词。
 - 计算器、离线 Emoji 18 与符号库以及剪贴板历史。
-- #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[GitHub 发布说明]
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.1.0-dev.20261118.0")[GitHub 发布说明]

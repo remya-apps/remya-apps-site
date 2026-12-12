@@ -7,7 +7,7 @@
     "index": {
       "title": "Обзор",
       "description": "Что такое Remy'a Apps, какие приложения входят в набор и что нужно для их запуска.",
-      "sourceHash": "69eb437f5de27e95"
+      "sourceHash": "a09563f8a49f710e"
     },
     "install": {
       "title": "Установка",
@@ -17,7 +17,7 @@
     "release-notes": {
       "title": "Примечания к релизам",
       "description": "Что изменилось в каждом релизе всего набора приложений.",
-      "sourceHash": "63b717afa6235d12"
+      "sourceHash": "14c2f4642668b60d"
     },
     "data-locations": {
       "title": "Расположение данных",

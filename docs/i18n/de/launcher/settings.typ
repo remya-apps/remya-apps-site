@@ -21,7 +21,7 @@ Aktiviere das Einfügen per #kbd("Ctrl") + #kbd("Enter") in das vorherige Fenste
 = Dateien
 
 - *Suche*: welche Ordner durchsucht und welche ausgeschlossen werden sollen.
-- *Verlauf*: welche Listen zuletzt verwendeter Dateien anderer Werkzeuge einbezogen werden sollen.
+- *Verlauf*: ob der Dateiverlauf die Suche beeinflusst (standardmäßig an), ob Launcher aufzeichnet, was du öffnest, und welche anderen Werkzeuge gelesen werden (`memy` für Dateien und `zoxide` für Ordner, standardmäßig). Die Daten anderer Werkzeuge werden nur gelesen, sofern du den Schreibmodus nicht änderst. Du kannst außerdem festlegen, wie lange der eigene Verlauf von Launcher aufbewahrt wird, oder ihn löschen.
 - *Vorschau*: wie viel einer Datei für die Vorschau geladen wird.
 - *Aktionen*: deine eigenen Befehle für Editor, Terminal und Dateimanager.
 

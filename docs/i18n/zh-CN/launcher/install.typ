@@ -18,7 +18,7 @@ Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。请先安装或更�
     #raw("sudo pacman -S gtk-layer-shell inter-font ripgrep wl-clipboard", block: true, lang: "fish")
   ]),
   tab("其他 Linux（发布归档包）", [
-    请先安装 Core `v0.4.0`，然后从 #link("https://github.com/remyhuang03/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] 下载 `remya_launcher-0.2.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行以下命令：
+    请先安装 Core `v0.4.0`，然后从 #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub Releases] 下载 `remya_launcher-0.2.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行以下命令：
     #archive-install("launcher")
     请确保系统中已安装 `gtk-layer-shell` 与 `inter-font`；如需文件内容搜索与 *复制文件* 功能，请一并安装 `ripgrep` 与 `wl-clipboard`。
   ]),

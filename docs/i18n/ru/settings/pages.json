@@ -12,7 +12,7 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Settings, откройте его и при желании добавьте горячую клавишу в Hyprland.",
-      "sourceHash": "d9db13a0d33033ce"
+      "sourceHash": "2903577ffbcdb5aa"
     },
     "using-settings": {
       "title": "Использование Settings",
@@ -22,7 +22,7 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Settings.",
-      "sourceHash": "c44e12929d4a8bd1"
+      "sourceHash": "19d0c24f13218174"
     },
     "whats-next": {
       "title": "Что дальше",

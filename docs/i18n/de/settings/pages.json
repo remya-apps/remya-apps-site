@@ -12,7 +12,7 @@
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Settings, öffne es und füge optional eine Hyprland-Tastenkombination hinzu.",
-      "sourceHash": "d9db13a0d33033ce"
+      "sourceHash": "2903577ffbcdb5aa"
     },
     "using-settings": {
       "title": "Settings verwenden",
@@ -22,7 +22,7 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Settings-Release geändert hat.",
-      "sourceHash": "c44e12929d4a8bd1"
+      "sourceHash": "19d0c24f13218174"
     },
     "whats-next": {
       "title": "Wie es weitergeht",

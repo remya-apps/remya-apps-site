@@ -13,7 +13,7 @@
     #raw("paru -S remya-core-bin remya-settings-git", block: true, lang: "fish")
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core `v0.4.0`. Затем скачайте `remya_settings-0.1.0-dev.20261204.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remyhuang03/remya-settings/releases/tag/v0.1.0-dev.20261204.0")[GitHub Releases] и выполните:
+    Сначала установите Core `v0.4.0`. Затем скачайте `remya_settings-0.1.0-dev.20261204.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261204.0")[GitHub Releases] и выполните:
     #archive-install("settings")
   ]),
 )

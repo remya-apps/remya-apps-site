@@ -10,7 +10,7 @@
 - *Критическое изменение:* действия захвата стали подкомандами. `remya_screen_capture --record` теперь `remya_screen_capture record`, а `remya_screen_capture --color-picker` теперь `remya_screen_capture color`. Обновите скрипты и горячие клавиши Hyprland. `--settings [page]` и `--background` не изменились. Новые команды: `window`, `text`, `qr` и `screen` (`region` по-прежнему по умолчанию).
 - Отмена захвата освобождает поверхности оверлея.
 - Требуется Remy'a Core `v0.4.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.5.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[Примечания к релизу на GitHub]
 
 = v0.4.2 #release-date("2026-11-28") #badge("beta", "Beta")
 
@@ -19,13 +19,13 @@
 - Изменения нативных окон ждут, пока GTK закончит отрисовку.
 - После того как бэкенд захвата не смог запуститься, горячая клавиша скриншота может повторить попытку.
 - Требуется Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.2")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.2")[Примечания к релизу на GitHub]
 
 = v0.4.1 #release-date("2026-11-27") #badge("beta", "Beta")
 
 - В резидентном режиме горячая клавиша скриншота могла показать выделение и кнопки действий предыдущего скриншота.
 - Требуется Remy'a Core `v0.3.0`.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.1")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.1")[Примечания к релизу на GitHub]
 
 = v0.4.0 #release-date("2026-11-27") #badge("beta", "Beta")
 
@@ -34,7 +34,7 @@
 - Более чёткие превью на нескольких мониторах, отдельный режим пипетки цвета и ограничение перетаскивания области исходным дисплеем.
 - Подсказки курсора рядом с лупой в режиме области, мгновенная обработка `Esc` при фокусе оверлея, курсоры изменения размера на маркерах выделения в редакторе, поддержка именованных рабочих пространств Hyprland и ручка для пристыкованной панели записи.
 - Настройки обновлены с использованием единых элементов выбора MD3E из `remya_ui` (требуется Remy'a Core `v0.3.0`).
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.4.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.4.0")[Примечания к релизу на GitHub]
 
 = v0.3.0 #release-date("2026-11-18") #badge("beta", "Beta")
 
@@ -42,15 +42,15 @@
 - Более плавное редактирование изображений, а также покадровая перемотка и маркеры обрезки на временной шкале видеоредактора.
 - Более понятные переключатели аудио на панели записи и более плавное перетаскивание панели.
 - Захват надёжнее восстанавливается, если вспомогательный процесс перестаёт отвечать.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.3.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.3.0")[Примечания к релизу на GitHub]
 
 = v0.2.0 #release-date("2026-11-14") #badge("beta", "Beta")
 
 - Новое отдельное окно настроек (`remya_screen_capture --settings`); настройки записи и пипетки цвета теперь хранятся в Remy'a Core.
 - Экран теперь замораживается на время запуска оверлея захвата.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.2.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.2.0")[Примечания к релизу на GitHub]
 
 = v0.1.0 #release-date("2026-11-13") #badge("beta", "Beta")
 
 - Первая бета: скриншоты области, окна и с прокруткой, редактор аннотаций, запись экрана с рисованием в реальном времени, обрезка и экспорт видео, а также пипетка цвета.
-- #link("https://github.com/remyhuang03/remya-screen-capture/releases/tag/v0.1.0")[Примечания к релизу на GitHub]
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.1.0")[Примечания к релизу на GitHub]

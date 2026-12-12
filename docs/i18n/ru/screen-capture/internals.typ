@@ -44,4 +44,4 @@
 
 Flutter 3.47.9 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg. Лицензия: PolyForm Noncommercial 1.0.0.
 
-Исходный код: #link("https://github.com/remyhuang03/remya-screen-capture")[remyhuang03/remya-screen-capture].
+Исходный код: #link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture].

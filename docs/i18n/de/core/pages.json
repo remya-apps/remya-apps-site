@@ -12,12 +12,12 @@
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Core aus dem AUR oder einem Release-Archiv vor jeder anderen Remy'a-App.",
-      "sourceHash": "b1279f4c97862568"
+      "sourceHash": "eccfb28855d48935"
     },
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Core-Release geändert hat.",
-      "sourceHash": "11bcaba69b19eabb"
+      "sourceHash": "9d04a65118647254"
     },
     "architecture": {
       "title": "Architektur",
@@ -37,7 +37,7 @@
     "dbus-and-files": {
       "title": "D-Bus & Dateien",
       "description": "Wo Core Dateien installiert, welche Dienste es registriert und welche Hyprland-Dateien es schreibt.",
-      "sourceHash": "501752d34c8e6354"
+      "sourceHash": "87e01bf77cc4f21c"
     }
   }
 }
