@@ -57,15 +57,14 @@ export const ru: Messages = {
     ariaLabelTemplate: "Копировать команду для {label}",
   },
   home: {
-    heroBadge: "Создано для Hyprland на Arch Linux",
-    heroTitlePrefix: "Сделайте Linux по-настоящему ",
-    heroTitleAccent: "своим.",
+    heroBadge: "Material\u00a03 Expressive на движке Rust",
+    heroTitlePrefix: "Всё остальное для ",
+    heroTitleAccent: "Hyprland.",
     heroSubtitle:
-      "Десктопные приложения для Linux и Hyprland. Панель статуса, захват экрана, лаунчер и настройки — всё в стиле Material\u00a03 Expressive. Устанавливайте только то, что нужно.",
+      "Hyprland управляет окнами. Remy'a добавляет панель статуса, лаунчер, захват экрана и настройки в единой теме. Устанавливайте только то, что нужно.",
     getStarted: "Начать работу",
     browseApps: "Все приложения",
-    previewCaption: "Remy'a Bar с открытым календарём и Быстрыми настройками",
-    featuredPreviewAlt: "Панель Быстрых настроек Remy'a Bar",
+    previewCaption: "Remy'a Bar, Launcher и Screen Capture",
     appsHeading: "Познакомьтесь с приложениями.",
     appsSubtitle:
       "Каждое приложение работает самостоятельно. Выберите нужные сейчас и добавьте остальные позже.",
@@ -83,9 +82,9 @@ export const ru: Messages = {
     betaInstallLabel: "Bar, Screen Capture и Launcher (бета)",
     latestReleasesHeading: "Последние релизы",
     noPublicReleaseYet: "Публичного релиза ещё нет",
-    notesLabel: "Примечания",
-    notesAriaTemplate: "Примечания к релизу {name} {version}",
-    downloadArchiveAriaTemplate: "Скачать архив {name}",
+    releaseLabel: "Релиз",
+    releaseAriaTemplate: "Релиз {name} {version}",
+    docsAriaTemplate: "Документация {name}",
   },
   apps: {
     core: {
@@ -117,7 +116,7 @@ export const ru: Messages = {
     brandLabel: "Документация Remy'a",
     hubTitle: "Документация",
     hubSubtitle:
-      "Устанавливайте, настраивайте и используйте десктопные приложения Remy'a для Arch Linux и Hyprland. Для каждого приложения есть отдельное руководство, список изменений и планы развития.",
+      "Устанавливайте, настраивайте и используйте десктопные приложения Remy'a для Hyprland. Для каждого приложения есть отдельное руководство, список изменений и планы развития.",
     appsHeading: "Приложения",
     uiPreview: "Превью интерфейса",
     platformHeading: "Платформа",

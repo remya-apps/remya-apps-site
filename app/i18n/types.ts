@@ -73,7 +73,6 @@ export type Messages = {
     getStarted: string;
     browseApps: string;
     previewCaption: string;
-    featuredPreviewAlt: string;
     appsHeading: string;
     appsSubtitle: string;
     notReleasedYet: string;
@@ -89,9 +88,9 @@ export type Messages = {
     betaInstallLabel: string;
     latestReleasesHeading: string;
     noPublicReleaseYet: string;
-    notesLabel: string;
-    notesAriaTemplate: string;
-    downloadArchiveAriaTemplate: string;
+    releaseLabel: string;
+    releaseAriaTemplate: string;
+    docsAriaTemplate: string;
   };
   apps: Record<
     "core" | "bar" | "screen-capture" | "launcher" | "settings" | "screen-locker",

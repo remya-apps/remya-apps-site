@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   type AppEntry,
-  archiveUrl,
   formatReleaseDate,
   products,
   releaseTagUrl,
@@ -14,7 +13,6 @@ import { InstallCommand } from "../install-command";
 import { Shape, type ShapeName } from "../shape";
 import { StageBadge } from "../stage-badge";
 
-const previewImage = "block h-auto max-h-[83%] object-contain";
 const sectionTitle =
   "text-[clamp(2.25rem,5vw,3.5rem)] leading-[1.05] font-semibold tracking-[-0.02em]";
 
@@ -46,68 +44,65 @@ function AppIcon({ app, size = "size-16" }: { app: AppEntry; size?: string }) {
   );
 }
 
-function DesktopPreview({ caption }: { caption: string }) {
+// Real widget renders from each app's showcase/; the light and dark pair follows the site theme.
+function HeroPiece({
+  name,
+  width,
+  height,
+  className,
+}: {
+  name: string;
+  width: number;
+  height: number;
+  className: string;
+}) {
+  return (["light", "dark"] as const).map((theme) => (
+    <Image
+      key={theme}
+      className={`h-auto ${className} ${theme === "light" ? "dark:hidden" : "hidden dark:block"}`}
+      src={`/art/hero-${name}-${theme}.webp`}
+      alt=""
+      width={width}
+      height={height}
+      loading="eager"
+      unoptimized
+    />
+  ));
+}
+
+function SuitePreview({ caption }: { caption: string }) {
   return (
-    <figure className="relative min-w-0">
-      <Shape
-        name="burst"
-        className="absolute -top-[8%] -right-[6%] -z-1 w-[46%] text-primary-container"
-      />
-      <Shape
-        name="clover"
-        className="absolute top-[52%] -left-[6%] -z-1 w-[22%] rotate-12 text-tertiary-container"
-      />
-      <div
-        className="relative isolate aspect-[1.48] overflow-hidden rounded-xli bg-[#252725] shadow-3 scheme-dark"
-        aria-hidden="true"
-      >
-        <Image
-          className="-z-10 object-cover"
-          src="/art/coast.webp"
-          alt=""
-          fill
-          unoptimized
-          preload
-          sizes="(max-width: 900px) 100vw, 55vw"
+    <figure className="min-w-0">
+      <div className="relative isolate aspect-[1.06]" aria-hidden="true">
+        <Shape
+          name="cookie"
+          className="absolute top-[4%] right-[1%] -z-1 w-[88%] text-primary-container"
         />
-        <div className="absolute inset-x-[3%] top-[4%] z-1 grid h-[8%] grid-cols-[1fr_auto_1fr] items-center rounded-full bg-[#18181be8] px-[1.25%] max-[520px]:h-[9%]">
-          <div className="flex items-center gap-[clamp(2px,0.35vw,6px)] text-[clamp(0.48rem,0.85vw,0.69rem)] font-semibold text-[#f9f9f7] *:grid *:aspect-square *:min-w-[clamp(0.75rem,1.4vw,1.2rem)] *:place-items-center *:rounded-full">
-            <span className="bg-[#d7f497] text-[#252e19]">1</span>
-            <span>2</span>
-            <span>3</span>
-          </div>
-          <Image
-            className={`${previewImage} w-[clamp(3.5rem,8vw,7rem)]`}
-            src="/art/clock.webp"
-            alt=""
-            width={75}
-            height={13}
-            unoptimized
-          />
-          <Image
-            className={`${previewImage} w-[clamp(1.65rem,4.5vw,3.4rem)] justify-self-end`}
-            src="/art/controls.webp"
-            alt=""
-            width={46}
-            height={22}
-            unoptimized
-          />
+        <Shape
+          name="clover"
+          className="absolute bottom-[2%] left-[1%] -z-1 w-[30%] rotate-12 text-tertiary-container"
+        />
+        <div className="absolute inset-x-0 top-[3%] flex items-center justify-between rounded-full bg-[#fef7ff] p-[0.6%] shadow-2 dark:bg-[#151218]">
+          <HeroPiece name="workspaces" width={820} height={80} className="w-[45%]" />
+          <HeroPiece name="system" width={950} height={80} className="w-[52%]" />
         </div>
-        <Image
-          className="absolute top-[20%] left-[17%] h-auto w-[35%] object-contain"
-          src="/art/agenda.webp"
-          alt=""
-          width={640}
-          height={910}
-          unoptimized
+        <HeroPiece
+          name="launcher"
+          width={1280}
+          height={945}
+          className="absolute top-[15%] left-0 w-[84%]"
         />
-        <Image
-          className="absolute top-[12%] right-[3%] h-auto w-[36%] object-contain"
-          src="/art/sidebar.webp"
-          alt=""
-          width={640}
-          height={977}
-          unoptimized
+        <HeroPiece
+          name="media"
+          width={560}
+          height={817}
+          className="absolute right-0 bottom-[5%] w-[35%] rounded-[8%/5.5%] shadow-4"
+        />
+        <HeroPiece
+          name="recording"
+          width={992}
+          height={180}
+          className="absolute bottom-[5%] left-[3%] w-[57%]"
         />
       </div>
       <figcaption className="mt-3 text-body-s text-on-surface-variant">
@@ -121,12 +116,10 @@ function AppCard({
   app,
   locale,
   t,
-  featured = false,
 }: {
   app: AppEntry;
   locale: Locale;
   t: Messages;
-  featured?: boolean;
 }) {
   const localizedTagline =
     t.apps[app.slug as keyof Messages["apps"]]?.tagline ?? app.tagline;
@@ -134,55 +127,39 @@ function AppCard({
   return (
     <article
       data-app-theme={app.slug}
-      className={`group flex flex-col gap-4 rounded-xl bg-surface-container-low p-6 text-on-surface transition-[border-radius,background-color] duration-450 ease-spatial hover:rounded-xli hover:bg-surface-container ${featured ? "lg:col-span-2 lg:flex-row lg:items-center lg:gap-8 lg:p-8" : ""}`}
+      className="group flex flex-col gap-4 rounded-xl bg-surface-container-low p-6 text-on-surface transition-[border-radius,background-color] duration-450 ease-spatial hover:rounded-xli hover:bg-surface-container lg:p-8"
     >
-      <div className="flex min-w-0 flex-1 flex-col gap-4">
-        <div className="flex items-start justify-between gap-3">
-          <AppIcon app={app} size={featured ? "size-20" : "size-16"} />
-          <StageBadge stage={app.stage} label={t.stage[app.stage]} />
-        </div>
-        <div>
-          <h3 className={`${featured ? "text-headline-m" : "text-title-l"} font-semibold`}>
-            {app.name}
-          </h3>
-          <p className="mt-1 text-label-m text-on-surface-variant">
-            {app.version && app.releaseDate
-              ? `${app.version} · ${formatReleaseDate(app.releaseDate, locale)}`
-              : t.home.notReleasedYet}
-          </p>
-        </div>
-        <p className={`text-on-surface-variant ${featured ? "text-body-l" : "text-body-m"}`}>
-          {localizedTagline}
-        </p>
-        <div className="mt-auto flex flex-wrap gap-2 pt-2">
-          <Link
-            className="btn btn-tonal"
-            href={localizeHref(locale, `/docs/${app.slug}`)}
-            aria-label={t.home.learnMoreAriaTemplate.replace("{name}", app.name)}
-          >
-            {t.home.learnMore} <Icon name="arrow" />
-          </Link>
-          {app.version ? (
-            <Link
-              className="btn btn-text"
-              href={localizeHref(locale, `/docs/${app.slug}/install`)}
-              aria-label={t.home.installAriaTemplate.replace("{name}", app.name)}
-            >
-              {t.home.installButton}
-            </Link>
-          ) : null}
-        </div>
+      <div className="flex items-start justify-between gap-3">
+        <AppIcon app={app} />
+        <StageBadge stage={app.stage} label={t.stage[app.stage]} />
       </div>
-      {featured ? (
-        <Image
-          className="hidden h-auto w-[32%] max-w-64 self-center rounded-xl lg:block"
-          src="/art/sidebar.webp"
-          alt={t.home.featuredPreviewAlt}
-          width={640}
-          height={977}
-          unoptimized
-        />
-      ) : null}
+      <div>
+        <h3 className="text-title-l font-semibold">{app.name}</h3>
+        <p className="mt-1 text-label-m text-on-surface-variant">
+          {app.version && app.releaseDate
+            ? `${app.version} · ${formatReleaseDate(app.releaseDate, locale)}`
+            : t.home.notReleasedYet}
+        </p>
+      </div>
+      <p className="text-body-l text-on-surface-variant">{localizedTagline}</p>
+      <div className="mt-auto flex flex-wrap gap-2 pt-2">
+        <Link
+          className="btn btn-tonal"
+          href={localizeHref(locale, `/docs/${app.slug}`)}
+          aria-label={t.home.learnMoreAriaTemplate.replace("{name}", app.name)}
+        >
+          {t.home.learnMore} <Icon name="arrow" />
+        </Link>
+        {app.version ? (
+          <Link
+            className="btn btn-text"
+            href={localizeHref(locale, `/docs/${app.slug}/install`)}
+            aria-label={t.home.installAriaTemplate.replace("{name}", app.name)}
+          >
+            {t.home.installButton}
+          </Link>
+        ) : null}
+      </div>
     </article>
   );
 }
@@ -195,8 +172,7 @@ function LatestReleases({ locale, t }: { locale: Locale; t: Messages }) {
       </h3>
       <ul className="m-0 list-none p-0" aria-labelledby="releases-title">
         {products.map((app) => {
-          const archive = archiveUrl(app);
-          const notes = app.version
+          const release = app.version
             ? (releaseTagUrl(app, app.version) ?? releasesUrl(app))
             : null;
           return (
@@ -222,28 +198,23 @@ function LatestReleases({ locale, t }: { locale: Locale; t: Messages }) {
                 </span>
               </span>
               <StageBadge stage={app.stage} label={t.stage[app.stage]} />
-              <span className="flex gap-1 max-[520px]:w-full max-[520px]:ps-14">
-                {notes ? (
+              <span className="flex flex-wrap gap-1 max-[520px]:w-full max-[520px]:ps-14">
+                <Link
+                  className="btn btn-text"
+                  href={localizeHref(locale, `/docs/${app.slug}`)}
+                  aria-label={t.home.docsAriaTemplate.replace("{name}", app.name)}
+                >
+                  <Icon name="book" /> {t.nav.docs}
+                </Link>
+                {release ? (
                   <a
                     className="btn btn-text"
-                    href={notes}
-                    aria-label={t.home.notesAriaTemplate
+                    href={release}
+                    aria-label={t.home.releaseAriaTemplate
                       .replace("{name}", app.name)
                       .replace("{version}", app.version ?? "")}
                   >
-                    {t.home.notesLabel} <Icon name="external" />
-                  </a>
-                ) : null}
-                {archive ? (
-                  <a
-                    className="btn btn-text"
-                    href={archive}
-                    aria-label={t.home.downloadArchiveAriaTemplate.replace(
-                      "{name}",
-                      app.name,
-                    )}
-                  >
-                    <Icon name="download" /> .tar.zst
+                    {t.home.releaseLabel} <Icon name="external" />
                   </a>
                 ) : null}
               </span>
@@ -257,16 +228,15 @@ function LatestReleases({ locale, t }: { locale: Locale; t: Messages }) {
 
 export function HomeView({ locale }: { locale: Locale }) {
   const t = getMessages(locale);
-  const [bar, ...others] = products;
 
   return (
     <div className="flex flex-col gap-[clamp(4rem,9vw,7.5rem)]">
       <section className="grid items-center gap-[clamp(2.5rem,5vw,5rem)] pt-[clamp(2.5rem,7vw,6rem)] lg:grid-cols-[0.9fr_1.1fr]">
         <div className="flex flex-col items-start gap-6">
-          <p className="inline-flex h-8 items-center gap-2 rounded-sm bg-surface-container-high px-3 text-label-l font-medium text-on-surface-variant">
+          <p className="inline-flex min-h-8 items-center gap-2 rounded-sm bg-surface-container-high px-3 text-label-l font-medium text-on-surface-variant">
             <Shape name="sunny" className="size-4 text-primary" /> {t.home.heroBadge}
           </p>
-          <h1 className="text-[clamp(3.25rem,8vw,6.25rem)] leading-[0.92] font-semibold tracking-[-0.035em] [font-stretch:110%]">
+          <h1 className="text-[clamp(3.25rem,8vw,6.25rem)] leading-[1.05] font-semibold tracking-[-0.035em] [font-stretch:110%]">
             {t.home.heroTitlePrefix}
             <span className="text-primary">{t.home.heroTitleAccent}</span>
           </h1>
@@ -285,7 +255,7 @@ export function HomeView({ locale }: { locale: Locale }) {
             </a>
           </div>
         </div>
-        <DesktopPreview caption={t.home.previewCaption} />
+        <SuitePreview caption={t.home.previewCaption} />
       </section>
 
       <section className="scroll-mt-24" id="apps" aria-labelledby="apps-title">
@@ -297,9 +267,8 @@ export function HomeView({ locale }: { locale: Locale }) {
             {t.home.appsSubtitle}
           </p>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {bar ? <AppCard app={bar} locale={locale} t={t} featured /> : null}
-          {others.map((app) => (
+        <div className="grid gap-4 sm:grid-cols-2">
+          {products.map((app) => (
             <AppCard key={app.slug} app={app} locale={locale} t={t} />
           ))}
         </div>

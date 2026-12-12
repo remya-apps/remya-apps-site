@@ -57,15 +57,14 @@ export const ja: Messages = {
     ariaLabelTemplate: "{label} のコマンドをコピー",
   },
   home: {
-    heroBadge: "Arch Linux 上の Hyprland 向けに制作",
-    heroTitlePrefix: "Linux を、もっと",
-    heroTitleAccent: "自分らしく。",
+    heroBadge: "Material\u00a03 Expressive デザイン、Rust 製エンジン",
+    heroTitlePrefix: "揃えよう、",
+    heroTitleAccent: "Hyprland 環境。",
     heroSubtitle:
-      "Linux と Hyprland 向けのデスクトップアプリ。ステータスバー、スクリーンキャプチャ、ランチャー、設定アプリを、すべて Material\u00a03 Expressive で統一。必要なアプリだけをインストールできます。",
+      "ウィンドウ管理は Hyprland に。Remy'a は、ステータスバー、ランチャー、スクリーンキャプチャ、設定アプリを共通のテーマで揃えます。必要なアプリだけをインストールできます。",
     getStarted: "はじめる",
     browseApps: "アプリ一覧を見る",
-    previewCaption: "カレンダーとクイック設定を開いた状態の Remy'a Bar",
-    featuredPreviewAlt: "Remy'a Bar のクイック設定パネル",
+    previewCaption: "Remy'a Bar、Launcher、Screen Capture",
     appsHeading: "アプリ紹介",
     appsSubtitle:
       "各アプリは単体で動作します。必要なものだけを選んで使い始め、後から追加できます。",
@@ -83,9 +82,9 @@ export const ja: Messages = {
     betaInstallLabel: "Bar、Screen Capture、Launcher（ベータ版）",
     latestReleasesHeading: "最新リリース",
     noPublicReleaseYet: "公開リリースはまだありません",
-    notesLabel: "ノート",
-    notesAriaTemplate: "{name} {version} のリリースノート",
-    downloadArchiveAriaTemplate: "{name} のアーカイブをダウンロード",
+    releaseLabel: "リリース",
+    releaseAriaTemplate: "{name} {version} のリリースページ",
+    docsAriaTemplate: "{name} のドキュメント",
   },
   apps: {
     core: {
@@ -117,7 +116,7 @@ export const ja: Messages = {
     brandLabel: "Remy'a Docs",
     hubTitle: "ドキュメント",
     hubSubtitle:
-      "Arch Linux と Hyprland 向けの Remy'a デスクトップアプリのインストール方法、使い方、活用ガイド。各アプリのガイド、変更履歴、今後の計画も掲載しています。",
+      "Hyprland 向けの Remy'a デスクトップアプリのインストール方法、使い方、活用ガイド。各アプリのガイド、変更履歴、今後の計画も掲載しています。",
     appsHeading: "アプリ",
     uiPreview: "UI プレビュー",
     platformHeading: "プラットフォーム",

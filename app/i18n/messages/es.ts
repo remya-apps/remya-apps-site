@@ -57,16 +57,14 @@ export const es: Messages = {
     ariaLabelTemplate: "Copiar comando para {label}",
   },
   home: {
-    heroBadge: "Hecho para Hyprland en Arch Linux",
-    heroTitlePrefix: "Haz que Linux se sienta ",
-    heroTitleAccent: "tuyo.",
+    heroBadge: "Material\u00a03 Expressive con motor en Rust",
+    heroTitlePrefix: "El resto de tu ",
+    heroTitleAccent: "escritorio Hyprland.",
     heroSubtitle:
-      "Aplicaciones de escritorio para Linux e Hyprland. Una barra de estado, captura de pantalla, un lanzador y configuración, todo en Material\u00a03 Expressive. Instala solo las que quieras.",
+      "Hyprland gestiona tus ventanas. Remy'a añade barra de estado, lanzador, captura de pantalla y configuración con un mismo tema. Instala solo las que quieras.",
     getStarted: "Comenzar",
     browseApps: "Ver aplicaciones",
-    previewCaption:
-      "Remy'a Bar con el calendario y la Configuración rápida abiertos",
-    featuredPreviewAlt: "Panel de Configuración rápida de Remy'a Bar",
+    previewCaption: "Remy'a Bar, Launcher y Screen Capture",
     appsHeading: "Conoce las aplicaciones.",
     appsSubtitle:
       "Cada aplicación funciona de forma independiente. Elige las que necesites y añade más después.",
@@ -84,9 +82,9 @@ export const es: Messages = {
     betaInstallLabel: "Bar, Screen Capture y Launcher (Beta)",
     latestReleasesHeading: "Últimos lanzamientos",
     noPublicReleaseYet: "Sin lanzamiento público aún",
-    notesLabel: "Notas",
-    notesAriaTemplate: "Notas de lanzamiento de {name} {version}",
-    downloadArchiveAriaTemplate: "Descargar el archivo de {name}",
+    releaseLabel: "Versión",
+    releaseAriaTemplate: "Versión {version} de {name}",
+    docsAriaTemplate: "Documentación de {name}",
   },
   apps: {
     core: {
@@ -118,7 +116,7 @@ export const es: Messages = {
     brandLabel: "Remy'a Docs",
     hubTitle: "Documentación",
     hubSubtitle:
-      "Instala, usa y saca el máximo partido a las aplicaciones de escritorio Remy'a para Arch Linux e Hyprland. Cada aplicación tiene su propia guía, con registros de cambios y hojas de ruta incluidos.",
+      "Instala, usa y saca el máximo partido a las aplicaciones de escritorio Remy'a para Hyprland. Cada aplicación tiene su propia guía, con registros de cambios y hojas de ruta incluidos.",
     appsHeading: "Aplicaciones",
     uiPreview: "Vista previa de UI",
     platformHeading: "Plataforma",

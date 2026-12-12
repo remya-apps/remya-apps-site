@@ -57,15 +57,14 @@ export const de: Messages = {
     ariaLabelTemplate: "Befehl für {label} kopieren",
   },
   home: {
-    heroBadge: "Gemacht für Hyprland auf Arch Linux",
-    heroTitlePrefix: "Mach Linux zu ",
-    heroTitleAccent: "deinem.",
+    heroBadge: "Material\u00a03 Expressive mit Rust-Kern",
+    heroTitlePrefix: "Der Rest deines ",
+    heroTitleAccent: "Hyprland-Desktops.",
     heroSubtitle:
-      "Desktop-Apps für Linux und Hyprland. Eine Statusleiste, Bildschirmaufnahme, ein Launcher und Einstellungen – alles in Material\u00a03 Expressive. Installiere nur die Apps, die du brauchst.",
+      "Hyprland verwaltet deine Fenster. Remy'a ergänzt Statusleiste, Launcher, Bildschirmaufnahme und Einstellungen mit einem gemeinsamen Design. Installiere nur die Apps, die du brauchst.",
     getStarted: "Loslegen",
     browseApps: "Apps durchsuchen",
-    previewCaption: "Remy'a Bar mit geöffnetem Kalender und Schnelleinstellungen",
-    featuredPreviewAlt: "Schnelleinstellungen von Remy'a Bar",
+    previewCaption: "Remy'a Bar, Launcher und Screen Capture",
     appsHeading: "Entdecke die Apps.",
     appsSubtitle:
       "Jede App funktioniert eigenständig. Wähle die aus, die du brauchst, und ergänze später weitere.",
@@ -83,9 +82,9 @@ export const de: Messages = {
     betaInstallLabel: "Bar, Screen Capture und Launcher (Beta)",
     latestReleasesHeading: "Neueste Versionen",
     noPublicReleaseYet: "Noch keine öffentliche Version",
-    notesLabel: "Hinweise",
-    notesAriaTemplate: "Versionshinweise für {name} {version}",
-    downloadArchiveAriaTemplate: "{name}-Archiv herunterladen",
+    releaseLabel: "Release",
+    releaseAriaTemplate: "Release-Seite für {name} {version}",
+    docsAriaTemplate: "Doku zu {name}",
   },
   apps: {
     core: {
@@ -117,7 +116,7 @@ export const de: Messages = {
     brandLabel: "Remy'a Doku",
     hubTitle: "Dokumentation",
     hubSubtitle:
-      "Installiere, nutze und hole mehr aus den Remy'a-Desktop-Apps für Arch Linux und Hyprland heraus. Jede App hat ihr eigenes Handbuch – inklusive Änderungsprotokollen und Plänen.",
+      "Installiere, nutze und hole mehr aus den Remy'a-Desktop-Apps für Hyprland heraus. Jede App hat ihr eigenes Handbuch – inklusive Änderungsprotokollen und Plänen.",
     appsHeading: "Apps",
     uiPreview: "UI-Vorschau",
     platformHeading: "Plattform",

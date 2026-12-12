@@ -54,15 +54,14 @@ export const zhCN: Messages = {
     ariaLabelTemplate: "复制 {label} 的安装命令",
   },
   home: {
-    heroBadge: "专为 Arch Linux 上的 Hyprland 打造",
-    heroTitlePrefix: "让 Linux 更像",
-    heroTitleAccent: "你的桌面。",
+    heroBadge: "Material\u00a03 Expressive 设计，Rust 驱动",
+    heroTitlePrefix: "补全你的 ",
+    heroTitleAccent: "Hyprland 桌面。",
     heroSubtitle:
-      "面向 Linux 与 Hyprland 的桌面应用套件。包含状态栏、屏幕截图与录制、启动器和系统设置，全部采用 Material\u00a03 Expressive 设计，按需安装即可。",
+      "Hyprland 管理窗口，Remy'a 补上状态栏、启动器、屏幕截图与录制和系统设置。所有应用共享同一套主题，按需安装即可。",
     getStarted: "快速开始",
     browseApps: "浏览应用",
-    previewCaption: "开启了日历与快捷设置的 Remy'a Bar",
-    featuredPreviewAlt: "Remy'a Bar 快捷设置面板",
+    previewCaption: "Remy'a Bar、Launcher 与 Screen Capture",
     appsHeading: "认识这些应用。",
     appsSubtitle: "每个应用都可独立运行。按需选择，随时再添。",
     notReleasedYet: "设计预览 · 暂未公开发布",
@@ -78,9 +77,9 @@ export const zhCN: Messages = {
     betaInstallLabel: "Bar、Screen Capture 和 Launcher（Beta）",
     latestReleasesHeading: "最新发布",
     noPublicReleaseYet: "暂未公开发布",
-    notesLabel: "说明",
-    notesAriaTemplate: "{name} {version} 的发布说明",
-    downloadArchiveAriaTemplate: "下载 {name} 归档包",
+    releaseLabel: "发布页",
+    releaseAriaTemplate: "{name} {version} 的发布页",
+    docsAriaTemplate: "{name} 文档",
   },
   apps: {
     core: {
@@ -112,7 +111,7 @@ export const zhCN: Messages = {
     brandLabel: "Remy'a Docs",
     hubTitle: "文档中心",
     hubSubtitle:
-      "了解如何在 Arch Linux 和 Hyprland 上安装、使用并充分发挥 Remy'a 桌面应用的作用。每款应用均配有独立指南、更新日志与发展规划。",
+      "了解如何在 Hyprland 上安装、使用并充分发挥 Remy'a 桌面应用的作用。每款应用均配有独立指南、更新日志与发展规划。",
     appsHeading: "应用",
     uiPreview: "界面预览",
     platformHeading: "平台",

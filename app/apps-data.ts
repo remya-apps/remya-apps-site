@@ -52,12 +52,6 @@ export function releaseTagUrl(app: AppEntry, version: string): string | null {
     : null;
 }
 
-export function archiveUrl(app: AppEntry): string | null {
-  return app.repository && app.version && app.archiveName
-    ? `${GITHUB_OWNER}/${app.repository}/releases/download/${app.version}/${app.archiveName}`
-    : null;
-}
-
 export function checksumsUrl(app: AppEntry): string | null {
   return app.repository && app.version
     ? `${GITHUB_OWNER}/${app.repository}/releases/download/${app.version}/SHA256SUMS`

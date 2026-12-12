@@ -57,15 +57,14 @@ export const en: Messages = {
     ariaLabelTemplate: "Copy command for {label}",
   },
   home: {
-    heroBadge: "Made for Hyprland on Arch Linux",
-    heroTitlePrefix: "Make Linux feel like ",
-    heroTitleAccent: "yours.",
+    heroBadge: "Material\u00a03 Expressive, powered by Rust",
+    heroTitlePrefix: "The rest of your ",
+    heroTitleAccent: "Hyprland desktop.",
     heroSubtitle:
-      "Desktop apps for Linux and Hyprland. A status bar, screen capture, a launcher and settings, all in Material\u00a03 Expressive. Install only the ones you want.",
+      "Hyprland manages your windows. Remy'a adds a status bar, launcher, screen capture and settings that share one theme. Install only the ones you want.",
     getStarted: "Get started",
     browseApps: "Browse apps",
-    previewCaption: "Remy'a Bar with its calendar and Quick Settings open",
-    featuredPreviewAlt: "Remy'a Bar Quick Settings panel",
+    previewCaption: "Remy'a Bar, Launcher and Screen Capture",
     appsHeading: "Meet the apps.",
     appsSubtitle:
       "Every app works on its own. Pick the ones you need and add more later.",
@@ -83,9 +82,9 @@ export const en: Messages = {
     betaInstallLabel: "Bar, Screen Capture and Launcher (Beta)",
     latestReleasesHeading: "Latest releases",
     noPublicReleaseYet: "No public release yet",
-    notesLabel: "Notes",
-    notesAriaTemplate: "Release notes for {name} {version}",
-    downloadArchiveAriaTemplate: "Download the {name} archive",
+    releaseLabel: "Release",
+    releaseAriaTemplate: "Release page for {name} {version}",
+    docsAriaTemplate: "{name} docs",
   },
   apps: {
     core: {
@@ -117,7 +116,7 @@ export const en: Messages = {
     brandLabel: "Remy'a Docs",
     hubTitle: "Documentation",
     hubSubtitle:
-      "Install, use, and get more out of Remy'a desktop apps for Arch Linux and Hyprland. Each app has its own guide, with changelogs and plans included.",
+      "Install, use, and get more out of Remy'a desktop apps for Hyprland. Each app has its own guide, with changelogs and plans included.",
     appsHeading: "Apps",
     uiPreview: "UI preview",
     platformHeading: "Platform",

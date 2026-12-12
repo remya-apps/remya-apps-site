@@ -2,7 +2,6 @@ const icons = {
   arrow: "M5 12h14m-6-6 6 6-6 6",
   down: "M12 5v14m-6-6 6 6 6-6",
   external: "M14 4h6v6m0-6-9 9m7 1v6H4V6h6",
-  download: "M12 4v11m-5-5 5 5 5-5M5 20h14",
   copy: "M9 9h11v11H9zM5 15H4V4h11v1",
   book: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zm0 15A1.5 1.5 0 0 0 6.5 21H19",
   code: "m8 8-4 4 4 4m8-8 4 4-4 4m-6 3 4-14",
