@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Screen Capture.
+Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Screen Capture. The NixOS module includes it.
 
 = Install
 
@@ -16,6 +16,13 @@ Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or up
     #raw("paru -S remya-core remya-screen-capture", block: true, lang: "fish")
     Install the required system packages (the second line is only needed for screen recording and the video editor):
     #raw("sudo pacman -S grim wl-clipboard gtk-layer-shell wayland wayland-protocols inter-font fontconfig\nsudo pacman -S gpu-screen-recorder ffmpeg mpv libepoxy", block: true, lang: "fish")
+  ]),
+  tab("NixOS (flake)", [
+    Add the Screen Capture release to the inputs of your system's `flake.nix` and its module to your `modules` list. The module already includes the matching Core, so you don't add Core yourself:
+    #nix-install("screen-capture")
+    Then rebuild, using your own host name:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    The tools for screenshots, recording and video trimming come with the package.
   ]),
   tab("Other Linux (Release archive)", [
     Install Core first, then download `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases], and run:
@@ -64,3 +71,5 @@ Shortcuts inside the app are listed on the #link("/docs/screen-capture/screensho
 = Update
 
 Update with your AUR helper (for example `paru -Syu`), or repeat the archive steps with a newer release.
+
+On NixOS, change the version in the release URL in your `flake.nix` and rebuild. If you use several Remy'a apps, update them together so they share the same Core.

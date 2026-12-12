@@ -258,6 +258,35 @@
   ).join(" &&\n"), block: true, lang: "fish")
 }
 
+// Flake inputs and modules for the given apps. Each release ships a Nix asset named after its repository.
+#let nix-install(..slugs) = {
+  let apps = slugs.pos().map(_find-app)
+  let inputs = apps.map(app => {
+    let version = app.version.trim("v", at: start)
+    let asset = app.repository + "-" + version + "-nix-x86_64.tar.gz"
+    let url = _apps-data.githubOwner + "/" + app.repository + "/releases/download/" + app.version + "/" + asset
+    "    " + app.repository + ".url = \"tarball+" + url + "\";"
+  })
+  let modules = apps.map(app => "        inputs." + app.repository + ".nixosModules.default")
+  raw((
+    "{",
+    "  inputs = {",
+    "    # Keep your existing inputs here.",
+    ..inputs,
+    "  };",
+    "",
+    "  outputs = { nixpkgs, ... }@inputs: {",
+    "    nixosConfigurations.my-host = nixpkgs.lib.nixosSystem {",
+    "      modules = [",
+    "        ./configuration.nix",
+    ..modules,
+    "      ];",
+    "    };",
+    "  };",
+    "}",
+  ).join("\n"), block: true, lang: "nix")
+}
+
 #let app-meta(slug) = context {
   let app = _find-app(slug)
   let owner = _apps-data.githubOwner

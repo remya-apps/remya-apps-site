@@ -2,7 +2,7 @@
 
 #title[Architecture]
 
-Core is the shared backend for every Remy'a app on Arch Linux and Hyprland (Rust 2024, D-Bus, Dart CLI). Every app talks directly to the versioned session D-Bus API `top.remya.Core1` at `/top/remya/Core1` rather than depending on another GUI app. This keeps Bar, Screen Capture, Launcher and Settings decoupled.
+Core is the shared backend for every Remy'a app on Hyprland (Rust 2024, D-Bus, Dart CLI). Every app talks directly to the versioned session D-Bus API `top.remya.Core1` at `/top/remya/Core1` rather than depending on another GUI app. This keeps Bar, Screen Capture, Launcher and Settings decoupled.
 
 #warning[
   Core is in Beta. Interfaces and configuration keys can change between releases.

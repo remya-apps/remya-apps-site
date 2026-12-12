@@ -2,7 +2,7 @@
 
 #title[Remy'a Settings]
 
-Remy'a Settings is a Material Design 3 Expressive settings app for your Hyprland desktop on Arch Linux. It brings displays, sound, power, devices, network, appearance and more into one window, and gives you a single place to open the settings of every installed Remy'a app.
+Remy'a Settings is a Material Design 3 Expressive settings app for your Hyprland desktop. It brings displays, sound, power, devices, network, appearance and more into one window, and gives you a single place to open the settings of every installed Remy'a app.
 
 #warning[
   Settings is an *early development preview* (`Dev`). The pages in this release are implemented. A control stays disabled when this hardware, service or permission cannot use it.

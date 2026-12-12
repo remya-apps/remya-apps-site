@@ -28,7 +28,7 @@ This release lists 487 controls on 56 pages, and every one of them is marked ava
   [Time & language], [14 / 14], [Clock, time zone, automatic time, language, region format, and Remy'a time and date formats.],
   [Accessibility], [10 / 10], [Text size, magnifier, Orca preferences, key repeat and Num Lock.],
   [Privacy & security], [7 / 7], [Passkeys on a USB security key, and which folders LocalSearch indexes.],
-  [System updates], [9 / 9], [Check for Arch package updates and install them.],
+  [System updates], [9 / 9], [Check for Arch package updates and install them (Arch Linux only).],
 )
 
 = Remy'a apps

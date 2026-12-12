@@ -1,6 +1,6 @@
 {
   "collections": [
-    { "slug": "start", "kind": "guide", "title": "Get started", "description": "Choose apps, install them on Arch Linux and Hyprland, and keep them up to date." },
+    { "slug": "start", "kind": "guide", "title": "Get started", "description": "Choose apps, install them on Arch Linux, NixOS or another distribution, and keep them up to date." },
     { "slug": "bar", "kind": "app", "title": "Remy'a Bar", "description": "Status bar, Quick Settings, on-screen volume and brightness, and notifications." },
     { "slug": "screen-capture", "kind": "app", "title": "Remy'a Screen Capture", "description": "Screenshots, scrolling capture, annotation, screen recording, and color picking." },
     { "slug": "launcher", "kind": "app", "title": "Remy'a Launcher", "description": "Open apps, files, and websites, calculate, pick emoji, and reuse your clipboard." },

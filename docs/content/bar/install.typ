@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.4.1` requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Bar.
+  Bar `v0.4.1` requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Bar. The NixOS module includes it.
 ]
 
 = Install
@@ -17,13 +17,19 @@
     Or build from source:
     #raw("paru -S remya-core remya-bar", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    Add the Bar release to the inputs of your system's `flake.nix` and its module to your `modules` list. The module already includes the matching Core, so you don't add Core yourself:
+    #nix-install("bar")
+    Then rebuild, using your own host name:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+  ]),
   tab("Other Linux (Release archive)", [
     Install Core first, then download `remya_bar-0.4.1-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[GitHub Releases]. Check the download, unpack it and run the installer:
     #archive-install("bar")
   ]),
 )
 
-For GPU usage on NVIDIA cards, also install `nvidia-utils`. For AI subscription usage rings, install `codexbar-cli`. Both are optional.
+On Arch Linux, for GPU usage on NVIDIA cards, also install `nvidia-utils`. For AI subscription usage rings, install `codexbar-cli`. Both are optional.
 
 = Start automatically
 
@@ -35,9 +41,19 @@ To turn it back on:
 
 #raw("systemctl --user enable --now top.remya.bar.service", block: true, lang: "fish")
 
+On NixOS, services are part of your system configuration. To stop Bar from starting on its own, add this to `configuration.nix` (with `lib` among its arguments) and rebuild:
+
+```nix
+systemd.user.services."top.remya.bar".wantedBy = lib.mkForce [ ];
+```
+
 = Set up keyboard bindings
 
 To control Bar from your keyboard, add the bindings below to your Hyprland config (`~/.config/hypr/hyprland.lua`) so your keys open Quick Settings and show the volume and brightness pop-ups. Each binding simply tells Bar which key was pressed.
+
+#note[
+  The bindings use `gdbus`, which NixOS doesn't install by default. Add `environment.systemPackages = [ pkgs.glib ];` to `configuration.nix` first.
+]
 
 #kbd("Super") + #kbd("A") toggles the Quick Settings sidebar. The media and brightness keys on your keyboard change volume and brightness and show Bar's pop-up; they also work while the screen is locked, and volume and brightness repeat while held. You can also drag the volume and brightness pop-up sliders directly with the mouse.
 
@@ -91,3 +107,5 @@ You can change the volume and brightness step sizes in #link("/docs/bar/settings
 = Update
 
 If you installed from the AUR, update with your AUR helper as usual. Always update Core before Bar.
+
+On NixOS, change the version in the release URL in your `flake.nix` and rebuild. If you use several Remy'a apps, update them together so they share the same Core.

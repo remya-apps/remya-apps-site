@@ -2,7 +2,7 @@
 
 #title[Get started]
 
-Remy'a Apps is a suite of Material Design 3 Expressive desktop apps for Hyprland on Arch Linux. Each app is installed and runs on its own, so you can pick only the ones you want.
+Remy'a Apps is a suite of Material Design 3 Expressive desktop apps for Hyprland. Each app is installed and runs on its own, so you can pick only the ones you want.
 
 = The apps
 
@@ -15,9 +15,9 @@ Every app also needs *Remy'a Core*. You don't choose it like the apps above: it 
 
 = Requirements
 
-- Arch Linux on a 64-bit PC (`x86_64`), or a compatible distribution.
+- Arch Linux, NixOS or another Linux distribution on a 64-bit PC (`x86_64`).
 - A Hyprland session.
-- An AUR helper such as `paru` or `yay` — or, if you prefer, you can install from the downloadable release archives instead.
+- On Arch Linux, an AUR helper such as `paru` or `yay`. On NixOS, a flake-based system configuration. On other distributions, you install from the downloadable release archives.
 
 = Maturity
 
