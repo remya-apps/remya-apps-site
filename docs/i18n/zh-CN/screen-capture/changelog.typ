@@ -2,6 +2,16 @@
 
 #title[更新日志]
 
+= v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *屏幕标尺*：`remya_screen_capture ruler` 测量距离与面积。它会吸附到附近的边缘，在缩放后的显示器上可以报告逻辑像素或物理像素。
+- 在录制开始前，于录制准备栏中选择麦克风。
+- 截图文件名遵循一种模式。默认值为 `Screenshot_{date}_{time}`。
+- 标注编辑器新增聚光灯与圆角矩形。
+- 如果某项已保存的设置无效，Screen Capture 会在捕获开始前报告。
+- 需要 Remy'a Core `v0.5.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub 发布说明]
+
 = v0.5.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - 文字与二维码捕获模式会从区域或窗口复制识别出的文字或解码后的二维码。文字识别离线运行（PP-OCRv6），提供快速、均衡与精确模型。

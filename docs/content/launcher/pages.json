@@ -8,7 +8,7 @@
     { "slug": "clipboard", "file": "clipboard.typ", "title": "Clipboard history", "description": "Browse, pin and reuse everything you copied." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Adjust clipboard, emoji, file search, web and theme options." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Launcher release." },
-    { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Deferred features and upcoming work after v0.2.0." }
+    { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Deferred features and upcoming work after v0.3.0." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [
     { "slug": "cli", "file": "cli.typ", "title": "Command line", "description": "Every command-line option Launcher accepts." },

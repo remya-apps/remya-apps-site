@@ -6,9 +6,13 @@ Abre la configuración de Screen Capture desde la acción *Configuración* de su
 
 #raw("remya_screen_capture --settings", block: true, lang: "fish")
 
+#html.elem("h2", attrs: (id: "screenshots"))[Capturas de pantalla]
+
+El nombre de archivo que se usa cuando se guarda una captura. El predeterminado es `Screenshot_{date}_{time}`. Un nombre también puede usar `{year}`, `{month}`, `{day}`, `{hour}`, `{minute}`, `{second}`, `{width}` y `{height}`. No puede contener `/` y puede tener como máximo 200 caracteres.
+
 = Grabación
 
-Si el audio del sistema, el micrófono y el cursor del ratón se graban de forma predeterminada.
+Si el audio del sistema, el micrófono y el cursor del ratón se graban de forma predeterminada. El propio micrófono se elige en la barra de preparación de la grabación.
 
 = Selector de color
 
@@ -31,3 +35,7 @@ Elige entre *Inicio rápido* (predeterminado) y *Bajo demanda*. Inicio rápido m
 = Tema
 
 El tema Material se comparte con tus otras aplicaciones Remy'a mediante #link("/docs/core")[Remy'a Core].
+
+#note[
+  Si un ajuste guardado no es válido, Screen Capture muestra el problema en una ventana antes de que empiece la captura. Corrige el ajuste y vuelve a ejecutar el mismo comando.
+]

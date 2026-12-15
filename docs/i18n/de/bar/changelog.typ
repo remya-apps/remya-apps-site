@@ -2,6 +2,15 @@
 
 #title[Änderungsprotokoll]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *Arbeitsbereiche*: Zeige auf einen Arbeitsbereich, um seine Fenster in der Vorschau zu sehen, und ziehe ein Fenster auf einen anderen Arbeitsbereich.
+- *Ablage*: Eine leere Ablage bleibt kompakt. Liegen Einträge darin, sitzt eine Vorschau neben der Liste, einschließlich hervorgehobenem Code und Bildern.
+- *Wetter*: Das Stundendiagramm zeichnet den Niederschlag hinter die Temperaturlinie.
+- *Schnelleinstellungen*: Eine Kachel Bildschirmlineal öffnet das Lineal in #link("/docs/screen-capture")[Screen Capture] 0.6.0 oder neuer.
+- *Upgrade*: Enthalten die Bar-Einstellungen bereits eine `[actions]`-Tabelle, füge `ruler = ""` hinzu, damit die Kachel Bildschirmlineal ihren Standardbefehl behält.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Versionshinweise]
+
 = v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Die Kacheln Bildschirmaufnahme und Farbwähler in den Schnelleinstellungen wurden mit Screen Capture v0.5.0 korrigiert.

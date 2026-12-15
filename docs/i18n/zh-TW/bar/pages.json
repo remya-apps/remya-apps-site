@@ -7,32 +7,32 @@
     "index": {
       "title": "概覽",
       "description": "專為 Hyprland 打造的流暢狀態列，整合工作區、媒體、系統狀態、天氣、日曆、Tasks、通知與快速設定。",
-      "sourceHash": "8693828c69dd6f4d"
+      "sourceHash": "cbf667c0643aacb1"
     },
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Bar、設定開機自動啟動，並配置 Hyprland 快捷鍵。",
-      "sourceHash": "7a0d5fcc6cc30ba9"
+      "sourceHash": "35c1d065d2af0808"
     },
     "using-bar": {
       "title": "使用 Bar",
       "description": "了解狀態列各區塊顯示的內容，以及其面板、快速設定與彈出視窗的功能。",
-      "sourceHash": "5e7bf101b3c808af"
+      "sourceHash": "09efdecc88dcd6ae"
     },
     "settings": {
       "title": "設定",
       "description": "開啟設定視窗，查看各個設定分頁可調整的項目。",
-      "sourceHash": "d755e72f298edb86"
+      "sourceHash": "4026db5370cfebe1"
     },
     "changelog": {
       "title": "更新日誌",
       "description": "Bar 各個版本的變更紀錄。",
-      "sourceHash": "eb1dc34271f58ed7"
+      "sourceHash": "7f07b7838167a3e9"
     },
     "cli": {
       "title": "命令列",
       "description": "Bar 支援的命令列旗標、設定頁面 ID 與 D-Bus 快捷鍵訊號。",
-      "sourceHash": "7da5c6db08a6eadb"
+      "sourceHash": "2cd126e0670378f0"
     },
     "internals": {
       "title": "設定與內部架構",

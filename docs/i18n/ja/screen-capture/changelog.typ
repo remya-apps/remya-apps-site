@@ -2,6 +2,16 @@
 
 #title[変更履歴]
 
+= v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *画面ルーラー*: `remya_screen_capture ruler` は距離と面積を測ります。近くの端にスナップし、スケールされたディスプレイでは論理ピクセルまたは物理ピクセルで表示できます。
+- 録画を始める前に、録画セットアップバーでマイクを選びます。
+- スクリーンショットのファイル名はパターンに従います。既定は `Screenshot_{date}_{time}` です。
+- 注釈エディターにスポットライトと角丸の矩形が加わりました。
+- 保存済み設定が無効な場合、Screen Capture はキャプチャ開始前にそれを報告します。
+- Remy'a Core `v0.5.0` が必要です。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub のリリースノート]
+
 = v0.5.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - テキストと QR のキャプチャモードは、領域またはウィンドウから認識したテキスト、またはデコードした QR コードをコピーします。文字認識はオフライン（PP-OCRv6）で、Fast、Balanced、Accurate のモデルがあります。

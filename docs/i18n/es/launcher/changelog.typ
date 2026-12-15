@@ -2,6 +2,14 @@
 
 #title[Registro de cambios]
 
+= v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- Aritmética de fechas: suma o resta una duración, compara dos fechas y convierte una hora entre zonas.
+- Fija un tipo de cálculo (Matemáticas, Unidades, Divisas, Fecha o Bits) para que la siguiente entrada permanezca en ese tipo. Las entradas del historial fijadas siguen fijadas después de cerrar y volver a abrir Launcher.
+- Los resultados de archivos usan los iconos de archivo Material compartidos. Las vistas previas incluyen imágenes SVG y de mapa de bits.
+- Requiere Remy'a Core `v0.5.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Notas de lanzamiento en GitHub]
+
 = v0.2.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Las aplicaciones, los archivos, los marcadores y el historial del navegador comparten una clasificación, de modo que *Todo* muestra primero el resultado más relevante.

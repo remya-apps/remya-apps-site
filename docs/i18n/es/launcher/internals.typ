@@ -43,16 +43,16 @@ Páginas registradas para `remya_launcher --settings <page>` (también mostradas
 
 - *Archivos*: la búsqueda de contenido usa `ripgrep`; la acción *Copiar archivo* usa `wl-copy` de `wl-clipboard`.
 - *Web*: índice local del historial y marcadores de Firefox y Chromium (con favicons persistentes), creado únicamente para los perfiles activados.
-- *Calculadora*: `fend-core` con masa molar química y conversiones de concentración; tipos de cambio del BCE (opcional).
+- *Calculadora*: `fend-core` con masa molar química y conversiones de concentración, aritmética de fechas y tipos de cambio del BCE (opcional). Un tipo de cálculo fijado y las entradas del historial fijadas se guardan con el historial.
 - *Caracteres*: datos sin conexión de Emoji 18.0 en 7 idiomas. El catálogo de símbolos se genera con el mismo esquema y usa la misma búsqueda.
 
 = Dependencias
 
-- *Requeridas*: Remy'a Core `v0.4.0`, `gtk-layer-shell`, `inter-font`.
+- *Requeridas*: Remy'a Core `v0.5.0`, `gtk-layer-shell`, `inter-font`.
 - *Opcionales*: `ripgrep`, `wl-clipboard`.
 
 = Pila tecnológica
 
-Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell. Licenciado bajo PolyForm Noncommercial 1.0.0.
+Flutter 3.50.2, Rust 2024, SQLite y gtk-layer-shell. Licenciado bajo PolyForm Noncommercial 1.0.0.
 
 Código fuente: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher].

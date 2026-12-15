@@ -4,6 +4,38 @@
 
 Historial de lanzamientos de toda la suite, del más reciente al más antiguo. Cada aplicación también tiene su propio registro de cambios: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- Mide distancias y áreas con la regla de pantalla. Elige un micrófono antes de grabar, nombra los archivos de captura a partir de un patrón y anota con focos y rectángulos redondeados.
+- La configuración no válida se informa antes de que empiece la captura.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[Notas de lanzamiento], #link("/docs/screen-capture")[Documentación de Screen Capture]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- Aritmética de fechas, un tipo de cálculo que puedes fijar y un historial de la calculadora que permanece fijado. Los resultados de archivos usan iconos compartidos y vistas previas de SVG e imágenes de mapa de bits.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Notas de lanzamiento], #link("/docs/launcher")[Documentación de Launcher]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- Previsualiza las ventanas desde la píldora de un espacio de trabajo y arrástralas a otro espacio de trabajo. El estante muestra una vista previa del archivo, y el pronóstico por hora representa la precipitación junto con la temperatura.
+- Un mosaico de Configuración rápida abre la regla de pantalla cuando Screen Capture 0.6.0 está instalado. Si la configuración de Bar ya contiene una tabla `[actions]`, añade `ruler = ""`.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Notas de lanzamiento], #link("/docs/bar")[Documentación de Bar]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- Las instantáneas gestionadas siguen un cambio del sistema verificado sin volver a escribirlo en el escritorio. Las confirmaciones pendientes y las escrituras fallidas se mantienen.
+- Temas de código compartidos, iconos de archivo Material y vistas previas de imágenes. Los registros de aplicaciones modificados se aplican en la siguiente solicitud.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Notas de lanzamiento], #link("/docs/core")[Documentación de Core]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- Temas de código compartidos para claro y oscuro, y un aviso más sencillo cuando la configuración guardada no coincide con el sistema.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Notas de lanzamiento], #link("/docs/settings")[Documentación de Settings]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

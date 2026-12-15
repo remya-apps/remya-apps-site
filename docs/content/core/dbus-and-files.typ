@@ -14,7 +14,7 @@
 - `remyad`, `remya-core-update` and `remya` are installed into `$XDG_DATA_HOME/remya/remya_core/`, with `~/.local/bin/remya` symlinked.
 - Configuration lives under `$XDG_CONFIG_HOME/remya/` (see #link("/docs/core/settings-model")[Settings model]); app schemas under `$XDG_DATA_HOME/remya/apps/`.
 - Optional Google Desktop OAuth client credentials live at `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json` (mode `0600`). Refresh tokens and granted metadata are stored in the user's Secret Service keyring (`libsecret`).
-- Cache, data, and state live under `$XDG_CACHE_HOME/remya/core/` (including `google-avatar-*.png` and `google-calendar/`), `$XDG_DATA_HOME/remya/core/`, and `$XDG_STATE_HOME/remya/core/`.
+- Cache, data, and state live under `$XDG_CACHE_HOME/remya/core/` (including `google-avatar-*.png` and `google-calendar/`), `$XDG_DATA_HOME/remya/core/` (including downloaded code themes in `code-themes/`), and `$XDG_STATE_HOME/remya/core/`.
 
 = Hyprland files
 
@@ -36,5 +36,5 @@ For built-in panels verified to remain visible at raw brightness `1`, set `REMYA
 - *Source installs* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, with a per-user polkit rule.
 
 #note[
-  Core performs no automatic migration from the pre-split all-in-one Settings package. See #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] for the exact file paths.
+  Core performs no automatic migration from the pre-split all-in-one Settings package. See #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] for the exact file paths.
 ]

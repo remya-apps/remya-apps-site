@@ -7,22 +7,22 @@
     "index": {
       "title": "Обзор",
       "description": "Что умеет Launcher и на какой стадии разработки он находится сейчас.",
-      "sourceHash": "daf4e3a78aec7bcd"
+      "sourceHash": "5ae6eac76bf366a8"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Launcher, включите фоновые службы и настройте горячие клавиши Hyprland.",
-      "sourceHash": "ca80c87acfdcfd07"
+      "sourceHash": "cff0644ffcc89f6f"
     },
     "search": {
       "title": "Поиск и запуск",
       "description": "Находите и открывайте приложения, файлы, сайты и окна из одной строки поиска.",
-      "sourceHash": "c4129f34a6649cf1"
+      "sourceHash": "5989eb993d6ec196"
     },
     "calculator": {
       "title": "Калькулятор",
       "description": "Вычисления, конвертация единиц измерения и валют прямо в лаунчере.",
-      "sourceHash": "42451d53f6477f54"
+      "sourceHash": "c164bb56f3ff4004"
     },
     "emoji": {
       "title": "Эмодзи и символы",
@@ -42,12 +42,12 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Launcher.",
-      "sourceHash": "b05d86760d155417"
+      "sourceHash": "3ce24f57b9ec842e"
     },
     "whats-next": {
       "title": "Что дальше",
-      "description": "Отложенные функции и предстоящая работа после v0.2.0.",
-      "sourceHash": "fbeef4d4205a9c56"
+      "description": "Отложенные функции и предстоящая работа после v0.3.0.",
+      "sourceHash": "837141bda218c086"
     },
     "cli": {
       "title": "Командная строка",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Фоновые сервисы, хранение буфера обмена, зависимости и стек технологий.",
-      "sourceHash": "b79dc9056c0965bd"
+      "sourceHash": "4440e1e28da063ea"
     }
   }
 }

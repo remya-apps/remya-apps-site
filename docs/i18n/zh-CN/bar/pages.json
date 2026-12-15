@@ -7,32 +7,32 @@
     "index": {
       "title": "概览",
       "description": "面向 Hyprland 的流畅状态栏，集成工作区、媒体控制、系统状态、天气、日历、任务、通知与快捷设置。",
-      "sourceHash": "8693828c69dd6f4d"
+      "sourceHash": "cbf667c0643aacb1"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Bar、配置开机自启以及设置 Hyprland 快捷键绑定。",
-      "sourceHash": "7a0d5fcc6cc30ba9"
+      "sourceHash": "35c1d065d2af0808"
     },
     "using-bar": {
       "title": "使用 Bar",
       "description": "状态栏各模块显示的内容，以及面板、快捷设置和弹出浮层的功能介绍。",
-      "sourceHash": "5e7bf101b3c808af"
+      "sourceHash": "09efdecc88dcd6ae"
     },
     "settings": {
       "title": "设置",
       "description": "打开设置窗口并了解每个设置页面可自定义的项目。",
-      "sourceHash": "d755e72f298edb86"
+      "sourceHash": "4026db5370cfebe1"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Bar 各版本的更新内容。",
-      "sourceHash": "eb1dc34271f58ed7"
+      "sourceHash": "7f07b7838167a3e9"
     },
     "cli": {
       "title": "命令行",
       "description": "Bar 支持的命令行参数、设置页面 ID 以及 D-Bus 快捷键信号。",
-      "sourceHash": "7da5c6db08a6eadb"
+      "sourceHash": "2cd126e0670378f0"
     },
     "internals": {
       "title": "配置与内部机制",

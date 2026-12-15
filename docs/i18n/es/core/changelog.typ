@@ -2,6 +2,13 @@
 
 #title[Registro de cambios]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- Cuando una preferencia del sistema gestionada cambia fuera de Remy'a, Core actualiza su instantánea guardada al refrescar si puede verificar el valor nuevo. Esa actualización no vuelve a escribir en el escritorio. Las confirmaciones pendientes y las escrituras fallidas se dejan como están.
+- Temas de código compartidos para el resaltado de sintaxis, iconos de archivo Material compartidos y vistas previas de imágenes que incluyen SVG y más formatos de mapa de bits.
+- Un registro de aplicación modificado se recoge en la siguiente solicitud. Core no necesita reiniciarse.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Notas de lanzamiento]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Formatos de hora y fecha y listas de fuentes compartidos para las aplicaciones Remy'a: hora de 12 o 24 horas, fecha corta, primer día de la semana y fuentes de pantalla, monoespaciada y de emoji.

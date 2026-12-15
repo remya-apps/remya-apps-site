@@ -4,7 +4,7 @@
 
 = Стек
 
-Flutter 3.47.8, Rust 2024, PipeWire и GStreamer. Компоненты UI поставляются общим пакетом `remya_ui`.
+Flutter 3.50.2, Rust 2024, PipeWire и GStreamer. Компоненты UI поставляются общим пакетом `remya_ui`.
 
 = Связь с Core
 

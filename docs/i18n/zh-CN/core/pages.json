@@ -7,37 +7,37 @@
     "index": {
       "title": "概览",
       "description": "每个 Remy'a 应用都依赖的后台服务：只需安装一次，无需打开任何窗口。",
-      "sourceHash": "d3fa90b3a27588ca"
+      "sourceHash": "d8a752b2c393a45d"
     },
     "install": {
       "title": "安装与更新",
       "description": "在安装其他 Remy'a 应用之前，通过 AUR 或发布归档包安装 Core。",
-      "sourceHash": "eccfb28855d48935"
+      "sourceHash": "a6cdc66656ff1f1e"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Core 各版本的更新内容。",
-      "sourceHash": "9d04a65118647254"
+      "sourceHash": "7d9027c4691ae5e9"
     },
     "architecture": {
       "title": "架构",
       "description": "构成 Core 的守护进程、命令行工具、系统更新器与客户端软件包。",
-      "sourceHash": "a1f78b1590b1f09c"
+      "sourceHash": "cb9c41f563fae60a"
     },
     "settings-model": {
       "title": "设置模型",
       "description": "Core 如何将设置分层、何时接管系统功能，以及应用如何存储偏好设置。",
-      "sourceHash": "55058bd543c37ef7"
+      "sourceHash": "bc9d8abd0fd1c5f4"
     },
     "cli": {
       "title": "CLI 参考",
       "description": "所有 remya 命令及其用途说明。",
-      "sourceHash": "2c91eddb08475138"
+      "sourceHash": "d6b89b1deba21c13"
     },
     "dbus-and-files": {
       "title": "D-Bus 与文件",
       "description": "Core 安装文件的位置、注册的服务以及写入的 Hyprland 配置文件。",
-      "sourceHash": "87e01bf77cc4f21c"
+      "sourceHash": "58e128895bda8d87"
     }
   }
 }

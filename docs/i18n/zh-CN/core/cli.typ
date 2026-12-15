@@ -7,7 +7,8 @@
 #table(
   columns: 2,
   table.header([命令], [用途]),
-  [`remya get <key>`], [读取 `theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about` 或 `<app-id>.<key>`。],
+  [`remya get <key>`], [读取 `theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`code-theme`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about` 或 `<app-id>.<key>`。],
+  [`remya highlight`], [使用共享代码主题高亮标准输入中的文本。`--path`、`--language`、`--dark` 与 `--ansi` 分别选择文件提示、语法、深色槽位与终端颜色。],
   [`remya set <id> <value|->`], [校验、原子持久化并应用系统、共享或应用设置（`-` 表示从标准输入读取值）。包含 `google-account.connect`、`google-account.avatar-sync`、`google-account.disconnect` 和 `google-account.cancel`。],
   [`remya google-calendar <json|->`], [为已关联的账号读取 Google 日历与展开后的重复日程（`-` 表示从标准输入读取 JSON）。],
   [`remya google-tasks <json|->`], [执行绑定当前账号的 Google Tasks 操作（`-` 表示从标准输入读取 JSON）。],

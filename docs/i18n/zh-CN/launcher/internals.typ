@@ -43,16 +43,16 @@
 
 - *文件*：内容搜索使用 `ripgrep`；*复制文件* 操作使用 `wl-clipboard` 中的 `wl-copy`。
 - *网页*：基于 Firefox 与 Chromium 历史及书签的本地索引（附带持久化网站图标），仅针对用户主动勾选的配置文件构建。
-- *计算器*：基于 `fend-core`，支持化学摩尔质量与浓度换算；可选从欧洲央行（ECB）获取汇率。
+- *计算器*：基于 `fend-core`，支持化学摩尔质量与浓度换算、日期运算，以及可选从欧洲央行（ECB）获取汇率。固定的计算类型与固定的历史记录随历史一同保存。
 - *字符*：离线内置 7 种语言的 Emoji 18.0 数据。符号目录按同一结构生成，并使用同一套搜索。
 
 = 依赖项
 
-- *必需*：Remy'a Core `v0.4.0`、`gtk-layer-shell`、`inter-font`。
+- *必需*：Remy'a Core `v0.5.0`、`gtk-layer-shell`、`inter-font`。
 - *可选*：`ripgrep`、`wl-clipboard`。
 
 = 技术栈
 
-Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell。采用 PolyForm Noncommercial 1.0.0 许可证分发。
+Flutter 3.50.2、Rust 2024、SQLite 与 gtk-layer-shell。采用 PolyForm Noncommercial 1.0.0 许可证分发。
 
 源码仓库：#link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher]。

@@ -2,7 +2,7 @@
 
 #title[インストール]
 
-すべてのアプリは、Arch Linux では Arch User Repository（AUR）から、その他の Linux ディストリビューションではリリースアーカイブからインストールできます。各アプリと一緒に Core が導入されます — アプリの互換性を保つため、必ず Core を先にインストールまたは更新してください。
+すべてのアプリは、Arch Linux では Arch User Repository（AUR）から、NixOS では flake から、その他の Linux ディストリビューションではリリースアーカイブからインストールできます。各アプリと一緒に Core が導入されます — アプリの互換性を保つため、必ず Core を先にインストールまたは更新してください。
 
 = 現在のバージョン
 
@@ -21,6 +21,13 @@
     Launcher をインストールした場合は、次のコマンドでバックグラウンドのアプリインデックスとクリップボード履歴を有効にします:
     #raw("systemctl --user enable --now top.remya.launcher.apps.service top.remya.launcher.clipboard.service", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    各リリースには `x86_64` 向けの NixOS モジュールが含まれています。使いたいアプリをシステムの `flake.nix` に追加します。各モジュールには対応する Core がすでに含まれています:
+    #nix-install("bar", "screen-capture", "launcher")
+    その後、自分のホスト名を使って再ビルドします:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    バックグラウンドサービスは次のグラフィカルセッションとともに起動します。更新するときは、アプリが同じ Core を共有し続けるよう、すべての Remy'a URL のバージョンをまとめて変更してから再ビルドします。Settings は開発プレビューであり、#link("/docs/settings/install")[独自の NixOS 手順] があります。
+  ]),
   tab("その他の Linux（リリースアーカイブ）", [
     上の表のリンクから、最初に Core の `.tar.zst` アーカイブと `SHA256SUMS` ファイルをダウンロードし、続けて各アプリをダウンロードします。それぞれ検証してインストールします:
     #archive-install("core")
@@ -38,10 +45,10 @@
 
 - *Core* — 常時稼働し、テーマ、アカウント、設定をすべてのアプリと共有します。
 - *Bar* — バー自体がバックグラウンドサービスとして動作します。
-- *Launcher* — アプリ一覧とクリップボード履歴を準備状態に保つオプションのヘルパー（*Arch Linux (AUR)* タブのコマンドで有効化）に加え、起動を高速化するオプションの常駐 GUI サービスがあります。
+- *Launcher* — アプリ一覧とクリップボード履歴を準備状態に保つオプションのヘルパー（*Arch Linux (AUR)* タブのコマンドで有効化、または NixOS では自動）に加え、起動を高速化するオプションの常駐 GUI サービスがあります。
 - *Screen Capture* — オプションの常駐モード（`--background`）により、アプリをバックグラウンドで待機させられます。
 
-これらはグラフィカルセッションとともに起動するため、システムには通常の `systemd` ユーザーセッション（Arch ではデフォルト）が必要です。
+これらはグラフィカルセッションとともに起動するため、システムには通常の `systemd` ユーザーセッション（Arch Linux と NixOS ではデフォルト）が必要です。
 
 = キーボードバインドの設定
 

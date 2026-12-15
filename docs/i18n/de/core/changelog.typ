@@ -2,6 +2,13 @@
 
 #title[Änderungsprotokoll]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- Ändert sich eine verwaltete Systemeinstellung außerhalb von Remy'a, aktualisiert Core beim Aktualisieren seinen gespeicherten Snapshot, sofern es den neuen Wert überprüfen kann. Diese Aktualisierung schreibt nicht auf den Desktop zurück. Ausstehende Bestätigungen und fehlgeschlagene Schreibvorgänge bleiben unverändert.
+- Gemeinsame Code-Designs für die Syntaxhervorhebung, gemeinsame Material-Dateisymbole und Bildvorschauen, die SVG und weitere Rasterformate einschließen.
+- Eine geänderte App-Registrierung wird beim nächsten Aufruf übernommen. Core muss dafür nicht neu gestartet werden.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Versionshinweise]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Gemeinsame Zeit- und Datumsformate sowie Schriftlisten für Remy'a-Apps: 12- oder 24-Stunden-Zeit, kurzes Datum, erster Wochentag sowie Anzeige-, Monospace- und Emoji-Schriftarten.

@@ -8,19 +8,26 @@ Remy'a Bar is a fluid status bar for Hyprland. It sits at the top or bottom of e
   Bar is in *Beta*. It needs #link("/docs/core")[Remy'a Core] installed, which runs quietly in the background and keeps your theme, Google account and settings in sync with other Remy'a apps.
 ]
 
+#showcase("/showcase/bar/bar.svg", "Remy'a Bar across the top of the screen", caption: [One capsule on each monitor, with workspaces, the clock, system status and Quick Settings.])
+
 = Highlights
 
-- *Workspaces at a glance*: see which workspaces are in use, which apps are open on them, and which need your attention.
+- *Workspaces at a glance*: see which workspaces are in use, which apps are open on them, and which need your attention. Point at a workspace to preview its windows, and drag a window onto another workspace.
 - *Media controls* for whatever is playing, with album-art colors, a seek bar and a volume slider.
 - *Live system stats*: CPU, memory, network and GPU usage, with configurable refresh rate and history graphs.
-- *Weather*: current conditions in the bar and an hourly or 7-day forecast panel with saved locations.
+- *Weather*: current conditions in the bar and an hourly or 7-day forecast panel with saved locations. The hourly chart draws precipitation behind the temperature line.
 - *Clock, Calendar & Tasks*: month, week and agenda views with optional read-only Google Calendar events and Google Tasks integration. The clock follows the shared Remy'a time and date formats.
 - *Timers*: countdowns, alarms and a stopwatch, with the next one on the bar and a timer you can pin to the desktop.
-- *Shelf*: files, text and new downloads, staged by drag, paste or `remya_bar shelf add`.
-- *Quick Settings sidebar*: network, Bluetooth, audio, night light, dark mode, Do Not Disturb, airplane mode, power saver, mic mute, power actions, screenshot, recording and Launcher clipboard shortcuts, and an on-screen keyboard.
+- *Shelf*: files, text and new downloads, staged by drag, paste or `remya_bar shelf add`. A preview sits beside the list, including highlighted code and images.
+- *Quick Settings sidebar*: network, Bluetooth, audio, night light, dark mode, Do Not Disturb, airplane mode, power saver, mic mute, power actions, screenshot, recording, a screen ruler, and Launcher clipboard shortcuts, and an on-screen keyboard.
 - *Volume and brightness pop-ups* with draggable sliders that stay visible even over fullscreen apps.
 - *Notification history* that survives restarts, with grouped alerts, left or right popup placement, Do Not Disturb and quiet hours.
 - *Top or bottom placement*, row-by-row layout customization, and a shared Material theme across all Remy'a apps.
+
+#showcase-row(
+  showcase("/showcase/bar/group-workspaces.svg", "Workspace pills showing window previews", caption: [Workspace pills preview the windows on each workspace.]),
+  showcase("/showcase/bar/card-weather.svg", "Weather card with an hourly temperature and precipitation chart", caption: [The weather card charts hourly temperature and precipitation.]),
+)
 
 = Who it's for
 

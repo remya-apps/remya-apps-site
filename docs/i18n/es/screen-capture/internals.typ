@@ -9,7 +9,8 @@ Desde la `v0.2.0`, las preferencias de grabación y del selector de color reside
 #table(
   columns: 2,
   table.header([ID de página], [Claves]),
-  [`recording`], [Interruptores predeterminados para audio del sistema, micrófono y captura del cursor.],
+  [`screenshot`], [Patrón del nombre de archivo guardado (`fileName`, predeterminado `Screenshot_{date}_{time}`, como máximo 200 caracteres, sin `/`).],
+  [`recording`], [Interruptores predeterminados para audio del sistema, micrófono y captura del cursor. El dispositivo de entrada se elige en la barra de preparación de la grabación.],
   [`color-picker`], [Acción al elegir (`copyAndOpen`, `copyOnly`, `openOnly`), formato predeterminado, lista de formatos habilitados, formato en mayúsculas y tamaño del historial (0–128).],
   [`text-recognition`], [Acción (`copyAndShow`, `copyOnly`, `openOnly`), disposición (`auto`, `lines`, `paragraph`, `code`), restauración de símbolos, modelo (`tiny`, `small`, `medium`) y origen de descarga.],
   [`startup`], [Modo de inicio (booleano `resident-startup`, predeterminado `true`), que controla si `top.remya.screen_capture.gui.service` permanece preparado en segundo plano.],
@@ -23,7 +24,8 @@ Desde la `v0.2.0`, las preferencias de grabación y del selector de color reside
 - *Escaneo QR*: decodificación de códigos QR en Rust usando `rqrr`.
 - *Reconocimiento de texto*: PP-OCRv6 sin conexión en el crate de Rust `ocr`. Fast cubre 49 idiomas y omite el japonés. Balanced y Accurate cubren 50 idiomas. Los archivos de modelo viven en `$XDG_DATA_HOME/remya-screen-capture/ocr`.
 - *Muestras de color*: los fotogramas congelados del selector de color se decodifican a RGBA8 en Rust.
-- *Grabación*: backend GPU Screen Recorder.
+- *Grabación*: backend GPU Screen Recorder. La barra de preparación enumera los dispositivos de entrada de micrófono mientras el audio del micrófono está activado.
+- *Regla de pantalla*: ajuste a bordes en una salida, informado en píxeles lógicos (divididos por la escala de la salida) o píxeles físicos.
 - *Editor de vídeo*: `libmpv` para vista previa precisa por cuadro y `ffmpeg` para recorte y exportación.
 - *Portapapeles*: portapapeles de Wayland mediante `wl-clipboard`.
 
@@ -42,6 +44,6 @@ Una unidad de usuario opcional `top.remya.screen_capture.gui.service` mantiene u
 
 = Pila tecnológica
 
-Flutter 3.47.9 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg. Licenciado bajo PolyForm Noncommercial 1.0.0.
+Flutter 3.50.2, Rust 2024, GPU Screen Recorder, libmpv y FFmpeg. Licenciado bajo PolyForm Noncommercial 1.0.0.
 
 Código fuente: #link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture].

@@ -7,17 +7,17 @@
     "index": {
       "title": "Обзор",
       "description": "Что такое Remy'a Apps, какие приложения входят в набор и что нужно для их запуска.",
-      "sourceHash": "a09563f8a49f710e"
+      "sourceHash": "7b759a3a073935fc"
     },
     "install": {
       "title": "Установка",
       "description": "Установка любого приложения Remy'a из AUR или архива релиза.",
-      "sourceHash": "5e112f32b157d201"
+      "sourceHash": "fae27b2edaa57e65"
     },
     "release-notes": {
       "title": "Примечания к релизам",
       "description": "Что изменилось в каждом релизе всего набора приложений.",
-      "sourceHash": "14c2f4642668b60d"
+      "sourceHash": "f09aecbf4ce3f0fd"
     },
     "data-locations": {
       "title": "Расположение данных",

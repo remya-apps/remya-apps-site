@@ -24,6 +24,7 @@ Timer-, Stoppuhr- und Ablage-Befehle sprechen mit der bereits laufenden Leiste. 
   columns: 2,
   table.header([Seiten-ID], [Seite]),
   [`layout`], [Layout],
+  [`sidebar`], [Kacheln der Schnelleinstellungen und optionale eigene Befehle],
   [`osd`], [Bildschirmanzeige (inklusive minimalem `hyprsunset`-Gammawert)],
   [`weather`], [Wetter],
   [`calendar`], [Kalender],

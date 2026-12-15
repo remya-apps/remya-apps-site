@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.4.1` には #link("/docs/core")[Remy'a Core] `v0.4.0` が必要です。先に Core をインストールまたは更新してから、Bar をインストールまたは更新してください。
+  Bar `v0.5.0` には #link("/docs/core")[Remy'a Core] `v0.5.0` が必要です。先に Core をインストールまたは更新してから、Bar をインストールまたは更新してください。NixOS モジュールには Core が含まれています。
 ]
 
 = インストール
@@ -17,13 +17,19 @@
     またはソースからビルドします:
     #raw("paru -S remya-core remya-bar", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    システムの `flake.nix` の inputs に Bar のリリースを追加し、そのモジュールを `modules` の一覧に追加します。モジュールには対応する Core がすでに含まれているため、Core を自分で追加する必要はありません:
+    #nix-install("bar")
+    その後、自分のホスト名を使って再ビルドします:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+  ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    先に Core をインストールしてから、#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[GitHub Releases] から `remya_bar-0.4.1-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードします。ダウンロードを検証して展開し、インストーラーを実行します:
+    先に Core をインストールしてから、#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[GitHub Releases] から `remya_bar-0.5.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードします。ダウンロードを検証して展開し、インストーラーを実行します:
     #archive-install("bar")
   ]),
 )
 
-NVIDIA GPU で GPU 使用率を表示するには `nvidia-utils` もインストールしてください。AI サブスクリプション使用量リングには `codexbar-cli` をインストールします。どちらも任意です。
+Arch Linux では、NVIDIA GPU で GPU 使用率を表示するには `nvidia-utils` もインストールしてください。AI サブスクリプション使用量リングには `codexbar-cli` をインストールします。どちらも任意です。
 
 = 自動起動
 
@@ -35,9 +41,19 @@ NVIDIA GPU で GPU 使用率を表示するには `nvidia-utils` もインスト
 
 #raw("systemctl --user enable --now top.remya.bar.service", block: true, lang: "fish")
 
+NixOS では、サービスはシステム設定の一部です。Bar の自動起動を止めるには、`configuration.nix`（引数に `lib` を含むもの）に次を追加して再ビルドします:
+
+```nix
+systemd.user.services."top.remya.bar".wantedBy = lib.mkForce [ ];
+```
+
 = キーボードバインドの設定
 
 キーボードから Bar を操作するには、以下のバインドを Hyprland 設定（`~/.config/hypr/hyprland.lua`）に追加して、キー操作でクイック設定を開いたり音量・輝度ポップアップを表示したりできるようにします。各バインドはどのキーが押されたかを Bar に通知するだけです。
+
+#note[
+  これらのバインドは `gdbus` を使いますが、NixOS はデフォルトではインストールしません。先に `configuration.nix` へ `environment.systemPackages = [ pkgs.glib ];` を追加してください。
+]
 
 #kbd("Super") + #kbd("A") でクイック設定サイドバーを切り替えます。キーボードのメディアキーや輝度キーで音量と輝度を変更し、Bar のポップアップを表示できます。これらは画面ロック中も動作し、音量と輝度は長押しで連続変化します。また、音量・輝度ポップアップのスライダーをマウスで直接ドラッグすることもできます。
 
@@ -91,3 +107,5 @@ hl.layer_rule({ match = { namespace = "^top\\.remya\\.bar/(notifications-panel|s
 = 更新
 
 AUR からインストールした場合は、通常どおり AUR ヘルパーで更新してください。必ず Bar より先に Core を更新してください。
+
+NixOS では、`flake.nix` のリリース URL にあるバージョンを変更して再ビルドします。複数の Remy'a アプリを使う場合は、同じ Core を共有するようまとめて更新してください。

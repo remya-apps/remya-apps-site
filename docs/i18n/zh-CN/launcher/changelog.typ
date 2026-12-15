@@ -2,6 +2,14 @@
 
 #title[更新日志]
 
+= v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- 日期运算：加上或减去一段时间、比较两个日期，以及在时区之间转换时间。
+- 固定一种计算类型（数学、单位、货币、日期或位运算），使下一次输入保持在该类型。固定的历史记录在关闭再打开 Launcher 后仍然保持固定。
+- 文件结果使用共享的 Material 文件图标。预览包括 SVG 与位图。
+- 需要 Remy'a Core `v0.5.0`。
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[GitHub 发布说明]
+
 = v0.2.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - 应用、文件、书签与浏览器历史共用同一套排序，因此 *全部* 会把最相关的结果放在最前。

@@ -24,6 +24,7 @@ Los comandos de temporizador, cronómetro y estante hablan con la barra que ya e
   columns: 2,
   table.header([ID de página], [Página]),
   [`layout`], [Diseño],
+  [`sidebar`], [Mosaicos de Configuración rápida y comandos personalizados opcionales],
   [`osd`], [Indicador en pantalla (incluye la gamma mínima de `hyprsunset`)],
   [`weather`], [Clima],
   [`calendar`], [Calendario],

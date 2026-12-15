@@ -4,7 +4,7 @@
 
 = 技術架構
 
-Flutter 3.47.8、Rust 2024、PipeWire 與 GStreamer。UI 元件來自共用的 `remya_ui` 套件。
+Flutter 3.50.2、Rust 2024、PipeWire 與 GStreamer。UI 元件來自共用的 `remya_ui` 套件。
 
 = 與 Core 的關係
 

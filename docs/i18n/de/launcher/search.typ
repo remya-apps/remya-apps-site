@@ -33,8 +33,10 @@ Der Standardbereich *Alle* durchsucht Apps, Dateien, Ordner sowie Lesezeichen un
 - Suche nach Dateinamen und drücke #kbd("Right"), um Pfade zu vervollständigen.
 - #kbd("Ctrl") + #kbd("G") durchsucht Dateiinhalte.
 - Grenze Ergebnisse mit Filtern wie `ext:md` oder `in:~/Documents` ein.
-- Sieh eine Live-Vorschau der ausgewählten Datei und drücke #kbd("Ctrl") + #kbd("K") für Aktionen.
+- Sieh eine Live-Vorschau der ausgewählten Datei, einschließlich SVG- und Rasterbildern, und drücke #kbd("Ctrl") + #kbd("K") für Aktionen. Datei- und Ordnersymbole stammen aus dem gemeinsamen Material-Symbolsatz.
 - Dateien und Ordner, die du oft nutzt, stehen höher, auch außerhalb deiner Suchordner. Launcher nutzt den eigenen Verlauf plus `memy` für Dateien und `zoxide` für Ordner, falls installiert; die Liste zuletzt genutzter Dateien deines Desktops kannst du in den #link("/docs/launcher/settings#files")[Einstellungen] ergänzen.
+
+#showcase("/showcase/launcher/launcher-files.svg", "Dateibereich mit einer Vorschau neben den Ergebnissen", caption: [Die Dateisuche zeigt eine Vorschau neben dem Ergebnis, einschließlich Bildern.])
 
 = Web
 

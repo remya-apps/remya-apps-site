@@ -7,7 +7,8 @@
 #table(
   columns: 2,
   table.header([Команда], [Назначение]),
-  [`remya get <key>`], [Прочитать `theme`, `catalog`, `page:<id>`, `system`, `display`, `display-brightness`, `display-gamma`, `night-light`, `hostname`, `date-time`, `network`, `proxy`, `airplane`, `bluetooth`, `sound`, `power`, `battery-saver`, `battery-history:<json>`, `cameras`, `account-information`, `google-account`, `passkeys`, `kiosk`, `formats`, `typography`, `search-index`, `storage`, `printers`, `cleanup`, `startup`, `background`, `accent`, `fonts`, `system-information`, `updates`, `about` или `<app-id>.<key>`.],
+  [`remya get <key>`], [Прочитать `theme`, `catalog`, `page:<id>`, `system`, `display`, `display-brightness`, `display-gamma`, `night-light`, `hostname`, `date-time`, `network`, `proxy`, `airplane`, `bluetooth`, `sound`, `power`, `battery-saver`, `battery-history:<json>`, `cameras`, `account-information`, `google-account`, `passkeys`, `kiosk`, `formats`, `typography`, `code-theme`, `search-index`, `storage`, `printers`, `cleanup`, `startup`, `background`, `accent`, `fonts`, `system-information`, `updates`, `about` или `<app-id>.<key>`.],
+  [`remya highlight`], [Подсветить текст из стандартного ввода общей темой кода. `--path`, `--language`, `--dark` и `--ansi` задают подсказку файла, синтаксис, тёмный вариант и цвета терминала.],
   [`remya set <id> <value|->`], [Проверить, атомарно сохранить и применить системную, общую или прикладную настройку (`-` читает значение из stdin). Включает `google-account.connect`, `google-account.avatar-sync`, `google-account.disconnect` и `google-account.cancel`.],
   [`remya google-calendar <json|->`], [Прочитать календари Google и развёрнутые повторяющиеся события для подключённого аккаунта (`-` читает JSON из stdin).],
   [`remya google-tasks <json|->`], [Выполнить операцию Google Задач, привязанную к аккаунту (`-` читает JSON из stdin).],

@@ -2,6 +2,12 @@
 
 #title[Registro de cambios]
 
+= v0.1.0-dev.20261214.0 #release-date("2026-12-14") #badge("dev", "Dev")
+
+- Temas de código compartidos para claro y oscuro, en Colores y temas. Las aplicaciones Remy'a usan la misma elección para el resaltado de sintaxis.
+- Cuando la configuración guardada no coincide con el sistema, el aviso es más sencillo y sus acciones quedan alineadas.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Lanzamiento en GitHub]
+
 = v0.1.0-dev.20261204.0 #release-date("2026-12-05") #badge("dev", "Dev")
 
 - Passkeys en una llave de seguridad USB, una página de quiosco de una sola aplicación y preferencias compartidas de fuentes, hora y fecha.

@@ -7,22 +7,22 @@
     "index": {
       "title": "概览",
       "description": "了解 Launcher 的功能与当前开发阶段。",
-      "sourceHash": "daf4e3a78aec7bcd"
+      "sourceHash": "5ae6eac76bf366a8"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Launcher、启用后台辅助服务并配置 Hyprland 快捷键绑定。",
-      "sourceHash": "ca80c87acfdcfd07"
+      "sourceHash": "cff0644ffcc89f6f"
     },
     "search": {
       "title": "搜索与启动",
       "description": "在一个搜索框中查找并打开应用、文件、网页与窗口。",
-      "sourceHash": "c4129f34a6649cf1"
+      "sourceHash": "5989eb993d6ec196"
     },
     "calculator": {
       "title": "计算器",
       "description": "直接在启动器中进行数学计算、单位换算与汇率转换。",
-      "sourceHash": "42451d53f6477f54"
+      "sourceHash": "c164bb56f3ff4004"
     },
     "emoji": {
       "title": "表情与符号",
@@ -42,12 +42,12 @@
     "changelog": {
       "title": "更新日志",
       "description": "Launcher 各版本的更新内容。",
-      "sourceHash": "b05d86760d155417"
+      "sourceHash": "3ce24f57b9ec842e"
     },
     "whats-next": {
       "title": "后续计划",
-      "description": "v0.2.0 之后暂缓的功能与接下来的工作方向。",
-      "sourceHash": "fbeef4d4205a9c56"
+      "description": "v0.3.0 之后暂缓的功能与接下来的工作方向。",
+      "sourceHash": "837141bda218c086"
     },
     "cli": {
       "title": "命令行",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "后台服务、剪贴板存储、系统依赖以及技术栈。",
-      "sourceHash": "b79dc9056c0965bd"
+      "sourceHash": "4440e1e28da063ea"
     }
   }
 }

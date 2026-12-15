@@ -14,7 +14,7 @@
 - `remyad`, `remya-core-update` und `remya` werden nach `$XDG_DATA_HOME/remya/remya_core/` installiert, mit einem Symlink unter `~/.local/bin/remya`.
 - Konfiguration liegt unter `$XDG_CONFIG_HOME/remya/` (siehe #link("/docs/core/settings-model")[Einstellungsmodell]); App-Schemas unter `$XDG_DATA_HOME/remya/apps/`.
 - Optionale Google-Desktop-OAuth-Client-Zugangsdaten liegen unter `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json` (Modus `0600`). Refresh-Tokens und gewährte Metadaten werden im Secret-Service-Schlüsselbund des Benutzers (`libsecret`) gespeichert.
-- Zwischenspeicher, Daten und Zustand liegen unter `$XDG_CACHE_HOME/remya/core/` (einschließlich `google-avatar-*.png` und `google-calendar/`), `$XDG_DATA_HOME/remya/core/` und `$XDG_STATE_HOME/remya/core/`.
+- Zwischenspeicher, Daten und Zustand liegen unter `$XDG_CACHE_HOME/remya/core/` (einschließlich `google-avatar-*.png` und `google-calendar/`), `$XDG_DATA_HOME/remya/core/` (einschließlich heruntergeladener Code-Designs in `code-themes/`) und `$XDG_STATE_HOME/remya/core/`.
 
 = Hyprland-Dateien
 
@@ -36,5 +36,5 @@ Für interne Panels, die verifiziert auch bei Rohhelligkeit `1` sichtbar bleiben
 - *Quellcode-Installationen* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, mit einer benutzerspezifischen Polkit-Regel.
 
 #note[
-  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
+  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
 ]

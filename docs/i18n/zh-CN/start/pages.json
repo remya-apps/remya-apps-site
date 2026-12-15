@@ -7,17 +7,17 @@
     "index": {
       "title": "概览",
       "description": "了解 Remy'a Apps 的定位、包含的应用以及运行所需的环境。",
-      "sourceHash": "a09563f8a49f710e"
+      "sourceHash": "7b759a3a073935fc"
     },
     "install": {
       "title": "安装",
       "description": "通过 AUR 或发布归档包安装任意 Remy'a 应用。",
-      "sourceHash": "5e112f32b157d201"
+      "sourceHash": "fae27b2edaa57e65"
     },
     "release-notes": {
       "title": "发布说明",
       "description": "整个套件各版本的更新内容汇总。",
-      "sourceHash": "14c2f4642668b60d"
+      "sourceHash": "f09aecbf4ce3f0fd"
     },
     "data-locations": {
       "title": "数据位置",

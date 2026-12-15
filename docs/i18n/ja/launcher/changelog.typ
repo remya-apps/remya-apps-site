@@ -2,6 +2,14 @@
 
 #title[変更履歴]
 
+= v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- 日付の計算: 期間の加算または減算、2 つの日付の比較、時刻のタイムゾーン変換。
+- 計算の種類（Math、Units、Currency、Date、Bits）をピン留めすると、次の入力はその種類のままになります。ピン留めした履歴の項目は、Launcher を閉じて再び開いたあともピン留めされたままです。
+- ファイル結果は共有の Material ファイルアイコンを使います。プレビューには SVG とラスター画像が含まれます。
+- Remy'a Core `v0.5.0` が必要です。
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[GitHub のリリースノート]
+
 = v0.2.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - アプリケーション、ファイル、ブックマーク、ブラウザー履歴が 1 つの順位付けを共有するため、*All* では最も関連性の高い結果が最初に表示されます。

@@ -14,7 +14,7 @@
 - `remyad`、`remya-core-update` 和 `remya` 安装于 `$XDG_DATA_HOME/remya/remya_core/`，并在 `~/.local/bin/remya` 创建符号链接。
 - 配置位于 `$XDG_CONFIG_HOME/remya/`（参见 #link("/docs/core/settings-model")[设置模型]）；应用模式文件位于 `$XDG_DATA_HOME/remya/apps/`。
 - 可选的 Google 桌面 OAuth 客户端凭据保存在 `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json`（权限 `0600`）。刷新令牌和已授予的元数据保存在用户的 Secret Service 密钥环（`libsecret`）中。
-- 缓存、数据与状态分别保存在 `$XDG_CACHE_HOME/remya/core/`（包含 `google-avatar-*.png` 和 `google-calendar/`）、`$XDG_DATA_HOME/remya/core/` 和 `$XDG_STATE_HOME/remya/core/`。
+- 缓存、数据与状态分别保存在 `$XDG_CACHE_HOME/remya/core/`（包含 `google-avatar-*.png` 和 `google-calendar/`）、`$XDG_DATA_HOME/remya/core/`（包含 `code-themes/` 中已下载的代码主题）和 `$XDG_STATE_HOME/remya/core/`。
 
 = Hyprland 配置文件
 
@@ -36,5 +36,5 @@ Core 仅会写入 `$XDG_CONFIG_HOME/hypr/` 下以下明确记录的文件，并�
 - *源码安装*（`sudo python tool/install_system_updater.py`）：`/usr/local/libexec/remya-core-update`，附带按用户生效的 polkit 规则。
 
 #note[
-  Core 不会从拆分前的一体化 Settings 包自动迁移配置。准确的文件路径请参阅 #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[迁移现有配置]。
+  Core 不会从拆分前的一体化 Settings 包自动迁移配置。准确的文件路径请参阅 #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[迁移现有配置]。
 ]

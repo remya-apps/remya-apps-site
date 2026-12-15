@@ -7,32 +7,32 @@
     "index": {
       "title": "Übersicht",
       "description": "Eine flüssige Statusleiste für Hyprland mit Arbeitsbereichen, Medien, Systemwerten, Wetter, Kalender, Aufgaben, Benachrichtigungen und Schnelleinstellungen.",
-      "sourceHash": "8693828c69dd6f4d"
+      "sourceHash": "cbf667c0643aacb1"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Bar, richte den Autostart ein und konfiguriere Hyprland-Tastenkombinationen.",
-      "sourceHash": "7a0d5fcc6cc30ba9"
+      "sourceHash": "35c1d065d2af0808"
     },
     "using-bar": {
       "title": "Bar verwenden",
       "description": "Was jeder Bereich der Leiste zeigt und was ihre Panels, Schnelleinstellungen und Pop-ups können.",
-      "sourceHash": "5e7bf101b3c808af"
+      "sourceHash": "09efdecc88dcd6ae"
     },
     "settings": {
       "title": "Einstellungen",
       "description": "Öffne das Einstellungsfenster und sieh dir an, was sich auf jeder Seite anpassen lässt.",
-      "sourceHash": "d755e72f298edb86"
+      "sourceHash": "4026db5370cfebe1"
     },
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Bar-Release geändert hat.",
-      "sourceHash": "eb1dc34271f58ed7"
+      "sourceHash": "7f07b7838167a3e9"
     },
     "cli": {
       "title": "Befehlszeile",
       "description": "Befehlszeilen-Flags, Seiten-IDs für Einstellungen und D-Bus-Tastenkürzelsignale, die Bar annimmt.",
-      "sourceHash": "7da5c6db08a6eadb"
+      "sourceHash": "2cd126e0670378f0"
     },
     "internals": {
       "title": "Konfiguration & Interna",

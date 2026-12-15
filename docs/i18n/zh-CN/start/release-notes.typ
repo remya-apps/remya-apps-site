@@ -4,6 +4,38 @@
 
 整个套件的发布历史，按时间由新到旧排列。每款应用也都有各自的更新日志：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- 使用屏幕标尺测量距离与面积。录制前可选择麦克风，按命名模式为截图文件命名，并使用聚光灯与圆角矩形进行标注。
+- 无效的设置会在捕获开始前报告。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[发布说明]，#link("/docs/screen-capture")[Screen Capture 文档]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- 日期运算、可固定的计算类型，以及保持固定的计算器历史。文件结果使用共享图标，并为 SVG 与位图提供预览。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[发布说明]，#link("/docs/launcher")[Launcher 文档]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- 从工作区胶囊预览窗口，并将窗口拖到另一个工作区。暂存架显示文件预览，逐小时预报将降水量与温度绘在同一张图上。
+- 当已安装 Screen Capture 0.6.0 时，快捷设置中的一个磁贴会打开屏幕标尺。如果 Bar 设置中已有 `[actions]` 表，请添加 `ruler = ""`。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[发布说明]，#link("/docs/bar")[Bar 文档]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- 已托管的快照会跟随已验证的系统变更，而不会把该变更写回桌面。待确认项与失败的写入保持原样。
+- 共享的代码主题、Material 文件图标与图片预览。变更后的应用注册会在下一次请求时生效。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[发布说明]，#link("/docs/core")[Core 文档]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- 浅色与深色的共享代码主题，以及当已保存设置与系统不一致时更简洁的提示。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[发布说明]，#link("/docs/settings")[Settings 文档]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

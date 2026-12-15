@@ -7,32 +7,32 @@
     "index": {
       "title": "概要",
       "description": "ワークスペース、メディア、システム統計、天気、カレンダー、タスク、通知、クイック設定を備えた Hyprland 向けの滑らかなステータスバー。",
-      "sourceHash": "8693828c69dd6f4d"
+      "sourceHash": "cbf667c0643aacb1"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Bar をインストールし、自動起動と Hyprland のキーバインドを設定する方法。",
-      "sourceHash": "7a0d5fcc6cc30ba9"
+      "sourceHash": "35c1d065d2af0808"
     },
     "using-bar": {
       "title": "Bar の使い方",
       "description": "バーの各部分の表示内容と、パネル・クイック設定・ポップアップでできること。",
-      "sourceHash": "5e7bf101b3c808af"
+      "sourceHash": "09efdecc88dcd6ae"
     },
     "settings": {
       "title": "設定",
       "description": "設定ウィンドウを開き、各ページで変更できる項目を確認します。",
-      "sourceHash": "d755e72f298edb86"
+      "sourceHash": "4026db5370cfebe1"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Bar の各リリースにおける変更点。",
-      "sourceHash": "eb1dc34271f58ed7"
+      "sourceHash": "7f07b7838167a3e9"
     },
     "cli": {
       "title": "コマンドライン",
       "description": "Bar が受け付けるコマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナル。",
-      "sourceHash": "7da5c6db08a6eadb"
+      "sourceHash": "2cd126e0670378f0"
     },
     "internals": {
       "title": "設定と内部構造",

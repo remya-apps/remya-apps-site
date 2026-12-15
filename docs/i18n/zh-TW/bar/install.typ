@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.4.1` 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。請先安裝或更新 Core，再安裝 Bar。
+  Bar `v0.5.0` 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。請先安裝或更新 Core，再安裝 Bar。NixOS 模組已內含 Core。
 ]
 
 = 安裝
@@ -17,13 +17,19 @@
     或從原始碼編譯安裝：
     #raw("paru -S remya-core remya-bar", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    將 Bar 發行版加入系統 `flake.nix` 的 inputs，並將其模組加入 `modules` 清單。此模組已內含對應的 Core，因此您不需要另外加入 Core：
+    #nix-install("bar")
+    接著使用您自己的主機名稱重新建置：
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+  ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.4.1")[GitHub Releases] 下載 `remya_bar-0.4.1-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_bar-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
     #archive-install("bar")
   ]),
 )
 
-若需顯示 NVIDIA 顯示卡的 GPU 使用率，請另外安裝 `nvidia-utils`。若需使用 AI 訂閱用量圓環，請安裝 `codexbar-cli`。兩者皆為選用項目。
+在 Arch Linux 上，若需顯示 NVIDIA 顯示卡的 GPU 使用率，請另外安裝 `nvidia-utils`。若需使用 AI 訂閱用量圓環，請安裝 `codexbar-cli`。兩者皆為選用項目。
 
 = 開機自動啟動
 
@@ -35,9 +41,19 @@
 
 #raw("systemctl --user enable --now top.remya.bar.service", block: true, lang: "fish")
 
+在 NixOS 上，服務屬於系統設定的一部分。若要停止 Bar 自行啟動，請將下列內容加入 `configuration.nix`（並在其參數中包含 `lib`），然後重新建置：
+
+```nix
+systemd.user.services."top.remya.bar".wantedBy = lib.mkForce [ ];
+```
+
 = 設定鍵盤快捷鍵
 
 若要透過鍵盤控制 Bar，請將以下綁定加入您的 Hyprland 設定檔（`~/.config/hypr/hyprland.lua`），讓按鍵能開啟快速設定面板並顯示音量與亮度彈出視窗。每條綁定只是將觸發的按鍵事件通知 Bar。
+
+#note[
+  這些綁定使用 `gdbus`，NixOS 預設不會安裝它。請先在 `configuration.nix` 中加入 `environment.systemPackages = [ pkgs.glib ];`。
+]
 
 #kbd("Super") + #kbd("A") 可切換快速設定側邊欄。鍵盤上的媒體鍵與亮度鍵可調整音量和亮度並顯示 Bar 的彈出視窗；這些按鍵在螢幕鎖定時依然有效，且長按音量與亮度鍵會連續重複觸發。您也可以直接用滑鼠拖曳音量與亮度彈出視窗中的滑桿。
 
@@ -91,3 +107,5 @@ hl.layer_rule({ match = { namespace = "^top\\.remya\\.bar/(notifications-panel|s
 = 更新
 
 如果您是透過 AUR 安裝，請像平常一樣使用 AUR 輔助工具更新即可。更新順序請務必先更新 Core，再更新 Bar。
+
+在 NixOS 上，請修改 `flake.nix` 中發行版 URL 的版本並重新建置。若您同時使用多款 Remy'a 應用程式，請一併更新，讓它們共用同一個 Core。

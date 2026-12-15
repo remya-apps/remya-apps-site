@@ -8,6 +8,7 @@ Open Bar's settings window from the *Settings* action in your app launcher or fr
   columns: 2,
   table.header([Page], [What you can change]),
   [Layout], [Top or bottom placement, arrange items row by row with live previews, choose whether each card opens on hover or click, number of workspaces (1–10), which system stats to show plus refresh rate and graph history range, scrolling media titles, app names on window pills, tray apps to fold away, clock seconds, and on-screen keyboard touch previews.],
+  [Sidebar], [Which Quick Settings tiles appear, and an optional custom command for screenshot, recording, color picker, screen ruler, QR, text, clipboard and characters. An empty command uses the installed Screen Capture or Launcher. If this settings file already has an `[actions]` table from before Bar 0.5.0, add `ruler = ""` so the ruler tile keeps that default.],
   [On-screen display], [Volume step, maximum volume boost (100–150%), brightness step, and minimum software dimming gamma (10–90%).],
   [Weather], [Current and saved locations, temperature, wind and precipitation units, pill style (icon, temperature, or both), weather-matched or app theme appearance, default forecast (hourly or 7-day), and refresh interval / background refresh.],
   [Calendar], [Optional read-only Google Calendar connection, visible calendars, default view (month, week, or remember last), week start day, week numbers, seconds in the card clock, agenda range (7, 14, or 30 days), declined events, and folding finished events.],

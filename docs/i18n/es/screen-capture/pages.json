@@ -7,52 +7,57 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Screen Capture y en qué estado se encuentra hoy.",
-      "sourceHash": "162887e34c6d0092"
+      "sourceHash": "9584eb235b5e05d3"
     },
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Screen Capture y asigna teclas en Hyprland para capturas, grabación y el selector de color.",
-      "sourceHash": "238d2f1e9e490f79"
+      "sourceHash": "fef9cb56877c6851"
     },
     "screenshots": {
       "title": "Capturas y edición",
       "description": "Captura una región, una ventana, la pantalla o una página con desplazamiento, reconoce texto o escanea un código QR, y luego anota y recorta.",
-      "sourceHash": "e7c5589dc52a1f2c"
+      "sourceHash": "389480ffc4e8b7a1"
     },
     "recording": {
       "title": "Grabar tu pantalla",
       "description": "Graba con audio, dibuja en vivo sobre la pantalla y luego recorta y exporta el vídeo.",
-      "sourceHash": "4e6ba2c31a21d95b"
+      "sourceHash": "88f230ef9bc5a972"
     },
     "color-picker": {
       "title": "Selector de color",
       "description": "Muestrea cualquier píxel en pantalla y cópialo en el formato que necesites.",
       "sourceHash": "ed9d48f790f552c9"
     },
+    "ruler": {
+      "title": "Regla de pantalla",
+      "description": "Mide distancias y áreas, en píxeles lógicos o físicos.",
+      "sourceHash": "29a3bee88a6b96a7"
+    },
     "settings": {
       "title": "Configuración",
       "description": "Elige el comportamiento de grabación, del selector de color y del reconocimiento de texto, además del tema de la aplicación.",
-      "sourceHash": "cbc0463321627acb"
+      "sourceHash": "2824d38bb0dcb4cd"
     },
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Screen Capture.",
-      "sourceHash": "d3cb44fe74c44424"
+      "sourceHash": "9686da1b666fc291"
     },
     "whats-next": {
       "title": "Próximamente",
       "description": "Actualizaciones recientes y dónde consultar los próximos planes.",
-      "sourceHash": "b4d24cbfa76ac1eb"
+      "sourceHash": "89f12fc61b957773"
     },
     "cli": {
       "title": "Línea de comandos",
       "description": "Subcomandos de captura y las opciones de configuración y de segundo plano.",
-      "sourceHash": "8e22890c51c1ff93"
+      "sourceHash": "381f5f6e7dc8e82a"
     },
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Almacenamiento de preferencias, dependencias, servicio en segundo plano y pila tecnológica.",
-      "sourceHash": "12c61eea6409b020"
+      "sourceHash": "cbfe5b1aa7a05f22"
     }
   }
 }

@@ -14,7 +14,8 @@ The executable is `remya_screen_capture`, installed to `~/.local/bin`. Capture a
   [`remya_screen_capture screen`], [Capture the screen under the pointer and show the result bar. No selection overlay.],
   [`remya_screen_capture record`], [Open recording region setup, or toggle the active recording session.],
   [`remya_screen_capture color`], [Launch directly in color picker mode.],
-  [`remya_screen_capture --settings [page]`], [Open settings, optionally on a page: `recording`, `color-picker`, `text-recognition`, `startup`, or `material-theme`.],
+  [`remya_screen_capture ruler`], [Measure distances and areas on the screen under the pointer.],
+  [`remya_screen_capture --settings [page]`], [Open settings, optionally on a page: `recording`, `color-picker`, `text-recognition`, `screenshot`, `startup`, or `material-theme`.],
   [`remya_screen_capture --background`], [Start the resident warm process used by `top.remya.screen_capture.gui.service` when fast startup is enabled.],
 )
 

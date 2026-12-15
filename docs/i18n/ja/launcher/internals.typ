@@ -43,7 +43,7 @@
 
 - *Files*: 内容検索には `ripgrep` を使用し、*Copy file* アクションには `wl-clipboard` の `wl-copy` を使用します。
 - *Web*: Firefox および Chromium の履歴とブックマークのローカルインデックス（永続的なファビコン付き）。オプトインされたプロファイルに対してのみ構築されます。
-- *Calculator*: 化学のモル質量および濃度換算を備えた `fend-core`。為替レートは ECB から取得（オプトイン）。
+- *Calculator*: 化学のモル質量および濃度換算、日付の計算、ECB からの為替レート（オプトイン）を備えた `fend-core`。ピン留めした計算の種類とピン留めした履歴の項目は、履歴とともに保存されます。
 - *Characters*: 7 言語対応のオフライン Emoji 18.0 データ。記号カタログは同じスキーマで生成され、同じ検索を使います。
 
 = 検索の順位付け
@@ -93,11 +93,11 @@ GUI はすべてのソースが応答した時点、または Apps の準備が�
 
 = 依存関係
 
-- *必須*: Remy'a Core `v0.4.0`、`gtk-layer-shell`、`inter-font`。
+- *必須*: Remy'a Core `v0.5.0`、`gtk-layer-shell`、`inter-font`。
 - *任意*: `ripgrep`、`wl-clipboard`。
 
 = 技術スタック
 
-Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell。PolyForm Noncommercial 1.0.0 ライセンス。
+Flutter 3.50.2、Rust 2024、SQLite、gtk-layer-shell。PolyForm Noncommercial 1.0.0 ライセンス。
 
 ソース: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher]。

@@ -4,7 +4,7 @@
 
 = 技术栈
 
-Flutter 3.47.8、Rust 2024、PipeWire 与 GStreamer。UI 组件来自共享的 `remya_ui` 软件包。
+Flutter 3.50.2、Rust 2024、PipeWire 与 GStreamer。UI 组件来自共享的 `remya_ui` 软件包。
 
 = 与 Core 的关系
 

@@ -2,6 +2,15 @@
 
 #title[Registro de cambios]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *Espacios de trabajo*: pasa el puntero sobre un espacio de trabajo para previsualizar sus ventanas y arrastra una ventana a otro espacio de trabajo.
+- *Estante*: un estante vacío se mantiene compacto. Con elementos, una vista previa se sitúa junto a la lista, incluido código resaltado e imágenes.
+- *Clima*: el gráfico por hora dibuja la precipitación detrás de la línea de temperatura.
+- *Configuración rápida*: un mosaico de regla de pantalla abre la regla en #link("/docs/screen-capture")[Screen Capture] 0.6.0 o posterior.
+- *Actualización*: si la configuración de Bar ya contiene una tabla `[actions]`, añade `ruler = ""` para que el mosaico de la regla de pantalla conserve su comando predeterminado.
+- Requiere Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Notas de lanzamiento]
+
 = v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Se corrigieron los accesos de grabación de pantalla y de selector de color de Configuración rápida con Screen Capture v0.5.0.

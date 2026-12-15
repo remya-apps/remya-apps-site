@@ -11,7 +11,7 @@
 
 = Was verfügbar ist
 
-Dieses Release listet 487 Steuerelemente auf 56 Seiten, und jedes davon ist als verfügbar markiert. Ein Steuerelement kann für die Hardware oder Dienste auf diesem Computer trotzdem deaktiviert sein. Vorschauseiten, die nur geplant waren, darunter Sperrbildschirm, Fingerabdruck und Remotedesktop, werden nicht mehr angezeigt.
+Dieses Release listet 489 Steuerelemente auf 56 Seiten, und jedes davon ist als verfügbar markiert. Ein Steuerelement kann für die Hardware oder Dienste auf diesem Computer trotzdem deaktiviert sein. Vorschauseiten, die nur geplant waren, darunter Sperrbildschirm, Fingerabdruck und Remotedesktop, werden nicht mehr angezeigt.
 
 #table(
   columns: 3,
@@ -22,13 +22,13 @@ Dieses Release listet 487 Steuerelemente auf 56 Seiten, und jedes davon ist als 
   [Energie & Akku], [17 / 17], [Akkuverlauf, Leistungsaufnahme, Schwellenwerte für Energiesparen und Verhalten bei Inaktivität.],
   [Bluetooth & Geräte], [63 / 63], [Bluetooth-Geräte koppeln, Maus, Touchpad, Tastatur und Kürzel, Zuordnung eines Touchscreens zu einem Display und eine Kameravorschau.],
   [Netzwerk & Internet], [63 / 63], [Verbindungen, WLAN, VPN, Proxy-Einstellungen und Live-Datenverkehr.],
-  [Erscheinungsbild], [98 / 98], [Gemeinsames Material-Design und Schriftarten, Design-Sicherung, Hintergrundbilder, Symbol- und Mauszeigerdesigns, Fensterdarstellung, Animationen, Arbeitsbereiche und Systemglocke.],
+  [Erscheinungsbild], [100 / 100], [Gemeinsames Material-Design, Schriftarten und Code-Designs, Design-Sicherung, Hintergrundbilder, Symbol- und Mauszeigerdesigns, Fensterdarstellung, Animationen, Arbeitsbereiche und Systemglocke.],
   [Apps], [34 / 34], [Standard-Apps, installierte Anwendungen, AppImages (einschließlich welche Versionen akzeptiert werden), Autostart-Apps und Remy'a-Apps.],
   [Konten], [5 / 5], [Dein gemeinsames Remy'a-Profilbild und dein Name sowie eine Kiosk-Sitzung für eine einzelne Anwendung.],
   [Zeit & Sprache], [14 / 14], [Uhr, Zeitzone, automatische Uhrzeit, Sprache, Regionsformat sowie Zeit- und Datumsformate von Remy'a.],
   [Barrierefreiheit], [10 / 10], [Textgröße, Lupe, Orca-Einstellungen, Tastenwiederholung und Num Lock.],
   [Datenschutz & Sicherheit], [7 / 7], [Passkeys auf einem USB-Sicherheitsschlüssel und welche Ordner LocalSearch indiziert.],
-  [System-Updates], [9 / 9], [Nach Arch-Paketupdates suchen und sie installieren.],
+  [System-Updates], [9 / 9], [Nach Arch-Paketupdates suchen und sie installieren (nur Arch Linux).],
 )
 
 = Remy'a-Apps
@@ -41,4 +41,4 @@ Die Seite *Remy'a-Apps* listet jede installierte Remy'a-App auf und öffnet ihr 
 
 = Wenn System und gespeicherte Einstellungen voneinander abweichen
 
-Stimmt der von dir gespeicherte Wert einer Einstellung nicht mit dem aktuell vom System verwendeten Wert überein, zeigt Settings beide an. Wähle *System übernehmen*, um den aktuellen Systemwert zu behalten, oder *Gespeicherte anwenden*, um deinen gespeicherten Wert wiederherzustellen.
+Stimmt der von dir gespeicherte Wert einer Einstellung nicht mit dem aktuell vom System verwendeten Wert überein und konnte Core den Systemwert nicht selbst übernehmen, zeigt Settings beide an. Wähle *System übernehmen*, um den aktuellen Systemwert zu behalten, oder *Gespeicherte anwenden*, um deinen gespeicherten Wert wiederherzustellen. Die beiden Aktionen stehen gemeinsam im Hinweis.

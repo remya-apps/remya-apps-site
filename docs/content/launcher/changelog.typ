@@ -2,6 +2,14 @@
 
 #title[Changelog]
 
+= v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- Date arithmetic: add or subtract a duration, compare two dates, and convert a time between zones.
+- Pin a calculation type (Math, Units, Currency, Date or Bits) so the next input stays in that type. Pinned history entries stay pinned after Launcher is closed and opened again.
+- File results use the shared Material file icons. Previews include SVG and raster images.
+- Requires Remy'a Core `v0.5.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Release notes on GitHub]
+
 = v0.2.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Applications, files, bookmarks and browser history share one ranking, so *All* shows the most relevant result first.

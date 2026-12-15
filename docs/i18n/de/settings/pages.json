@@ -7,22 +7,22 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Remy'a Settings leistet und wie weit die Entwicklung ist.",
-      "sourceHash": "e97436d93548afcd"
+      "sourceHash": "0b43a84dee2383c8"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Settings, öffne es und füge optional eine Hyprland-Tastenkombination hinzu.",
-      "sourceHash": "2903577ffbcdb5aa"
+      "sourceHash": "0b78019291cd654b"
     },
     "using-settings": {
       "title": "Settings verwenden",
       "description": "Tastenkürzel, alle Einstellungskategorien und was heute schon funktioniert.",
-      "sourceHash": "e30e7689031527c8"
+      "sourceHash": "903324f12f4b32db"
     },
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Settings-Release geändert hat.",
-      "sourceHash": "19d0c24f13218174"
+      "sourceHash": "782ef5f0cbbcbd74"
     },
     "whats-next": {
       "title": "Wie es weitergeht",
@@ -37,7 +37,7 @@
     "internals": {
       "title": "Interna",
       "description": "Wie Settings mit Core zusammenarbeitet, installierte Apps findet und mit dem System kommuniziert.",
-      "sourceHash": "c536b30834c74644"
+      "sourceHash": "8d1cd72fe72ea650"
     }
   }
 }

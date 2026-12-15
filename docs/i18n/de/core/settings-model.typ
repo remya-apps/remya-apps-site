@@ -10,7 +10,7 @@ Core teilt die Konfiguration in drei Ebenen auf, damit die Installation einer Ap
   columns: 3,
   table.header([Ebene], [Zuständigkeit], [Speicherpfad]),
   [System], [Feature-Crates (`display`, `input`, `network`, `power`, `sound`, ...)], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared], [Material-Design (`theme.toml`), Zeit- und Datumsformate (`formats.toml`), Schriftlisten (`typography.toml`), Hintergrundbild-Akzent (`accent.toml`), KI-Endpunkte (`ai.toml`), optionaler Google-OAuth-Client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared], [Material-Design (`theme.toml`), Zeit- und Datumsformate (`formats.toml`), Schriftlisten (`typography.toml`), Code-Designs (`code-theme.toml`), Hintergrundbild-Akzent (`accent.toml`), KI-Endpunkte (`ai.toml`), optionaler Google-OAuth-Client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App], [Einzelne App-Registrierungen in `remya/apps/<id>.json`], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 
@@ -18,13 +18,13 @@ Core teilt die Konfiguration in drei Ebenen auf, damit die Installation einer Ap
 
 Eine Systemfunktion wird erst dann *verwaltet*, wenn ihre gespeicherte Snapshot-Datei existiert: nach `remya manage <feature>`, nach dem Öffnen der zugehörigen Seite in Settings oder nach einem erfolgreichen `set` bzw. `resolve`. Bis dahin beobachtet `remyad` nur den Live-Zustand und schreibt beim Start niemals Hyprland- oder Systemdateien.
 
-Weicht die gespeicherte Konfiguration einer verwalteten Funktion vom aktuellen Desktop-Zustand ab, behält Core beide Werte, meldet einen Konflikt und wartet auf eine ausdrückliche Entscheidung: `resolve <feature> system` (Live-Systemwert übernehmen) oder `resolve <feature> settings` (gespeicherten Wert anwenden).
+Ändert sich eine verwaltete Einstellung außerhalb von Remy'a und kann Core den neuen Wert überprüfen, aktualisiert es den gespeicherten Snapshot beim Aktualisieren. Diese Aktualisierung schreibt nicht ins System zurück. Ausstehende Bestätigungen und fehlgeschlagene Schreibvorgänge bleiben, wie sie sind. Weichen gespeicherter Wert und aktueller Desktop weiterhin voneinander ab, meldet Core einen Konflikt und wartet auf eine ausdrückliche Entscheidung: `resolve <feature> system` (Live-Systemwert übernehmen) oder `resolve <feature> settings` (gespeicherten Wert anwenden).
 
 Werte, die sich naturgemäß laufend ändern, folgen immer dem Live-Zustand: Lautstärke, Stummschaltung, Standard-Audiogeräte, WLAN-Funkmodul, VPN-/Hotspot-Status, CUPS-Warteschlangen und Autostart-Einträge.
 
 = App-eigene Einstellungen
 
-Apps registrieren strikte Draft-2020-12-JSON-Schemas unter `$XDG_DATA_HOME/remya/apps/<id>.json`. Core:
+Apps registrieren strikte Draft-2020-12-JSON-Schemas unter `$XDG_DATA_HOME/remya/apps/<id>.json`. Eine geänderte Registrierung wird beim nächsten Aufruf gelesen, ein Upgrade benötigt also keinen Neustart von Core. Core:
 
 - validiert Schreibvorgänge atomar und lehnt JSON-`null`-Werte ab;
 - berechnet für jeden Wert eine SHA-256-Revision;

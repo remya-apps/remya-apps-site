@@ -24,6 +24,7 @@ Timer, stopwatch and shelf commands talk to the bar that is already running. The
   columns: 2,
   table.header([Page ID], [Page]),
   [`layout`], [Layout],
+  [`sidebar`], [Quick Settings tiles and optional custom commands],
   [`osd`], [On-screen display (includes minimum `hyprsunset` gamma)],
   [`weather`], [Weather],
   [`calendar`], [Calendar],

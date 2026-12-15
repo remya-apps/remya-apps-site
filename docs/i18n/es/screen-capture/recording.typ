@@ -6,7 +6,9 @@
 
 Pulsa tu atajo de grabación, elige el área a grabar y comienza. Pulsa el mismo atajo otra vez para detenerla. La grabación está diseñada para tener un impacto mínimo en el rendimiento.
 
-Puedes grabar el audio del sistema, tu micrófono y el cursor del ratón. Establece los valores predeterminados en #link("/docs/screen-capture/settings")[Configuración] y altérnalos en la barra de herramientas de grabación. Cuando está acoplada, la barra muestra un asa para que puedas volver a arrastrarla hacia fuera.
+Puedes grabar el audio del sistema, tu micrófono y el cursor del ratón. Establece los valores predeterminados en #link("/docs/screen-capture/settings")[Configuración] y altérnalos en la barra de herramientas de grabación. Antes de que empiece la grabación, elige qué micrófono usar. Cuando está acoplada, la barra muestra un asa para que puedas volver a arrastrarla hacia fuera.
+
+#showcase("/showcase/screen-capture/recording-hud.svg", "Barra de herramientas de grabación con temporizador, herramientas de dibujo e interruptores de audio", caption: [La barra de herramientas de grabación muestra el temporizador, las herramientas de dibujo e interruptores separados para el audio del sistema, el micrófono y el cursor.])
 
 = Dibujar mientras grabas
 

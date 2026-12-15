@@ -2,7 +2,7 @@
 
 #title[安裝]
 
-所有應用程式皆可於 Arch Linux 透過 Arch User Repository（AUR）安裝，或在支援的 Linux 發行版上透過發布封存檔安裝。每個應用程式都會連帶需要 Core——請優先安裝或更新 Core，以確保各應用程式維持相容性。
+所有應用程式皆可於 Arch Linux 透過 Arch User Repository（AUR）安裝、在 NixOS 透過 flake 安裝，或在其他 Linux 發行版上透過發布封存檔安裝。每個應用程式都會連帶需要 Core——請優先安裝或更新 Core，以確保各應用程式維持相容性。
 
 = 目前版本
 
@@ -21,6 +21,13 @@
     若您安裝了 Launcher，請執行以下指令啟用其背景應用程式索引與剪貼簿歷史記錄服務：
     #raw("systemctl --user enable --now top.remya.launcher.apps.service top.remya.launcher.clipboard.service", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    每個發行版都附帶適用於 `x86_64` 的 NixOS 模組。將您想使用的應用程式加入系統的 `flake.nix`。每個模組都已內含對應的 Core：
+    #nix-install("bar", "screen-capture", "launcher")
+    接著使用您自己的主機名稱重新建置：
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    背景服務會在下一次圖形工作階段啟動。若要更新，請一併修改每一個 Remy'a URL 中的版本，讓各應用程式繼續共用同一個 Core，然後重新建置。Settings 是開發預覽版，請依循 #link("/docs/settings/install")[它自己的 NixOS 步驟]。
+  ]),
   tab("其他 Linux（發布封存檔）", [
     請從上方表格的連結依序下載 `.tar.zst` 封存檔與對應的 `SHA256SUMS` 檔案（請先處理 Core，再處理各應用程式）。驗證並安裝每一個封存檔：
     #archive-install("core")
@@ -38,10 +45,10 @@
 
 - *Core* — 常駐執行；在所有應用程式之間共用您的主題、帳號與設定。
 - *Bar* — 狀態列本身即以背景服務形式執行。
-- *Launcher* — 選用的輔助服務會讓應用程式清單與剪貼簿歷史記錄隨時待命（透過上方 *Arch Linux (AUR)* 分頁的指令啟用），另可選用常駐 GUI 服務以進一步加快啟動速度。
+- *Launcher* — 選用的輔助服務會讓應用程式清單與剪貼簿歷史記錄隨時待命（透過上方 *Arch Linux (AUR)* 分頁的指令啟用，或在 NixOS 上自動啟用），另可選用常駐 GUI 服務以進一步加快啟動速度。
 - *Screen Capture* — 選用的常駐模式（`--background`）可讓程式在背景隨時待命。
 
-這些服務會隨您的圖形工作階段一同啟動，因此您的系統需要具備標準的 `systemd` 使用者工作階段（Arch Linux 預設即啟用）。
+這些服務會隨您的圖形工作階段一同啟動，因此您的系統需要具備標準的 `systemd` 使用者工作階段（Arch Linux 與 NixOS 預設即啟用）。
 
 = 設定鍵盤快捷鍵
 

@@ -6,9 +6,13 @@
 
 #raw("remya_screen_capture --settings", block: true, lang: "fish")
 
+= 截图
+
+保存截图时使用的文件名。默认值为 `Screenshot_{date}_{time}`。名称还可以使用 `{year}`、`{month}`、`{day}`、`{hour}`、`{minute}`、`{second}`、`{width}` 和 `{height}`。名称不能包含 `/`，且最多 200 个字符。
+
 = 录制
 
-设置默认是否录制系统音频、麦克风和鼠标光标。
+设置默认是否录制系统音频、麦克风和鼠标光标。麦克风本身在录制准备栏中选择。
 
 = 取色器
 
@@ -31,3 +35,7 @@
 = 主题
 
 Material 主题通过 #link("/docs/core")[Remy'a Core] 与您的其他 Remy'a 应用共享同步。
+
+#note[
+  如果某项已保存的设置无效，Screen Capture 会在捕获开始前于窗口中显示问题。修正该设置后，再次运行同一命令。
+]

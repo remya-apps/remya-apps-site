@@ -7,17 +7,17 @@
     "index": {
       "title": "概要",
       "description": "Remy'a Apps とは何か、どのアプリがあるか、実行に必要な環境について。",
-      "sourceHash": "a09563f8a49f710e"
+      "sourceHash": "7b759a3a073935fc"
     },
     "install": {
       "title": "インストール",
       "description": "AUR またはリリースアーカイブから任意の Remy'a アプリをインストールする方法。",
-      "sourceHash": "5e112f32b157d201"
+      "sourceHash": "fae27b2edaa57e65"
     },
     "release-notes": {
       "title": "リリースノート",
       "description": "スイート全体の各リリースにおける変更点。",
-      "sourceHash": "14c2f4642668b60d"
+      "sourceHash": "f09aecbf4ce3f0fd"
     },
     "data-locations": {
       "title": "データの保存場所",

@@ -7,7 +7,8 @@
 #table(
   columns: 2,
   table.header([指令], [用途]),
-  [`remya get <key>`], [讀取 `theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about` 或 `<app-id>.<key>`。],
+  [`remya get <key>`], [讀取 `theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`code-theme`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about` 或 `<app-id>.<key>`。],
+  [`remya highlight`], [以共用的程式碼主題為標準輸入的文字加上醒目提示。`--path`、`--language`、`--dark` 與 `--ansi` 分別指定檔案提示、語法、深色配色與終端機色彩。],
   [`remya set <id> <value|->`], [驗證、原子化持久化並套用系統、共用或應用程式設定（`-` 表示從 stdin 讀取數值）。包含 `google-account.connect`、`google-account.avatar-sync`、`google-account.disconnect` 與 `google-account.cancel`。],
   [`remya google-calendar <json|->`], [為已連結帳號讀取 Google 日曆與展開後的週期性活動（`-` 表示從 stdin 讀取 JSON）。],
   [`remya google-tasks <json|->`], [執行綁定帳號的 Google Tasks 操作（`-` 表示從 stdin 讀取 JSON）。],

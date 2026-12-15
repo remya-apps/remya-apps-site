@@ -9,7 +9,8 @@
 #table(
   columns: 2,
   table.header([頁面 ID], [設定鍵值]),
-  [`recording`], [系統音訊、麥克風與滑鼠游標擷取的預設開關。],
+  [`screenshot`], [儲存的檔名樣式（`fileName`，預設 `Screenshot_{date}_{time}`，最多 200 個字元，不可包含 `/`）。],
+  [`recording`], [系統音訊、麥克風與滑鼠游標擷取的預設開關。輸入裝置在錄影設定列中選擇。],
   [`color-picker`], [取色後動作（`copyAndOpen`、`copyOnly`、`openOnly`）、預設格式、啟用的格式清單、大寫格式輸出、歷史記錄數量上限（0–128）。],
   [`text-recognition`], [動作（`copyAndShow`、`copyOnly`、`openOnly`）、版面（`auto`、`lines`、`paragraph`、`code`）、符號還原、模型（`tiny`、`small`、`medium`）與下載來源。],
   [`startup`], [啟動模式（`resident-startup` 布林值，預設 `true`），控制是否在背景維持 `top.remya.screen_capture.gui.service` 常駐預熱。],
@@ -23,7 +24,8 @@
 - *QR 碼掃描*：在 Rust 中使用 `rqrr` 解碼 QR 碼。
 - *文字辨識*：Rust `ocr` crate 中的離線 PP-OCRv6。Fast 涵蓋 49 種語言且不含日文。Balanced 與 Accurate 涵蓋 50 種語言。模型檔位於 `$XDG_DATA_HOME/remya-screen-capture/ocr`。
 - *色彩取樣*：取色器的凍結畫面在 Rust 中解碼為 RGBA8。
-- *螢幕錄影*：採用 GPU Screen Recorder 後端。
+- *螢幕錄影*：採用 GPU Screen Recorder 後端。麥克風音訊開啟時，設定列會列出麥克風輸入裝置。
+- *螢幕尺規*：在單一輸出上吸附邊緣，並以邏輯像素（除以輸出縮放比例）或實體像素回報。
 - *影片編輯器*：使用 `libmpv` 提供逐格精準預覽，並以 `ffmpeg` 進行剪輯與匯出。
 - *剪貼簿*：透過 `wl-clipboard` 操作 Wayland 剪貼簿。
 
@@ -42,6 +44,6 @@
 
 = 技術架構
 
-Flutter 3.47.9 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg。採用 PolyForm Noncommercial 1.0.0 授權條款。
+Flutter 3.50.2、Rust 2024、GPU Screen Recorder、libmpv 與 FFmpeg。採用 PolyForm Noncommercial 1.0.0 授權條款。
 
 原始碼：#link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture]。

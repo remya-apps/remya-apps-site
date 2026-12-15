@@ -20,7 +20,7 @@ Zur Feinabstimmung einer Auswahl halte beim Ziehen #kbd("Shift") gedrückt, um d
 
 = Markieren und zuschneiden
 
-Nach der Aufnahme öffnet sich das Bild im integrierten Editor. Zeichne Markierungen, schneide zu und kopiere das Ergebnis anschließend in die Zwischenablage oder speichere es in deinem Bilder-Ordner. Die Farbsteuerung kann ein Pixel aus dem Screenshot aufnehmen, mit Lupe und HEX, RGB, HSL oder OKLCH. Textmarkierungen wählen eine Schrift aus einer Liste, die jede Familie in ihrer eigenen Schriftart zeichnet.
+Nach der Aufnahme öffnet sich das Bild im integrierten Editor. Zeichne Markierungen, schneide zu und kopiere das Ergebnis anschließend in die Zwischenablage oder speichere es in deinem Bilder-Ordner. Der gespeicherte Name folgt dem Muster in den #link("/docs/screen-capture/settings#screenshots")[Einstellungen] (Standard ist `Screenshot_{date}_{time}`). Die Farbsteuerung kann ein Pixel aus dem Screenshot aufnehmen, mit Lupe und HEX, RGB, HSL oder OKLCH. Textmarkierungen wählen eine Schrift aus einer Liste, die jede Familie in ihrer eigenen Schriftart zeichnet. Spotlights dimmen den Rest des Bildes um eine Form, und abgerundete Rechtecke ergänzen das Rechteck-Werkzeug.
 
 #table(
   columns: 2,

@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Launcher. The NixOS module includes it.
+Launcher requires #link("/docs/core")[Remy'a Core] `v0.5.0`. Install or update Core first, then Launcher. The NixOS module includes it.
 
 = Install
 
@@ -25,7 +25,7 @@ Launcher requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update C
     `ripgrep`, `wl-clipboard` and the other helpers come with the package.
   ]),
   tab("Other Linux (Release archive)", [
-    Install Core `v0.4.0` first, then download `remya_launcher-0.2.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.2.0")[GitHub Releases], and run:
+    Install Core `v0.5.0` first, then download `remya_launcher-0.3.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[GitHub Releases], and run:
     #archive-install("launcher")
     Make sure `gtk-layer-shell` and `inter-font` are installed on your system, plus `ripgrep` and `wl-clipboard` if you want file-content search and *Copy file*.
   ]),

@@ -14,7 +14,7 @@
 - `remyad`、`remya-core-update`、`remya` は `$XDG_DATA_HOME/remya/remya_core/` にインストールされ、`~/.local/bin/remya` にシンボリックリンクが張られます。
 - 設定は `$XDG_CONFIG_HOME/remya/` 配下（#link("/docs/core/settings-model")[設定モデル] を参照）、アプリスキーマは `$XDG_DATA_HOME/remya/apps/` 配下に配置されます。
 - 任意の Google デスクトップ OAuth クライアント認証情報は `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json`（モード `0600`）に配置されます。リフレッシュトークンと付与されたメタデータはユーザーの Secret Service キーリング（`libsecret`）に保存されます。
-- キャッシュ、データ、状態は `$XDG_CACHE_HOME/remya/core/`（`google-avatar-*.png` や `google-calendar/` を含む）、`$XDG_DATA_HOME/remya/core/`、`$XDG_STATE_HOME/remya/core/` 配下に配置されます。
+- キャッシュ、データ、状態は `$XDG_CACHE_HOME/remya/core/`（`google-avatar-*.png` や `google-calendar/` を含む）、`$XDG_DATA_HOME/remya/core/`（`code-themes/` にダウンロードしたコードテーマを含む）、`$XDG_STATE_HOME/remya/core/` 配下に配置されます。
 
 = Hyprland ファイル
 
@@ -36,5 +36,5 @@ Core は `$XDG_CONFIG_HOME/hypr/` 配下の次の文書化されたファイル�
 - *ソースインストール*（`sudo python tool/install_system_updater.py`）: `/usr/local/libexec/remya-core-update`、ユーザーごとの polkit ルール付き。
 
 #note[
-  Core は、分割前のオールインワン Settings パッケージからの自動移行を行いません。正確なファイルパスについては #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] を参照してください。
+  Core は、分割前のオールインワン Settings パッケージからの自動移行を行いません。正確なファイルパスについては #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] を参照してください。
 ]

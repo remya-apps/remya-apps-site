@@ -33,8 +33,10 @@ The default *All* scope searches apps, files, folders, and your browser bookmark
 - Search by file name, and press #kbd("Right") to complete paths.
 - #kbd("Ctrl") + #kbd("G") searches inside file contents.
 - Narrow results with filters such as `ext:md` or `in:~/Documents`.
-- See a live preview of the selected file, and press #kbd("Ctrl") + #kbd("K") for actions.
+- See a live preview of the selected file, including SVG and raster images, and press #kbd("Ctrl") + #kbd("K") for actions. File and folder icons come from the shared Material icon set.
 - Files and folders you use often rank higher, including ones outside your search folders. Launcher uses its own history plus `memy` for files and `zoxide` for folders, if you have them installed; you can add your desktop's recent files list in #link("/docs/launcher/settings#files")[Settings].
+
+#showcase("/showcase/launcher/launcher-files.svg", "Files scope with a preview beside the results", caption: [Files search shows a preview beside the result, including images.])
 
 = Web
 

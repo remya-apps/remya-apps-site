@@ -2,6 +2,14 @@
 
 #title[Änderungsprotokoll]
 
+= v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- Datumsrechnung: eine Dauer addieren oder subtrahieren, zwei Daten vergleichen und eine Uhrzeit zwischen Zeitzonen umrechnen.
+- Hefte einen Berechnungstyp an (Mathematik, Einheiten, Währung, Datum oder Bits), damit die nächste Eingabe in diesem Typ bleibt. Angeheftete Verlaufseinträge bleiben angeheftet, nachdem Launcher geschlossen und wieder geöffnet wurde.
+- Dateiergebnisse nutzen die gemeinsamen Material-Dateisymbole. Vorschauen schließen SVG- und Rasterbilder ein.
+- Erfordert Remy'a Core `v0.5.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Versionshinweise auf GitHub]
+
 = v0.2.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Anwendungen, Dateien, Lesezeichen und Browserverlauf teilen eine Rangfolge, sodass *Alle* das relevanteste Ergebnis zuerst zeigt.

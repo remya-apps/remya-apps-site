@@ -24,6 +24,7 @@
   columns: 2,
   table.header([頁面 ID], [對應頁面]),
   [`layout`], [版面配置],
+  [`sidebar`], [快速設定方塊與選用的自訂指令],
   [`osd`], [螢幕顯示（OSD，包含最低 `hyprsunset` Gamma 值設定）],
   [`weather`], [天氣],
   [`calendar`], [日曆],

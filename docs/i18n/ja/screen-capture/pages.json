@@ -7,52 +7,57 @@
     "index": {
       "title": "概要",
       "description": "Screen Capture でできることと現在の状況。",
-      "sourceHash": "162887e34c6d0092"
+      "sourceHash": "9584eb235b5e05d3"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Screen Capture をインストールし、スクリーンショット、録画、カラーピッカーを Hyprland のキーに割り当てる方法。",
-      "sourceHash": "238d2f1e9e490f79"
+      "sourceHash": "fef9cb56877c6851"
     },
     "screenshots": {
       "title": "スクリーンショットと編集",
       "description": "領域、ウィンドウ、画面、またはスクロールページをキャプチャし、文字を認識するか QR コードを読み取り、注釈付けや切り抜きを行います。",
-      "sourceHash": "e7c5589dc52a1f2c"
+      "sourceHash": "389480ffc4e8b7a1"
     },
     "recording": {
       "title": "画面の録画",
       "description": "音声付きで録画し、画面上にライブで描画し、動画をトリミングして書き出します。",
-      "sourceHash": "4e6ba2c31a21d95b"
+      "sourceHash": "88f230ef9bc5a972"
     },
     "color-picker": {
       "title": "カラーピッカー",
       "description": "画面上の任意のピクセルをサンプリングし、必要な形式でコピーします。",
       "sourceHash": "ed9d48f790f552c9"
     },
+    "ruler": {
+      "title": "画面ルーラー",
+      "description": "画面上の距離と面積を、論理ピクセルまたは物理ピクセルで測ります。",
+      "sourceHash": "29a3bee88a6b96a7"
+    },
     "settings": {
       "title": "設定",
       "description": "録画、カラーピッカー、文字認識の動作と、アプリのテーマを選択します。",
-      "sourceHash": "cbc0463321627acb"
+      "sourceHash": "2824d38bb0dcb4cd"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Screen Capture の各リリースにおける変更点。",
-      "sourceHash": "d3cb44fe74c44424"
+      "sourceHash": "9686da1b666fc291"
     },
     "whats-next": {
       "title": "今後の予定",
       "description": "最近のアップデートと今後の計画の確認先。",
-      "sourceHash": "b4d24cbfa76ac1eb"
+      "sourceHash": "89f12fc61b957773"
     },
     "cli": {
       "title": "コマンドライン",
       "description": "キャプチャのサブコマンドと、設定およびバックグラウンドのフラグ。",
-      "sourceHash": "8e22890c51c1ff93"
+      "sourceHash": "381f5f6e7dc8e82a"
     },
     "internals": {
       "title": "設定と内部構造",
       "description": "設定の保存場所、依存関係、バックグラウンドサービス、技術スタック。",
-      "sourceHash": "12c61eea6409b020"
+      "sourceHash": "cbfe5b1aa7a05f22"
     }
   }
 }

@@ -2,6 +2,12 @@
 
 #title[更新日志]
 
+= v0.1.0-dev.20261214.0 #release-date("2026-12-14") #badge("dev", "Dev")
+
+- 颜色与主题中的浅色与深色共享代码主题。Remy'a 应用使用同一选择进行语法高亮。
+- 当已保存设置与系统不一致时，提示更简洁，其中的操作对齐排列。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[GitHub 发布页面]
+
 = v0.1.0-dev.20261204.0 #release-date("2026-12-05") #badge("dev", "Dev")
 
 - USB 安全密钥上的通行密钥、只运行一个应用的信息亭页面，以及共享的字体、时间与日期偏好。

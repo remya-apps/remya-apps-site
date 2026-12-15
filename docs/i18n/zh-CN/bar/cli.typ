@@ -24,6 +24,7 @@
   columns: 2,
   table.header([页面 ID], [页面]),
   [`layout`], [布局],
+  [`sidebar`], [快捷设置磁贴与可选的自定义命令],
   [`osd`], [屏幕浮层显示（包含最小 `hyprsunset` 伽马值）],
   [`weather`], [天气],
   [`calendar`], [日历],

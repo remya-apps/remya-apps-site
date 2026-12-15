@@ -2,6 +2,15 @@
 
 #title[更新日誌]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *工作區*：將游標移到工作區上可預覽其中的視窗，並可將視窗拖曳到另一個工作區。
+- *置物架*：空的置物架會保持精簡。有項目時，清單旁會顯示預覽，包含已醒目提示的程式碼與圖片。
+- *天氣*：逐時圖表會在氣溫折線後方繪製降水量。
+- *快速設定*：螢幕尺規方塊會在 #link("/docs/screen-capture")[Screen Capture] 0.6.0 或更新版本中開啟尺規。
+- *升級*：若 Bar 設定已包含 `[actions]` 表格，請加入 `ruler = ""`，讓螢幕尺規方塊維持其預設指令。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[版本說明]
+
 = v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - 修正快速設定的螢幕錄影與取色器方塊，以配合 Screen Capture v0.5.0。

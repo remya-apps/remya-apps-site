@@ -31,8 +31,10 @@ Launcher 分为多个 *作用域（Scopes）*。您可以通过 #kbd("Ctrl") + �
 - 按文件名搜索，并可按 #kbd("Right") 自动补全路径。
 - #kbd("Ctrl") + #kbd("G") 在文件内容中搜索。
 - 使用 `ext:md` 或 `in:~/Documents` 等筛选条件缩小搜索范围。
-- 右侧可实时预览选中的文件，按 #kbd("Ctrl") + #kbd("K") 打开快捷操作菜单。
+- 右侧可实时预览选中的文件（包括 SVG 与位图），按 #kbd("Ctrl") + #kbd("K") 打开快捷操作菜单。文件与文件夹图标来自共享的 Material 图标集。
 - 可选包含来自 Launcher 自身历史、桌面最近使用文件列表、`zoxide` 或 `memy` 的最近文件。
+
+#showcase("/showcase/launcher/launcher-files.svg", "结果旁带有预览的文件作用域", caption: [文件搜索会在结果旁显示预览，包括图片。])
 
 = 网页
 

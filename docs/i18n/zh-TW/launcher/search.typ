@@ -31,8 +31,10 @@ Launcher 的搜尋範圍劃分為多個 *作用域（Scope）*。您可以使用
 - 依檔名搜尋，並可按 #kbd("Right") 自動補全路徑。
 - #kbd("Ctrl") + #kbd("G") 切換為搜尋檔案內容。
 - 使用如 `ext:md` 或 `in:~/Documents` 等篩選條件縮小搜尋結果。
-- 可即時預覽選中的檔案，並按 #kbd("Ctrl") + #kbd("K") 開啟動作選單。
+- 可即時預覽選中的檔案（包含 SVG 與點陣圖片），並按 #kbd("Ctrl") + #kbd("K") 開啟動作選單。檔案與資料夾圖示來自共用的 Material 圖示集。
 - 可選擇性納入 Launcher 自身的最近使用記錄、桌面環境的最近檔案清單、`zoxide` 或 `memy`。
+
+#showcase("/showcase/launcher/launcher-files.svg", "檔案作用域在結果旁顯示預覽", caption: [檔案搜尋會在結果旁顯示預覽，包含圖片。])
 
 = 網頁
 

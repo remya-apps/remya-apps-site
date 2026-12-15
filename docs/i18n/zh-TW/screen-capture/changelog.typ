@@ -2,6 +2,16 @@
 
 #title[更新日誌]
 
+= v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *螢幕尺規*：`remya_screen_capture ruler` 可測量距離與面積。它會吸附到鄰近邊緣，並在有縮放的顯示器上以邏輯像素或實體像素回報。
+- 開始錄影前，可在錄影設定列中選擇麥克風。
+- 截圖檔名遵循樣式。預設為 `Screenshot_{date}_{time}`。
+- 標註編輯器新增聚光與圓角矩形。
+- 若已儲存的設定無效，Screen Capture 會在開始擷取前回報。
+- 需要 Remy'a Core `v0.5.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub 版本說明]
+
 = v0.5.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - 文字與 QR 擷取模式可從區域或視窗複製辨識出的文字或解碼後的 QR 碼。文字辨識離線進行（PP-OCRv6），提供 Fast、Balanced 與 Accurate 模型。

@@ -4,7 +4,7 @@
 
 = 技術スタック
 
-Flutter 3.47.8、Rust 2024、PipeWire、GStreamer。UI コンポーネントは共有の `remya_ui` パッケージから提供されます。
+Flutter 3.50.2、Rust 2024、PipeWire、GStreamer。UI コンポーネントは共有の `remya_ui` パッケージから提供されます。
 
 = Core との関係
 

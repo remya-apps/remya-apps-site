@@ -7,8 +7,8 @@ Remy'a Apps is a suite of Material Design 3 Expressive desktop apps for Hyprland
 = The apps
 
 - #link("/docs/bar")[*Bar*] — a status bar with workspaces, media, system monitor, timers, a shelf, AI usage, notifications, on-screen volume and brightness indicators, and Quick Settings.
-- #link("/docs/screen-capture")[*Screen Capture*] — screenshots (including scrolling capture and the current screen), offline text recognition, QR scanning, an annotation editor, screen recording with a trimmer, and a color picker.
-- #link("/docs/launcher")[*Launcher*] — a keyboard-first launcher for apps, files, web search, open windows, a calculator, emoji, and clipboard history.
+- #link("/docs/screen-capture")[*Screen Capture*] — screenshots (including scrolling capture and the current screen), offline text recognition, QR scanning, an annotation editor, screen recording with a trimmer, a color picker, and a screen ruler.
+- #link("/docs/launcher")[*Launcher*] — a keyboard-first launcher for apps, files, web search, open windows, a calculator (including dates), emoji, and clipboard history.
 - #link("/docs/settings")[*Settings*] — a system settings app for your desktop, plus a shortcut to every installed Remy'a app's own settings.
 
 Every app also needs *Remy'a Core*. You don't choose it like the apps above: it is a small background service installed once alongside any app, and it keeps your theme, account and settings in sync between them. See #link("/docs/core")[Core] for details.

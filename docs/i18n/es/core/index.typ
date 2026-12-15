@@ -15,9 +15,10 @@ Cada aplicación Remy'a habla con Core en lugar de hablar con las demás aplicac
 = Qué hace por ti
 
 - *Un tema en todas partes*: cambia el tema Material o tu foto de perfil en una aplicación y todas las aplicaciones Remy'a la siguen.
-- *Fuentes y formatos de hora compartidos*: fuentes de pantalla, monoespaciada y de emoji, además de hora de 12 o 24 horas, una fecha corta y el primer día de la semana, se aplican a todas las aplicaciones Remy'a y dejan sin cambios los demás programas.
+- *Fuentes, formatos de hora y temas de código compartidos*: fuentes de pantalla, monoespaciada y de emoji, hora de 12 o 24 horas, una fecha corta, el primer día de la semana y los temas de resaltado de sintaxis claro y oscuro se aplican a todas las aplicaciones Remy'a y dejan sin cambios los demás programas.
+- *Iconos de archivo y vistas previas compartidos*: las aplicaciones pueden mostrar los mismos iconos de archivo Material y las mismas vistas previas de texto, SVG e imágenes de mapa de bits.
 - *Cuenta de Google compartida (opcional)*: conéctala una vez y comparte tu sesión iniciada, la sincronización de foto de perfil, las instantáneas de solo lectura de Calendar y Tasks entre las aplicaciones Remy'a, con tokens almacenados en el depósito de claves de tu sistema.
-- *Deja tu escritorio tranquilo*: Core no toca un ajuste del escritorio hasta que trabajas con él en una aplicación Remy'a, por ejemplo abriendo su página en Settings. Si tu ajuste guardado y tu escritorio actual discrepan más adelante, te pregunta cuál conservar en lugar de sobrescribir alguno.
+- *Deja tu escritorio tranquilo*: Core no toca un ajuste del escritorio hasta que trabajas con él en una aplicación Remy'a, por ejemplo abriendo su página en Settings. Si ese ajuste cambia más adelante fuera de Remy'a y Core puede verificar el valor nuevo, actualiza su copia guardada y no vuelve a escribir el cambio. Si no puede verificar el valor, te pregunta cuál conservar.
 - *Actualizaciones seguras del sistema (opcional)*: un actualizador opcional permite que las aplicaciones Remy'a ejecuten una actualización completa del sistema tras pedir tu contraseña. Solo puede ejecutar esa única actualización, nada más.
 
 = Siguientes pasos

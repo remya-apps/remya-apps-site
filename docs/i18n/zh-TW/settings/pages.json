@@ -7,22 +7,22 @@
     "index": {
       "title": "概覽",
       "description": "認識 Remy'a Settings 的功能與開發進度。",
-      "sourceHash": "e97436d93548afcd"
+      "sourceHash": "0b43a84dee2383c8"
     },
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Settings、開啟設定視窗，並選配 Hyprland 快捷鍵。",
-      "sourceHash": "2903577ffbcdb5aa"
+      "sourceHash": "0b78019291cd654b"
     },
     "using-settings": {
       "title": "使用 Settings",
       "description": "快捷鍵、所有設定分類以及目前可使用的項目。",
-      "sourceHash": "e30e7689031527c8"
+      "sourceHash": "903324f12f4b32db"
     },
     "changelog": {
       "title": "更新日誌",
       "description": "Settings 各個版本的變更紀錄。",
-      "sourceHash": "19d0c24f13218174"
+      "sourceHash": "782ef5f0cbbcbd74"
     },
     "whats-next": {
       "title": "後續規劃",
@@ -37,7 +37,7 @@
     "internals": {
       "title": "內部架構",
       "description": "Settings 如何與 Core 協作、探索已安裝的應用程式並與系統互動。",
-      "sourceHash": "c536b30834c74644"
+      "sourceHash": "8d1cd72fe72ea650"
     }
   }
 }

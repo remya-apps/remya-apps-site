@@ -8,12 +8,14 @@ Remy'a Launcher ist ein tastaturzentrierter Launcher für Hyprland. Ein einziges
   Launcher befindet sich in der *Beta*. Es setzt ein zusätzlich installiertes #link("/docs/core")[Remy'a Core] voraus, und Tastenkürzel oder Verhalten können sich noch weiterentwickeln.
 ]
 
+#showcase("/showcase/launcher/launcher-all.svg", "Launcher-Suche mit Apps, Dateien und Berechnungen", caption: [Ein Suchfeld ordnet Apps, Dateien, Seiten und Berechnungen gemeinsam ein.])
+
 = Highlights
 
 - *Apps und Fenster*: Apps starten, zu ihren offenen Fenstern springen oder zwischen Hyprland-Fenstern wechseln.
-- *Dateien*: Nach Dateinamen oder innerhalb von Dateien suchen, mit Live-Vorschau und Schnellaktionen.
+- *Dateien*: Nach Dateinamen oder innerhalb von Dateien suchen, mit gemeinsamen Dateisymbolen, einer Live-Vorschau (einschließlich SVG- und Rasterbildern) und Schnellaktionen.
 - *Web*: Lesezeichen und Verlauf aus Firefox und Chromium öffnen (Opt-in) oder mit Schlüsselwörtern im Web suchen.
-- *Taschenrechner*: Mathematik, Einheiten, Chemie-Berechnungen, Zeitzonen und Wechselkurse — alles lokal auf deinem Gerät.
+- *Taschenrechner*: Mathematik, Einheiten, Chemie, Datum, Zeitzonen und Wechselkurse — alles lokal auf deinem Gerät. Hefte einen Berechnungstyp an, und hefte Verlaufseinträge an, damit sie nach dem erneuten Öffnen von Launcher bleiben.
 - *Zeichen (Emojis & Symbole)*: der vollständige Emoji-18.0-Satz in 7 Sprachen plus Symbole, offline durchsuchbar.
 - *Zwischenablageverlauf*: alles, was du kopierst, einschließlich Bildern, mit Anheft-Funktion.
 - *Optionaler Schnellstart*: Launcher im Hintergrund resident halten, sodass er sich sofort öffnet.

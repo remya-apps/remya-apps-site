@@ -14,7 +14,8 @@
   [`remya_screen_capture screen`], [擷取指標所在的螢幕並顯示結果列。沒有選取覆蓋層。],
   [`remya_screen_capture record`], [開啟錄影區域設定，或切換停止目前進行中的錄影工作階段。],
   [`remya_screen_capture color`], [直接以取色器模式啟動。],
-  [`remya_screen_capture --settings [page]`], [開啟設定視窗，並可選填頁面 ID：`recording`、`color-picker`、`text-recognition`、`startup` 或 `material-theme`。],
+  [`remya_screen_capture ruler`], [在指標所在的螢幕上測量距離與面積。],
+  [`remya_screen_capture --settings [page]`], [開啟設定視窗，並可選填頁面 ID：`recording`、`color-picker`、`text-recognition`、`screenshot`、`startup` 或 `material-theme`。],
   [`remya_screen_capture --background`], [啟動常駐預熱處理程序，供啟用快速啟動時的 `top.remya.screen_capture.gui.service` 使用。],
 )
 

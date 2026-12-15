@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture には #link("/docs/core")[Remy'a Core] `v0.4.0` が必要です。先に Core をインストールまたは更新してから、Screen Capture を導入してください。
+Screen Capture には #link("/docs/core")[Remy'a Core] `v0.5.0` が必要です。先に Core をインストールまたは更新してから、Screen Capture を導入してください。NixOS モジュールには Core が含まれています。
 
 = インストール
 
@@ -17,8 +17,15 @@ Screen Capture には #link("/docs/core")[Remy'a Core] `v0.4.0` が必要です�
     必要なシステムパッケージをインストールします（2 行目は画面録画と動画エディターを使う場合にのみ必要です）:
     #raw("sudo pacman -S grim wl-clipboard gtk-layer-shell wayland wayland-protocols inter-font fontconfig\nsudo pacman -S gpu-screen-recorder ffmpeg mpv libepoxy", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    システムの `flake.nix` の inputs に Screen Capture のリリースを追加し、そのモジュールを `modules` の一覧に追加します。モジュールには対応する Core がすでに含まれているため、Core を自分で追加する必要はありません:
+    #nix-install("screen-capture")
+    その後、自分のホスト名を使って再ビルドします:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    スクリーンショット、録画、動画トリミング用のツールはパッケージに含まれます。
+  ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    先に Core をインストールし、#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] から `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
+    先に Core をインストールし、#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub Releases] から `remya_screen_capture-0.6.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
     #archive-install("screen-capture")
     ディストリビューションに `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font`、`fontconfig` が用意されていることを確認してください。画面録画と動画トリミングを使う場合は、`gpu-screen-recorder`、`ffmpeg`、`mpv`、`libepoxy` も必要です。
   ]),
@@ -42,6 +49,9 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("remya_screen_capture color"))
 hl.bind("Print", hl.dsp.exec_cmd("remya_screen_capture screen"))
 hl.bind("SUPER + SHIFT + T", hl.dsp.exec_cmd("remya_screen_capture text"))
 hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
+
+-- Screen ruler
+hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 ```
 
 #tip[
@@ -57,10 +67,13 @@ hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
   [#kbd("Print")], [ポインター下の画面をキャプチャします。],
   [#kbd("Super") + #kbd("Shift") + #kbd("T")], [領域またはウィンドウからテキストをコピーします。],
   [#kbd("Super") + #kbd("Shift") + #kbd("Q")], [領域またはウィンドウ内の QR コードを読み取ります。],
+  [#kbd("Super") + #kbd("Shift") + #kbd("M")], [画面ルーラーで測ります。],
 )
 
-アプリ内のショートカットは #link("/docs/screen-capture/screenshots")[スクリーンショット]、#link("/docs/screen-capture/recording")[画面の録画]、#link("/docs/screen-capture/color-picker")[カラーピッカー] の各ページに記載されています。
+アプリ内のショートカットは #link("/docs/screen-capture/screenshots")[スクリーンショット]、#link("/docs/screen-capture/recording")[画面の録画]、#link("/docs/screen-capture/color-picker")[カラーピッカー]、#link("/docs/screen-capture/ruler")[画面ルーラー] の各ページに記載されています。
 
 = 更新
 
 AUR ヘルパー（例: `paru -Syu`）で更新するか、新しいリリースでアーカイブ手順を繰り返してください。
+
+NixOS では、`flake.nix` のリリース URL にあるバージョンを変更して再ビルドします。複数の Remy'a アプリを使う場合は、同じ Core を共有するようまとめて更新してください。

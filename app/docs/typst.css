@@ -10,6 +10,14 @@
 .docs-typst-content a { color: var(--md-primary); text-decoration-color: color-mix(in srgb, var(--md-primary) 45%, transparent); text-underline-offset: 0.2em; }
 .docs-typst-content a:hover { text-decoration-color: currentColor; }
 .docs-typst-content img { max-width: 100%; height: auto; border-radius: 16px; }
+.docs-figure { margin: 0 0 1.5rem; }
+.docs-figure img { display: block; width: 100%; border-radius: 28px; background: var(--md-surface-container-low); }
+.docs-figure figcaption { margin-top: 0.5rem; color: var(--md-on-surface-variant); font-size: 0.875rem; line-height: 1.25rem; }
+.docs-figure-row { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+.docs-figure-row .docs-figure { margin: 0; }
+@media (min-width: 720px) {
+  .docs-figure-row { grid-template-columns: 1fr 1fr; }
+}
 
 /* Tables */
 .docs-typst-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.875rem; line-height: 1.25rem; }

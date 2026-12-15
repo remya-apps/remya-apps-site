@@ -7,37 +7,37 @@
     "index": {
       "title": "Übersicht",
       "description": "Der Hintergrunddienst, den jede Remy'a-App benötigt: einmal installieren, und es muss nichts geöffnet werden.",
-      "sourceHash": "d3fa90b3a27588ca"
+      "sourceHash": "d8a752b2c393a45d"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Core aus dem AUR oder einem Release-Archiv vor jeder anderen Remy'a-App.",
-      "sourceHash": "eccfb28855d48935"
+      "sourceHash": "a6cdc66656ff1f1e"
     },
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Core-Release geändert hat.",
-      "sourceHash": "9d04a65118647254"
+      "sourceHash": "7d9027c4691ae5e9"
     },
     "architecture": {
       "title": "Architektur",
       "description": "Der Daemon, das Befehlszeilenwerkzeug, der System-Updater und die Client-Pakete, aus denen Core besteht.",
-      "sourceHash": "a1f78b1590b1f09c"
+      "sourceHash": "cb9c41f563fae60a"
     },
     "settings-model": {
       "title": "Einstellungsmodell",
       "description": "Wie Core Einstellungen in Ebenen aufteilt, wann es eine Systemfunktion übernimmt und wie Apps Einstellungen speichern.",
-      "sourceHash": "55058bd543c37ef7"
+      "sourceHash": "bc9d8abd0fd1c5f4"
     },
     "cli": {
       "title": "CLI-Referenz",
       "description": "Jeder remya-Befehl und was er bewirkt.",
-      "sourceHash": "2c91eddb08475138"
+      "sourceHash": "d6b89b1deba21c13"
     },
     "dbus-and-files": {
       "title": "D-Bus & Dateien",
       "description": "Wo Core Dateien installiert, welche Dienste es registriert und welche Hyprland-Dateien es schreibt.",
-      "sourceHash": "87e01bf77cc4f21c"
+      "sourceHash": "58e128895bda8d87"
     }
   }
 }

@@ -14,7 +14,7 @@
 - `remyad`, `remya-core-update` и `remya` устанавливаются в `$XDG_DATA_HOME/remya/remya_core/`, а в `~/.local/bin/remya` создаётся символическая ссылка.
 - Конфигурация хранится в `$XDG_CONFIG_HOME/remya/` (см. #link("/docs/core/settings-model")[Модель настроек]); схемы приложений — в `$XDG_DATA_HOME/remya/apps/`.
 - Опциональные учётные данные клиента Google Desktop OAuth хранятся в `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json` (права `0600`). Токены обновления и метаданные разрешений сохраняются в связке ключей Secret Service пользователя (`libsecret`).
-- Кэш, данные и состояние находятся в `$XDG_CACHE_HOME/remya/core/` (включая `google-avatar-*.png` и `google-calendar/`), `$XDG_DATA_HOME/remya/core/` и `$XDG_STATE_HOME/remya/core/`.
+- Кэш, данные и состояние находятся в `$XDG_CACHE_HOME/remya/core/` (включая `google-avatar-*.png` и `google-calendar/`), `$XDG_DATA_HOME/remya/core/` (включая скачанные темы кода в `code-themes/`) и `$XDG_STATE_HOME/remya/core/`.
 
 = Файлы Hyprland
 
@@ -36,5 +36,5 @@ Core записывает только перечисленные ниже до�
 - *Установка из исходников* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update` с правилом polkit для конкретного пользователя.
 
 #note[
-  Core не выполняет автоматической миграции со старого единого пакета Settings до разделения. Точные пути к файлам см. в #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
+  Core не выполняет автоматической миграции со старого единого пакета Settings до разделения. Точные пути к файлам см. в #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
 ]

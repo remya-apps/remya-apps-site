@@ -2,6 +2,16 @@
 
 #title[Changelog]
 
+= v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *Screen ruler*: `remya_screen_capture ruler` measures distances and areas. It snaps to nearby edges, and on a scaled display it can report logical or physical pixels.
+- Choose the microphone in the recording setup bar before a recording starts.
+- Screenshot file names follow a pattern. The default is `Screenshot_{date}_{time}`.
+- The annotation editor adds spotlights and rounded rectangles.
+- If a saved setting is invalid, Screen Capture reports it before capture starts.
+- Requires Remy'a Core `v0.5.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[Release notes on GitHub]
+
 = v0.5.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Text and QR capture modes copy recognized text or decoded QR codes from a region or a window. Text recognition is offline (PP-OCRv6), with Fast, Balanced and Accurate models.

@@ -7,22 +7,22 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Remy'a Settings y qué tan avanzado está.",
-      "sourceHash": "e97436d93548afcd"
+      "sourceHash": "0b43a84dee2383c8"
     },
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Settings, ábrelo y, opcionalmente, añade un atajo de teclado en Hyprland.",
-      "sourceHash": "2903577ffbcdb5aa"
+      "sourceHash": "0b78019291cd654b"
     },
     "using-settings": {
       "title": "Usar Settings",
       "description": "Atajos, todas las categorías de configuración y lo que funciona hoy.",
-      "sourceHash": "e30e7689031527c8"
+      "sourceHash": "903324f12f4b32db"
     },
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Settings.",
-      "sourceHash": "19d0c24f13218174"
+      "sourceHash": "782ef5f0cbbcbd74"
     },
     "whats-next": {
       "title": "Próximamente",
@@ -37,7 +37,7 @@
     "internals": {
       "title": "Detalles internos",
       "description": "Cómo funciona Settings con Core, encuentra aplicaciones instaladas y se comunica con el sistema.",
-      "sourceHash": "c536b30834c74644"
+      "sourceHash": "8d1cd72fe72ea650"
     }
   }
 }

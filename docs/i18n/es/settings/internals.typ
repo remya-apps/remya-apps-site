@@ -4,7 +4,7 @@
 
 = Pila
 
-Flutter 3.47.8, Rust 2024, PipeWire y GStreamer. Los componentes de UI provienen del paquete compartido `remya_ui`.
+Flutter 3.50.2, Rust 2024, PipeWire y GStreamer. Los componentes de UI provienen del paquete compartido `remya_ui`.
 
 = Relación con Core
 

@@ -2,7 +2,7 @@
 
 #title[Instalar]
 
-Todas las aplicaciones se instalan desde el Arch User Repository (AUR) en Arch Linux o desde un archivo de lanzamiento en otras distribuciones Linux. Core se instala automáticamente junto con cada aplicación: instálalo o actualízalo primero para que las aplicaciones sigan siendo compatibles.
+Todas las aplicaciones se instalan desde el Arch User Repository (AUR) en Arch Linux, desde un flake en NixOS o desde un archivo de lanzamiento en otras distribuciones Linux. Core se instala automáticamente junto con cada aplicación: instálalo o actualízalo primero para que las aplicaciones sigan siendo compatibles.
 
 = Versiones actuales
 
@@ -21,6 +21,13 @@ Todas las aplicaciones se instalan desde el Arch User Repository (AUR) en Arch L
     Si instalas Launcher, activa su índice de aplicaciones en segundo plano e historial del portapapeles con:
     #raw("systemctl --user enable --now top.remya.launcher.apps.service top.remya.launcher.clipboard.service", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    Cada lanzamiento incluye un módulo de NixOS para `x86_64`. Añade las aplicaciones que quieras al `flake.nix` de tu sistema. Cada módulo ya incluye el Core correspondiente:
+    #nix-install("bar", "screen-capture", "launcher")
+    Luego reconstruye, usando tu propio nombre de host:
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    Los servicios en segundo plano se inician con tu próxima sesión gráfica. Para actualizar, cambia la versión en todas las URL de Remy'a a la vez, para que las aplicaciones sigan compartiendo un único Core, y reconstruye. Settings es una vista previa de desarrollo con #link("/docs/settings/install")[sus propios pasos de NixOS].
+  ]),
   tab("Otros Linux (Archivo de lanzamiento)", [
     Descarga primero el archivo `.tar.zst` y su `SHA256SUMS` para Core, y luego para cada aplicación, desde los enlaces de la tabla anterior. Comprueba e instala cada uno:
     #archive-install("core")
@@ -38,10 +45,10 @@ Algunas partes de la suite siguen ejecutándose en segundo plano tras iniciar se
 
 - *Core* — siempre activo; comparte tu tema, cuenta y configuración con todas las aplicaciones.
 - *Bar* — la propia barra se ejecuta como un servicio en segundo plano.
-- *Launcher* — asistentes opcionales mantienen lista la lista de aplicaciones y el historial del portapapeles (activados con el comando de la pestaña *Arch Linux (AUR)*), además de un servicio de interfaz residente opcional para un arranque más rápido.
+- *Launcher* — asistentes opcionales mantienen lista la lista de aplicaciones y el historial del portapapeles (activados con el comando de la pestaña *Arch Linux (AUR)*, o automáticamente en NixOS), además de un servicio de interfaz residente opcional para un arranque más rápido.
 - *Screen Capture* — un modo residente opcional (`--background`) mantiene la aplicación lista en segundo plano.
 
-Se inician con tu sesión gráfica, por lo que tu sistema necesita una sesión de usuario normal de `systemd` (la predeterminada en Arch).
+Se inician con tu sesión gráfica, por lo que tu sistema necesita una sesión de usuario normal de `systemd` (la predeterminada en Arch Linux y NixOS).
 
 = Configurar atajos de teclado
 

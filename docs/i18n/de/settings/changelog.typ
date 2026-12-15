@@ -2,6 +2,12 @@
 
 #title[Änderungsprotokoll]
 
+= v0.1.0-dev.20261214.0 #release-date("2026-12-14") #badge("dev", "Dev")
+
+- Gemeinsame Code-Designs für Hell und Dunkel, unter Farben und Designs. Remy'a-Apps nutzen dieselbe Wahl für die Syntaxhervorhebung.
+- Wenn gespeicherte Einstellungen vom System abweichen, ist der Hinweis einfacher und seine Aktionen stehen in einer Reihe.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Release auf GitHub]
+
 = v0.1.0-dev.20261204.0 #release-date("2026-12-05") #badge("dev", "Dev")
 
 - Passkeys auf einem USB-Sicherheitsschlüssel, eine Kiosk-Seite für eine einzelne Anwendung sowie gemeinsame Schrift-, Zeit- und Datumseinstellungen.

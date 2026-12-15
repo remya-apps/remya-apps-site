@@ -20,7 +20,7 @@ Para ajustar con precisión una selección, mantén #kbd("Shift") mientras arras
 
 = Anotar y recortar
 
-Tras capturar, la imagen se abre en el editor integrado. Dibuja anotaciones, recorta y luego copia el resultado al portapapeles o guárdalo en tu carpeta Imágenes. El control de color puede muestrear un píxel de la captura, con una lupa y HEX, RGB, HSL u OKLCH. Las anotaciones de texto eligen una fuente de una lista que dibuja cada familia con su propio tipo de letra.
+Tras capturar, la imagen se abre en el editor integrado. Dibuja anotaciones, recorta y luego copia el resultado al portapapeles o guárdalo en tu carpeta Imágenes. El nombre guardado sigue el patrón de #link("/docs/screen-capture/settings#screenshots")[Configuración] (el predeterminado es `Screenshot_{date}_{time}`). El control de color puede muestrear un píxel de la captura, con una lupa y HEX, RGB, HSL u OKLCH. Las anotaciones de texto eligen una fuente de una lista que dibuja cada familia con su propio tipo de letra. Los focos atenúan el resto de la imagen alrededor de una forma, y los rectángulos redondeados se unen a la herramienta de rectángulo.
 
 #table(
   columns: 2,

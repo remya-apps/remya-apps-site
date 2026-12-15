@@ -11,7 +11,7 @@
 
 = Qué hay disponible
 
-Esta versión enumera 487 controles en 56 páginas, y todos están marcados como disponibles. Un control puede seguir desactivado por el hardware o los servicios de este equipo. Las páginas de vista previa que solo estaban planeadas, incluidas la pantalla de bloqueo, la huella y el escritorio remoto, ya no se muestran.
+Esta versión enumera 489 controles en 56 páginas, y todos están marcados como disponibles. Un control puede seguir desactivado por el hardware o los servicios de este equipo. Las páginas de vista previa que solo estaban planeadas, incluidas la pantalla de bloqueo, la huella y el escritorio remoto, ya no se muestran.
 
 #table(
   columns: 3,
@@ -22,13 +22,13 @@ Esta versión enumera 487 controles en 56 páginas, y todos están marcados como
   [Energía y batería], [17 / 17], [Historial de batería, consumo eléctrico, umbrales de ahorro de energía y qué ocurre cuando estás inactivo.],
   [Bluetooth y dispositivos], [63 / 63], [Emparejar dispositivos Bluetooth, ratón, panel táctil, teclado y atajos, qué pantalla controla una pantalla táctil y vista previa de cámara.],
   [Red e internet], [63 / 63], [Conexiones, Wi-Fi, VPN, configuración de proxy y tráfico en vivo.],
-  [Apariencia], [98 / 98], [Tema Material y fuentes compartidos, copia de seguridad del tema, fondos de pantalla, temas de iconos y cursor, apariencia de ventanas, animaciones, espacios de trabajo y timbre del sistema.],
+  [Apariencia], [100 / 100], [Tema Material, fuentes y temas de código compartidos, copia de seguridad del tema, fondos de pantalla, temas de iconos y cursor, apariencia de ventanas, animaciones, espacios de trabajo y timbre del sistema.],
   [Aplicaciones], [34 / 34], [Aplicaciones predeterminadas, aplicaciones instaladas, AppImages (incluidas qué versiones aceptar), aplicaciones de inicio y aplicaciones Remy'a.],
   [Cuentas], [5 / 5], [Tu foto de perfil y nombre compartidos de Remy'a, y una sesión de quiosco de una sola aplicación.],
   [Hora e idioma], [14 / 14], [Reloj, zona horaria, hora automática, idioma, formato regional y formatos de hora y fecha de Remy'a.],
   [Accesibilidad], [10 / 10], [Tamaño del texto, lupa, preferencias de Orca, repetición de teclas y Num Lock.],
   [Privacidad y seguridad], [7 / 7], [Passkeys en una llave de seguridad USB y qué carpetas indexa LocalSearch.],
-  [Actualizaciones del sistema], [9 / 9], [Buscar actualizaciones de paquetes de Arch e instalarlas.],
+  [Actualizaciones del sistema], [9 / 9], [Buscar actualizaciones de paquetes de Arch e instalarlas (solo Arch Linux).],
 )
 
 = Aplicaciones Remy'a
@@ -41,4 +41,4 @@ La página *Aplicaciones Remy'a* enumera cada aplicación Remy'a que tienes inst
 
 = Cuando el sistema y tu configuración guardada no coinciden
 
-Si el valor que guardaste para un ajuste no coincide con lo que el sistema está usando realmente, Settings muestra ambos. Elige *Adoptar sistema* para mantener el valor actual del sistema, o *Aplicar guardado* para restaurar el que tenías guardado.
+Si el valor que guardaste para un ajuste no coincide con lo que el sistema está usando realmente, y Core no pudo adoptar el valor del sistema por sí solo, Settings muestra ambos. Elige *Adoptar sistema* para mantener el valor actual del sistema, o *Aplicar guardado* para restaurar el que tenías guardado. Las dos acciones aparecen juntas en el aviso.

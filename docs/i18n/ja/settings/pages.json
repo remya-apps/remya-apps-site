@@ -7,22 +7,22 @@
     "index": {
       "title": "概要",
       "description": "Remy'a Settings でできることと開発の進捗状況。",
-      "sourceHash": "e97436d93548afcd"
+      "sourceHash": "0b43a84dee2383c8"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Settings をインストールして開き、必要に応じて Hyprland のキーバインドを追加する方法。",
-      "sourceHash": "2903577ffbcdb5aa"
+      "sourceHash": "0b78019291cd654b"
     },
     "using-settings": {
       "title": "Settings の使い方",
       "description": "ショートカット、各設定カテゴリ、現在動作する項目。",
-      "sourceHash": "e30e7689031527c8"
+      "sourceHash": "903324f12f4b32db"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Settings の各リリースにおける変更点。",
-      "sourceHash": "19d0c24f13218174"
+      "sourceHash": "782ef5f0cbbcbd74"
     },
     "whats-next": {
       "title": "今後の予定",
@@ -37,7 +37,7 @@
     "internals": {
       "title": "内部構造",
       "description": "Settings が Core と連携し、インストール済みアプリを検出し、システムと通信する仕組み。",
-      "sourceHash": "c536b30834c74644"
+      "sourceHash": "8d1cd72fe72ea650"
     }
   }
 }

@@ -7,22 +7,22 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Launcher y en qué estado se encuentra hoy.",
-      "sourceHash": "daf4e3a78aec7bcd"
+      "sourceHash": "5ae6eac76bf366a8"
     },
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Launcher, activa sus asistentes en segundo plano y configura los atajos de teclado en Hyprland.",
-      "sourceHash": "ca80c87acfdcfd07"
+      "sourceHash": "cff0644ffcc89f6f"
     },
     "search": {
       "title": "Buscar y abrir",
       "description": "Encuentra y abre aplicaciones, archivos, sitios web y ventanas desde un único cuadro de búsqueda.",
-      "sourceHash": "c4129f34a6649cf1"
+      "sourceHash": "5989eb993d6ec196"
     },
     "calculator": {
       "title": "Calculadora",
       "description": "Realiza cálculos matemáticos y conversiones de unidades y divisas directamente desde el lanzador.",
-      "sourceHash": "42451d53f6477f54"
+      "sourceHash": "c164bb56f3ff4004"
     },
     "emoji": {
       "title": "Emoji y símbolos",
@@ -42,12 +42,12 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Launcher.",
-      "sourceHash": "b05d86760d155417"
+      "sourceHash": "3ce24f57b9ec842e"
     },
     "whats-next": {
       "title": "Próximamente",
-      "description": "Funciones aplazadas y próximo trabajo tras la v0.2.0.",
-      "sourceHash": "fbeef4d4205a9c56"
+      "description": "Funciones aplazadas y próximo trabajo tras la v0.3.0.",
+      "sourceHash": "837141bda218c086"
     },
     "cli": {
       "title": "Línea de comandos",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Servicios en segundo plano, almacenamiento del portapapeles, dependencias y pila tecnológica.",
-      "sourceHash": "b79dc9056c0965bd"
+      "sourceHash": "4440e1e28da063ea"
     }
   }
 }

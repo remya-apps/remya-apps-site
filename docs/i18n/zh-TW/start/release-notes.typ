@@ -4,6 +4,38 @@
 
 全系列應用程式的發布紀錄，依最新版本排列。每個應用程式也都有各自的更新日誌：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- 以螢幕尺規測量距離與面積。錄影前可選擇麥克風、以樣式命名截圖檔案，並以聚光與圓角矩形進行標註。
+- 無效的設定會在開始擷取前回報。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[版本說明]、#link("/docs/screen-capture")[Screen Capture 文件]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- 日期運算、可釘選的計算類型，以及保持釘選的計算機歷史記錄。檔案結果使用共用圖示，並為 SVG 與點陣圖片提供預覽。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[版本說明]、#link("/docs/launcher")[Launcher 文件]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- 從工作區膠囊預覽視窗，並將視窗拖曳到另一個工作區。置物架會顯示檔案預覽，逐時預報圖表會同時繪製降水量與氣溫。
+- 安裝 Screen Capture 0.6.0 後，快速設定方塊可開啟螢幕尺規。若 Bar 設定已包含 `[actions]` 表格，請加入 `ruler = ""`。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[版本說明]、#link("/docs/bar")[Bar 文件]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- 受管理的快照會跟隨已驗證的系統變更，且不會把該變更寫回桌面。待確認項目與寫入失敗會維持原狀。
+- 共用的程式碼主題、Material 檔案圖示與圖片預覽。變更後的應用程式註冊檔會在下一次請求時套用。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[版本說明]、#link("/docs/core")[Core 文件]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- 淺色與深色的共用程式碼主題，以及已儲存設定與系統不一致時更簡潔的提示。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[版本說明]、#link("/docs/settings")[Settings 文件]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

@@ -4,7 +4,7 @@
 
 #app-meta("settings")
 
-Settings needs #link("/docs/core")[Remy'a Core `v0.4.0`]. Install or update Core first. The NixOS module includes it.
+Settings needs #link("/docs/core")[Remy'a Core `v0.5.0`]. Install or update Core first. The NixOS module includes it.
 
 = Install
 
@@ -20,7 +20,7 @@ Settings needs #link("/docs/core")[Remy'a Core `v0.4.0`]. Install or update Core
     NixOS manages system updates and system-wide changes through your configuration, so Settings controls that need administrator rights are unavailable.
   ]),
   tab("Other Linux (Release archive)", [
-    Install Core `v0.4.0` first. Then download `remya_settings-0.1.0-dev.20261204.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261204.0")[GitHub Releases], and run:
+    Install Core `v0.5.0` first. Then download `remya_settings-0.1.0-dev.20261214.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[GitHub Releases], and run:
     #archive-install("settings")
   ]),
 )

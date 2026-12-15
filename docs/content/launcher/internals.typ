@@ -43,7 +43,7 @@ Pages registered for `remya_launcher --settings <page>` (also shown under *Setti
 
 - *Files*: content search uses `ripgrep`; the *Copy file* action uses `wl-copy` from `wl-clipboard`.
 - *Web*: local index of Firefox and Chromium history and bookmarks (with persistent favicons), built only for opted-in profiles.
-- *Calculator*: `fend-core` with chemistry molar mass and concentration conversions; exchange rates from the ECB (opt-in).
+- *Calculator*: `fend-core` with chemistry molar mass and concentration conversions, date arithmetic, and exchange rates from the ECB (opt-in). A pinned calculation type and pinned history entries are stored with the history.
 - *Characters*: offline Emoji 18.0 data in 7 languages. The symbols catalog is generated in the same schema and uses the same search.
 
 = Search ranking
@@ -93,11 +93,11 @@ Each source keeps its own choices under the same user: Apps and Files up to 365 
 
 = Dependencies
 
-- *Required*: Remy'a Core `v0.4.0`, `gtk-layer-shell`, `inter-font`.
+- *Required*: Remy'a Core `v0.5.0`, `gtk-layer-shell`, `inter-font`.
 - *Optional*: `ripgrep`, `wl-clipboard`.
 
 = Tech stack
 
-Flutter 3.50.0 · Rust 2024 · SQLite · gtk-layer-shell. Licensed under PolyForm Noncommercial 1.0.0.
+Flutter 3.50.2 · Rust 2024 · SQLite · gtk-layer-shell. Licensed under PolyForm Noncommercial 1.0.0.
 
 Source: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher].

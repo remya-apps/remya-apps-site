@@ -2,6 +2,15 @@
 
 #title[Changelog]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *Workspaces*: point at a workspace to preview its windows, and drag a window onto another workspace.
+- *Shelf*: an empty shelf stays compact. With items in it, a preview sits beside the list, including highlighted code and images.
+- *Weather*: the hourly chart draws precipitation behind the temperature line.
+- *Quick Settings*: a Screen ruler tile opens the ruler in #link("/docs/screen-capture")[Screen Capture] 0.6.0 or newer.
+- *Upgrade*: if Bar settings already contain an `[actions]` table, add `ruler = ""` so the Screen ruler tile keeps its default command.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Release notes]
+
 = v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Fixed the Quick Settings Screen record and Color picker tiles with Screen Capture v0.5.0.

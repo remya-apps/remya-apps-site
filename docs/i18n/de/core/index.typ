@@ -15,9 +15,10 @@ Jede Remy'a-App kommuniziert mit Core statt direkt mit den anderen Apps. So kann
 = Was es für dich übernimmt
 
 - *Ein Design überall*: Ändere das Material-Design oder dein Profilbild in einer App, und jede Remy'a-App zieht nach.
-- *Gemeinsame Schriftarten und Zeitformate*: Anzeige-, Monospace- und Emoji-Schriftarten sowie 12- oder 24-Stunden-Zeit, ein kurzes Datum und der erste Wochentag gelten für jede Remy'a-App und lassen andere Programme unverändert.
+- *Gemeinsame Schriftarten, Zeitformate und Code-Designs*: Anzeige-, Monospace- und Emoji-Schriftarten, 12- oder 24-Stunden-Zeit, ein kurzes Datum, der erste Wochentag sowie die hellen und dunklen Designs für die Syntaxhervorhebung gelten für jede Remy'a-App und lassen andere Programme unverändert.
+- *Gemeinsame Dateisymbole und Vorschauen*: Apps können dieselben Material-Dateisymbole sowie dieselben Vorschauen für Text, SVG und Rasterbilder anzeigen.
 - *Gemeinsames Google-Konto (optional)*: Einmal verbinden und Anmeldung, Profilbild-Synchronisierung, schreibgeschützte Kalender-Snapshots sowie Tasks über alle Remy'a-Apps hinweg teilen — Tokens werden im System-Schlüsselbund gespeichert.
-- *Lässt deinen Desktop in Ruhe*: Core fasst keine Desktop-Einstellung an, bevor du nicht in einer Remy'a-App damit arbeitest, etwa durch Öffnen ihrer Seite in Settings. Wenn deine gespeicherte Einstellung später vom aktuellen Desktop-Zustand abweicht, fragt Core dich, welchen Wert du behalten möchtest, statt einfach einen zu überschreiben.
+- *Lässt deinen Desktop in Ruhe*: Core fasst keine Desktop-Einstellung an, bevor du nicht in einer Remy'a-App damit arbeitest, etwa durch Öffnen ihrer Seite in Settings. Wenn diese Einstellung später außerhalb von Remy'a geändert wird und Core den neuen Wert überprüfen kann, aktualisiert es seine gespeicherte Kopie und schreibt die Änderung nicht zurück. Kann es den Wert nicht überprüfen, fragt es dich, welchen du behalten möchtest.
 - *Sichere System-Updates (optional)*: Ein optionaler Updater ermöglicht es Remy'a-Apps, nach Passwortabfrage ein vollständiges System-Update auszuführen. Er kann ausschließlich dieses eine Update ausführen, sonst nichts.
 
 = Nächste Schritte

@@ -5,6 +5,7 @@
     { "slug": "screenshots", "file": "screenshots.typ", "title": "Screenshots & editing", "description": "Capture a region, window, screen or scrolling page, recognize text or scan a QR code, then annotate and crop." },
     { "slug": "recording", "file": "recording.typ", "title": "Record your screen", "description": "Record with audio, draw live on screen, then trim and export the video." },
     { "slug": "color-picker", "file": "color-picker.typ", "title": "Pick colors", "description": "Sample any pixel on screen and copy it in the format you need." },
+    { "slug": "ruler", "file": "ruler.typ", "title": "Screen ruler", "description": "Measure distances and areas on screen, in logical or physical pixels." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Choose recording, color picker and text recognition behavior, plus the app theme." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Screen Capture release." },
     { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Recent updates and where to find upcoming plans." }

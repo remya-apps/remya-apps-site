@@ -2,6 +2,13 @@
 
 #title[Changelog]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- When a managed system preference changes outside Remy'a, Core updates its saved snapshot on refresh if it can verify the new value. That update does not write back to the desktop. Pending confirmations and failed writes are left as they are.
+- Shared code themes for syntax highlighting, shared Material file icons, and image previews that include SVG and more raster formats.
+- A changed app registration is picked up on the next request. Core does not need a restart.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Release notes]
+
 = v0.4.0 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - Shared time and date formats and font lists for Remy'a apps: 12-hour or 24-hour time, short date, first day of the week, and display, monospace and emoji fonts.

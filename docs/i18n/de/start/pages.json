@@ -7,17 +7,17 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Remy'a Apps ist, welche Apps es gibt und was du zum Ausführen brauchst.",
-      "sourceHash": "a09563f8a49f710e"
+      "sourceHash": "7b759a3a073935fc"
     },
     "install": {
       "title": "Installation",
       "description": "Installiere jede Remy'a-App aus dem AUR oder über ein Release-Archiv.",
-      "sourceHash": "5e112f32b157d201"
+      "sourceHash": "fae27b2edaa57e65"
     },
     "release-notes": {
       "title": "Versionshinweise",
       "description": "Was sich in jedem Release der gesamten Suite geändert hat.",
-      "sourceHash": "14c2f4642668b60d"
+      "sourceHash": "f09aecbf4ce3f0fd"
     },
     "data-locations": {
       "title": "Speicherorte",

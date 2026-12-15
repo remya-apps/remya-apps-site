@@ -4,6 +4,38 @@
 
 スイート全体のリリース履歴です（新しい順）。各アプリにも独自の変更履歴があります: #link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- 画面ルーラーで距離と面積を測れます。録画前にマイクを選び、パターンからスクリーンショットのファイル名を付け、スポットライトと角丸の矩形で注釈を付けられます。
+- 無効な設定は、キャプチャ開始前に報告されます。
+- Core `v0.5.0` が必要です。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[リリースノート]、#link("/docs/screen-capture")[Screen Capture ドキュメント]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- 日付の計算、ピン留めできる計算の種類、ピン留めが残る電卓の履歴。ファイル結果は、SVG とラスター画像の共有アイコンとプレビューを使います。
+- Core `v0.5.0` が必要です。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[リリースノート]、#link("/docs/launcher")[Launcher ドキュメント]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- ワークスペースピルからウィンドウをプレビューし、別のワークスペースへドラッグできます。シェルフはファイルのプレビューを表示し、時間ごとの予報は気温とともに降水量をグラフにします。
+- クイック設定のタイルは、Screen Capture 0.6.0 がインストールされているときに画面ルーラーを開きます。Bar の設定にすでに `[actions]` テーブルがある場合は、`ruler = ""` を追加してください。
+- Core `v0.5.0` が必要です。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[リリースノート]、#link("/docs/bar")[Bar ドキュメント]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- 管理対象のスナップショットは、検証できたシステムの変更に追従し、その変更をデスクトップへ書き戻しません。保留中の確認と失敗した書き込みはそのまま残ります。
+- 共有のコードテーマ、Material のファイルアイコン、画像プレビュー。変更されたアプリ登録は次のリクエストで適用されます。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[リリースノート]、#link("/docs/core")[Core ドキュメント]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- ライトとダークの共有コードテーマ、および保存済み設定がシステムと食い違うときの、より簡潔な通知。
+- Core `v0.5.0` が必要です。#link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[リリースノート]、#link("/docs/settings")[Settings ドキュメント]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

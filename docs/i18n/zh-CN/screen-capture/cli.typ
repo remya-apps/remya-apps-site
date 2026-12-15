@@ -14,7 +14,8 @@
   [`remya_screen_capture screen`], [捕获指针所在的屏幕并显示结果栏。没有选区遮罩层。],
   [`remya_screen_capture record`], [打开录屏区域选择界面，或切换当前正在进行的录制会话。],
   [`remya_screen_capture color`], [直接以取色器模式启动。],
-  [`remya_screen_capture --settings [page]`], [打开设置窗口，可选直接跳转到指定页面：`recording`、`color-picker`、`text-recognition`、`startup` 或 `material-theme`。],
+  [`remya_screen_capture ruler`], [在指针所在的屏幕上测量距离与面积。],
+  [`remya_screen_capture --settings [page]`], [打开设置窗口，可选直接跳转到指定页面：`recording`、`color-picker`、`text-recognition`、`screenshot`、`startup` 或 `material-theme`。],
   [`remya_screen_capture --background`], [在启用快速启动时，启动由 `top.remya.screen_capture.gui.service` 管理的常驻预热进程。],
 )
 

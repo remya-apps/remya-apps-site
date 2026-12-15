@@ -7,37 +7,37 @@
     "index": {
       "title": "概覽",
       "description": "每個 Remy'a 應用程式都需要的背景服務：只需安裝一次，無需手動開啟任何視窗。",
-      "sourceHash": "d3fa90b3a27588ca"
+      "sourceHash": "d8a752b2c393a45d"
     },
     "install": {
       "title": "安裝與更新",
       "description": "在安裝其他 Remy'a 應用程式之前，先透過 AUR 或發布封存檔安裝 Core。",
-      "sourceHash": "eccfb28855d48935"
+      "sourceHash": "a6cdc66656ff1f1e"
     },
     "changelog": {
       "title": "更新日誌",
       "description": "Core 各個版本的變更紀錄。",
-      "sourceHash": "9d04a65118647254"
+      "sourceHash": "7d9027c4691ae5e9"
     },
     "architecture": {
       "title": "架構",
       "description": "構成 Core 的背景服務、命令列工具、系統更新程式與用戶端套件。",
-      "sourceHash": "a1f78b1590b1f09c"
+      "sourceHash": "cb9c41f563fae60a"
     },
     "settings-model": {
       "title": "設定模型",
       "description": "Core 如何將設定分層、何時接管系統功能，以及應用程式如何儲存偏好設定。",
-      "sourceHash": "55058bd543c37ef7"
+      "sourceHash": "bc9d8abd0fd1c5f4"
     },
     "cli": {
       "title": "CLI 參考",
       "description": "所有 remya 指令及其功能說明。",
-      "sourceHash": "2c91eddb08475138"
+      "sourceHash": "d6b89b1deba21c13"
     },
     "dbus-and-files": {
       "title": "D-Bus 與檔案",
       "description": "Core 安裝檔案的路徑、註冊的服務，以及會寫入哪些 Hyprland 設定檔。",
-      "sourceHash": "87e01bf77cc4f21c"
+      "sourceHash": "58e128895bda8d87"
     }
   }
 }

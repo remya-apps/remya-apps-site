@@ -11,7 +11,7 @@
 
 = What's available
 
-This release lists 487 controls on 56 pages, and every one of them is marked available. A control can still be disabled for the hardware or services on this computer. Preview pages that were only planned, including lock screen, fingerprint and remote desktop, are no longer shown.
+This release lists 489 controls on 56 pages, and every one of them is marked available. A control can still be disabled for the hardware or services on this computer. Preview pages that were only planned, including lock screen, fingerprint and remote desktop, are no longer shown.
 
 #table(
   columns: 3,
@@ -22,7 +22,7 @@ This release lists 487 controls on 56 pages, and every one of them is marked ava
   [Power & battery], [17 / 17], [Battery history, power draw, Energy Saver thresholds, and what happens when you're idle.],
   [Bluetooth & devices], [63 / 63], [Pair Bluetooth devices, mouse, touchpad, keyboard and shortcuts, which display a touchscreen controls, and a camera preview.],
   [Network & internet], [63 / 63], [Connections, Wi-Fi, VPN, proxy settings, and live traffic.],
-  [Appearance], [98 / 98], [Shared Material theme and fonts, theme backup, wallpapers, icon and cursor themes, window appearance, animations, workspaces, and the system bell.],
+  [Appearance], [100 / 100], [Shared Material theme, fonts and code themes, theme backup, wallpapers, icon and cursor themes, window appearance, animations, workspaces, and the system bell.],
   [Apps], [34 / 34], [Default apps, installed applications, AppImages (including which versions to accept), startup apps, and Remy'a apps.],
   [Accounts], [5 / 5], [Your shared Remy'a profile picture and name, and a single-application kiosk session.],
   [Time & language], [14 / 14], [Clock, time zone, automatic time, language, region format, and Remy'a time and date formats.],
@@ -41,4 +41,4 @@ The *Remy'a apps* page lists every Remy'a app you have installed and opens its o
 
 = When the system and your saved settings disagree
 
-If the value you saved for a setting doesn't match what the system is actually using, Settings shows both. Choose *Adopt system* to keep the current system value, or *Apply saved* to restore your saved one.
+If the value you saved for a setting doesn't match what the system is actually using, and Core could not adopt the system value on its own, Settings shows both. Choose *Adopt system* to keep the current system value, or *Apply saved* to restore your saved one. The two actions sit together in the notice.

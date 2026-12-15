@@ -7,32 +7,32 @@
     "index": {
       "title": "Обзор",
       "description": "Плавная панель статуса для Hyprland с рабочими пространствами, медиа, статистикой системы, погодой, календарём, задачами, уведомлениями и Быстрыми настройками.",
-      "sourceHash": "8693828c69dd6f4d"
+      "sourceHash": "cbf667c0643aacb1"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Bar, настройте автозапуск и задайте горячие клавиши Hyprland.",
-      "sourceHash": "7a0d5fcc6cc30ba9"
+      "sourceHash": "35c1d065d2af0808"
     },
     "using-bar": {
       "title": "Использование Bar",
       "description": "Что показывает каждая часть панели и на что способны её карточки, Быстрые настройки и всплывающие индикаторы.",
-      "sourceHash": "5e7bf101b3c808af"
+      "sourceHash": "09efdecc88dcd6ae"
     },
     "settings": {
       "title": "Настройки",
       "description": "Откройте окно настроек и узнайте, что можно изменить на каждой странице.",
-      "sourceHash": "d755e72f298edb86"
+      "sourceHash": "4026db5370cfebe1"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Bar.",
-      "sourceHash": "eb1dc34271f58ed7"
+      "sourceHash": "7f07b7838167a3e9"
     },
     "cli": {
       "title": "Командная строка",
       "description": "Флаги командной строки, идентификаторы страниц настроек и сигналы быстрого доступа D-Bus, принимаемые Bar.",
-      "sourceHash": "7da5c6db08a6eadb"
+      "sourceHash": "2cd126e0670378f0"
     },
     "internals": {
       "title": "Конфигурация и устройство",

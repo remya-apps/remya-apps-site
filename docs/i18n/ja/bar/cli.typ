@@ -24,6 +24,7 @@
   columns: 2,
   table.header([ページ ID], [ページ]),
   [`layout`], [Layout],
+  [`sidebar`], [クイック設定タイルと任意のカスタムコマンド],
   [`osd`], [On-screen display（最小 `hyprsunset` ガンマ値を含む）],
   [`weather`], [Weather],
   [`calendar`], [Calendar],

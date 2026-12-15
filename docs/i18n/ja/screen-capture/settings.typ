@@ -6,9 +6,13 @@ Screen Capture のアプリエントリにある *Settings* アクションか�
 
 #raw("remya_screen_capture --settings", block: true, lang: "fish")
 
+#html.elem("h2", attrs: (id: "screenshots"))[スクリーンショット]
+
+スクリーンショットを保存するときのファイル名です。既定は `Screenshot_{date}_{time}` です。名前には `{year}`、`{month}`、`{day}`、`{hour}`、`{minute}`、`{second}`、`{width}`、`{height}` も使えます。`/` は含められず、最大 200 文字です。
+
 = 録画
 
-システム音声、マイク、マウスカーソルをデフォルトで録画するかどうかを設定します。
+システム音声、マイク、マウスカーソルをデフォルトで録画するかどうかを設定します。マイク自体は録画セットアップバーで選びます。
 
 = カラーピッカー
 
@@ -31,3 +35,7 @@ Screen Capture のアプリエントリにある *Settings* アクションか�
 = テーマ
 
 Material テーマは #link("/docs/core")[Remy'a Core] を通じて他の Remy'a アプリと共有されます。
+
+#note[
+  保存済み設定が無効な場合、Screen Capture はキャプチャ開始前にウィンドウで問題を表示します。設定を直してから、同じコマンドを再度実行してください。
+]

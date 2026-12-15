@@ -6,9 +6,13 @@
 
 #raw("remya_screen_capture --settings", block: true, lang: "fish")
 
+= Screenshots
+
+Der Dateiname, der beim Speichern eines Screenshots verwendet wird. Standard ist `Screenshot_{date}_{time}`. Ein Name kann außerdem `{year}`, `{month}`, `{day}`, `{hour}`, `{minute}`, `{second}`, `{width}` und `{height}` verwenden. Er darf kein `/` enthalten und höchstens 200 Zeichen lang sein.
+
 = Aufnahme
 
-Ob Systemton, Mikrofon und Mauszeiger standardmäßig mit aufgenommen werden.
+Ob Systemton, Mikrofon und Mauszeiger standardmäßig mit aufgenommen werden. Das Mikrofon selbst wählst du in der Einrichtungsleiste der Aufnahme.
 
 = Farbwähler
 
@@ -31,3 +35,7 @@ Wähle zwischen *Schnellstart* (Standard) und *Bei Bedarf*. Schnellstart hält S
 = Design
 
 Das Material-Design wird über #link("/docs/core")[Remy'a Core] mit deinen anderen Remy'a-Apps geteilt.
+
+#note[
+  Ist eine gespeicherte Einstellung ungültig, zeigt Screen Capture das Problem in einem Fenster, bevor die Aufnahme startet. Korrigiere die Einstellung und führe denselben Befehl erneut aus.
+]

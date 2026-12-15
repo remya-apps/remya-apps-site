@@ -7,37 +7,37 @@
     "index": {
       "title": "概要",
       "description": "すべての Remy'a アプリが必要とするバックグラウンドサービス。一度インストールすれば開く必要はありません。",
-      "sourceHash": "d3fa90b3a27588ca"
+      "sourceHash": "d8a752b2c393a45d"
     },
     "install": {
       "title": "インストールと更新",
       "description": "他の Remy'a アプリより先に、AUR またはリリースアーカイブから Core をインストールする方法。",
-      "sourceHash": "eccfb28855d48935"
+      "sourceHash": "a6cdc66656ff1f1e"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Core の各リリースにおける変更点。",
-      "sourceHash": "9d04a65118647254"
+      "sourceHash": "7d9027c4691ae5e9"
     },
     "architecture": {
       "title": "アーキテクチャ",
       "description": "Core を構成するデーモン、コマンドラインツール、システムアップデーター、クライアントパッケージ。",
-      "sourceHash": "a1f78b1590b1f09c"
+      "sourceHash": "cb9c41f563fae60a"
     },
     "settings-model": {
       "title": "設定モデル",
       "description": "Core が設定を階層に分ける仕組み、システム機能を引き継ぐタイミング、アプリが設定を保存する方法。",
-      "sourceHash": "55058bd543c37ef7"
+      "sourceHash": "bc9d8abd0fd1c5f4"
     },
     "cli": {
       "title": "CLI リファレンス",
       "description": "すべての remya コマンドとその動作。",
-      "sourceHash": "2c91eddb08475138"
+      "sourceHash": "d6b89b1deba21c13"
     },
     "dbus-and-files": {
       "title": "D-Bus とファイル",
       "description": "Core がファイルをインストールする場所、登録するサービス、書き込む Hyprland ファイル。",
-      "sourceHash": "87e01bf77cc4f21c"
+      "sourceHash": "58e128895bda8d87"
     }
   }
 }

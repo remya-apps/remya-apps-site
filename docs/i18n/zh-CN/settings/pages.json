@@ -7,22 +7,22 @@
     "index": {
       "title": "概览",
       "description": "Remy'a Settings 的功能介绍及当前开发进度。",
-      "sourceHash": "e97436d93548afcd"
+      "sourceHash": "0b43a84dee2383c8"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Settings、打开设置窗口并可选配置 Hyprland 快捷键绑定。",
-      "sourceHash": "2903577ffbcdb5aa"
+      "sourceHash": "0b78019291cd654b"
     },
     "using-settings": {
       "title": "使用 Settings",
       "description": "快捷键、各设置分类说明以及目前已可用的项目。",
-      "sourceHash": "e30e7689031527c8"
+      "sourceHash": "903324f12f4b32db"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Settings 各版本的更新内容。",
-      "sourceHash": "19d0c24f13218174"
+      "sourceHash": "782ef5f0cbbcbd74"
     },
     "whats-next": {
       "title": "后续计划",
@@ -37,7 +37,7 @@
     "internals": {
       "title": "内部机制",
       "description": "Settings 如何与 Core 协作、发现已安装应用以及与系统交互。",
-      "sourceHash": "c536b30834c74644"
+      "sourceHash": "8d1cd72fe72ea650"
     }
   }
 }

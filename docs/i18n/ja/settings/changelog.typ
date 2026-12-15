@@ -2,6 +2,12 @@
 
 #title[変更履歴]
 
+= v0.1.0-dev.20261214.0 #release-date("2026-12-14") #badge("dev", "Dev")
+
+- Colors and themes の、ライトとダークの共有コードテーマ。Remy'a アプリは構文強調表示に同じ選択を使います。
+- 保存済み設定がシステムと食い違うとき、通知はより簡潔になり、操作は並んで配置されます。
+- Core `v0.5.0` が必要です。#link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[GitHub のリリース]
+
 = v0.1.0-dev.20261204.0 #release-date("2026-12-05") #badge("dev", "Dev")
 
 - USB セキュリティキーのパスキー、単一アプリケーションのキオスクページ、共有のフォント・時刻・日付の環境設定。

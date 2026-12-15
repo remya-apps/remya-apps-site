@@ -2,6 +2,15 @@
 
 #title[更新日志]
 
+= v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
+
+- *工作区*：将指针指向某个工作区可预览其中的窗口，也可将窗口拖到另一个工作区。
+- *暂存架*：空的暂存架保持紧凑。有内容时，列表旁带有预览，包括高亮的代码与图片。
+- *天气*：逐小时图表会在温度曲线后方绘制降水量。
+- *快捷设置*：屏幕标尺磁贴会打开 #link("/docs/screen-capture")[Screen Capture] 0.6.0 或更新版本中的标尺。
+- *升级*：如果 Bar 设置中已有 `[actions]` 表，请添加 `ruler = ""`，以便屏幕标尺磁贴继续使用默认命令。
+- 需要 Core `v0.5.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[发布说明]
+
 = v0.4.1 #release-date("2026-12-05") #badge("beta", "Beta")
 
 - 修复了快捷设置中的录屏与取色器入口，以配合 Screen Capture v0.5.0。

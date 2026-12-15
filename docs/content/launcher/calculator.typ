@@ -13,6 +13,11 @@ Press #kbd("Ctrl") + #kbd("5") or type `=` to open the calculator. Quick results
 - Integers in different bases, bit widths and signedness.
 - Inspect how a number is stored as FP32, FP16 or BF16.
 - Time zone conversions.
+- Date arithmetic: add or subtract a duration (`today + 2 weeks 3 days`), or compare two dates (`today - 2025-01-01`).
 - Currency exchange rates from the European Central Bank (fetched only on explicit refresh).
 
-FP8 inspection and general calendar arithmetic remain deferred.
+Launcher picks the calculation type from what you type. Pin Math, Units, Currency, Date or Bits when you want the next input to stay in that type. Pin a history entry and it is still pinned after you close Launcher and open it again.
+
+#showcase("/showcase/launcher/launcher-calculator.svg", "Calculator reading one input as a date and another as math", caption: [The same scope reads a date expression and ordinary math. Pin a type to keep the next input in that kind.])
+
+FP8 inspection remains deferred.

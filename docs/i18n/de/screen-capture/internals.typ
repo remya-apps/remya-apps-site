@@ -9,7 +9,8 @@ Seit `v0.2.0` liegen Aufnahme- und Farbwähler-Einstellungen in Remy'a Core unte
 #table(
   columns: 2,
   table.header([Seiten-ID], [Schlüssel]),
-  [`recording`], [Standard-Schalter für Systemton, Mikrofon und Mauszeigeraufnahme.],
+  [`screenshot`], [Muster für den gespeicherten Dateinamen (`fileName`, Standard `Screenshot_{date}_{time}`, höchstens 200 Zeichen, kein `/`).],
+  [`recording`], [Standard-Schalter für Systemton, Mikrofon und Mauszeigeraufnahme. Das Eingabegerät wird in der Einrichtungsleiste der Aufnahme gewählt.],
   [`color-picker`], [Auswahlaktion (`copyAndOpen`, `copyOnly`, `openOnly`), Standardformat, Liste aktivierter Formate, Großschreibung, Verlaufsgröße (0–128).],
   [`text-recognition`], [Aktion (`copyAndShow`, `copyOnly`, `openOnly`), Layout (`auto`, `lines`, `paragraph`, `code`), Symbolwiederherstellung, Modell (`tiny`, `small`, `medium`) und Downloadquelle.],
   [`startup`], [Startmodus (`resident-startup`-Boolean, Standard `true`), steuert, ob `top.remya.screen_capture.gui.service` im Hintergrund vorgewärmt bleibt.],
@@ -23,7 +24,8 @@ Seit `v0.2.0` liegen Aufnahme- und Farbwähler-Einstellungen in Remy'a Core unte
 - *QR-Scan*: QR-Code-Dekodierung in Rust mittels `rqrr`.
 - *Texterkennung*: Offline-PP-OCRv6 in der Rust-Crate `ocr`. Fast deckt 49 Sprachen ab und lässt Japanisch aus. Balanced und Accurate decken 50 Sprachen ab. Modelldateien liegen in `$XDG_DATA_HOME/remya-screen-capture/ocr`.
 - *Farbproben*: eingefrorene Frames für den Farbwähler werden in Rust nach RGBA8 dekodiert.
-- *Aufnahme*: GPU-Screen-Recorder-Backend.
+- *Aufnahme*: GPU-Screen-Recorder-Backend. Die Einrichtungsleiste listet Mikrofoneingänge, solange Mikrofonton an ist.
+- *Bildschirmlineal*: Einrasten an Kanten auf einem Ausgang, angegeben in logischen Pixeln (geteilt durch die Ausgangsskalierung) oder physischen Pixeln.
 - *Videoeditor*: `libmpv` für bildgenaue Vorschau und `ffmpeg` für Zuschnitt und Export.
 - *Zwischenablage*: Wayland-Zwischenablage über `wl-clipboard`.
 
@@ -42,6 +44,6 @@ Eine optionale Benutzereinheit `top.remya.screen_capture.gui.service` hält eine
 
 = Tech-Stack
 
-Flutter 3.47.9 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg. Lizenziert unter PolyForm Noncommercial 1.0.0.
+Flutter 3.50.2 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg. Lizenziert unter PolyForm Noncommercial 1.0.0.
 
 Quellcode: #link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture].

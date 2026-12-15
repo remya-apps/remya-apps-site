@@ -4,7 +4,7 @@
 
 = Stack
 
-Flutter 3.47.8, Rust 2024, PipeWire und GStreamer. Die UI-Komponenten stammen aus dem gemeinsamen Paket `remya_ui`.
+Flutter 3.50.2, Rust 2024, PipeWire und GStreamer. Die UI-Komponenten stammen aus dem gemeinsamen Paket `remya_ui`.
 
 = Verhältnis zu Core
 

@@ -20,7 +20,7 @@ To fine-tune a selection, hold #kbd("Shift") while dragging to keep the aspect r
 
 = Annotate and crop
 
-After capturing, the image opens in the built-in editor. Draw annotations, crop, then copy the result to the clipboard or save it to your Pictures folder. The color control can sample a pixel from the screenshot, with a loupe and HEX, RGB, HSL or OKLCH. Text annotations pick a font from a list that draws each family in its own typeface.
+After capturing, the image opens in the built-in editor. Draw annotations, crop, then copy the result to the clipboard or save it to your Pictures folder. The saved name follows the pattern in #link("/docs/screen-capture/settings#screenshots")[Settings] (the default is `Screenshot_{date}_{time}`). The color control can sample a pixel from the screenshot, with a loupe and HEX, RGB, HSL or OKLCH. Text annotations pick a font from a list that draws each family in its own typeface. Spotlights dim the rest of the image around a shape, and rounded rectangles join the rectangle tool.
 
 #table(
   columns: 2,

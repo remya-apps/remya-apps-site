@@ -12,7 +12,7 @@ Remy'a Settings is a Material Design 3 Expressive settings app for your Hyprland
 
 - Change system settings across 13 categories: displays and Night Light, sound devices and per-app volume, battery and power saving, Bluetooth and input devices, Wi-Fi and VPN, wallpapers, themes and fonts, default apps, time and language, and system updates.
 - On Accounts, set a kiosk session that runs one application. On Privacy & security, manage passkeys on a USB security key and choose which folders are indexed.
-- On Colors and themes, choose display, monospace and emoji fonts used by Remy'a apps. On Language and Region, choose their time format, short date and first day of the week.
+- On Colors and themes, choose display, monospace and emoji fonts used by Remy'a apps, and the light and dark code themes they use for syntax highlighting. On Language and Region, choose their time format, short date and first day of the week.
 - Search every setting from one search box.
 - Pick a shared Material theme and profile picture that other Remy'a apps use too.
 - Open the dedicated settings window of each installed Remy'a app from one list.

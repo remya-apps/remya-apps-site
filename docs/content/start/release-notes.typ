@@ -4,6 +4,38 @@
 
 Release history across the whole suite, newest first. Each app also has its own changelog: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- Measure distances and areas with the screen ruler. Choose a microphone before recording, name screenshot files from a pattern, and annotate with spotlights and rounded rectangles.
+- Invalid settings are reported before capture starts.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[Release notes], #link("/docs/screen-capture")[Screen Capture docs]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- Date arithmetic, a calculation type you can pin, and calculator history that stays pinned. File results use shared icons and previews for SVG and raster images.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Release notes], #link("/docs/launcher")[Launcher docs]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- Preview windows from a workspace pill and drag them onto another workspace. The shelf shows a file preview, and the hourly forecast charts precipitation with temperature.
+- A Quick Settings tile opens the screen ruler when Screen Capture 0.6.0 is installed. If Bar settings already contain an `[actions]` table, add `ruler = ""`.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Release notes], #link("/docs/bar")[Bar docs]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- Managed snapshots follow a verified system change without writing it back to the desktop. Pending confirmations and failed writes stay put.
+- Shared code themes, Material file icons, and image previews. Changed app registrations apply on the next request.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Release notes], #link("/docs/core")[Core docs]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- Shared code themes for light and dark, and a simpler notice when saved settings disagree with the system.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Release notes], #link("/docs/settings")[Settings docs]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

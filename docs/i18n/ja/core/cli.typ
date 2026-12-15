@@ -7,7 +7,8 @@
 #table(
   columns: 2,
   table.header([コマンド], [用途]),
-  [`remya get <key>`], [`theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about`、または `<app-id>.<key>` を読み取ります。],
+  [`remya get <key>`], [`theme`、`catalog`、`page:<id>`、`system`、`display`、`display-brightness`、`display-gamma`、`night-light`、`hostname`、`date-time`、`network`、`proxy`、`airplane`、`bluetooth`、`sound`、`power`、`battery-saver`、`battery-history:<json>`、`cameras`、`account-information`、`google-account`、`passkeys`、`kiosk`、`formats`、`typography`、`code-theme`、`search-index`、`storage`、`printers`、`cleanup`、`startup`、`background`、`accent`、`fonts`、`system-information`、`updates`、`about`、または `<app-id>.<key>` を読み取ります。],
+  [`remya highlight`], [共有コードテーマで標準入力のテキストをハイライトします。`--path`、`--language`、`--dark`、`--ansi` は、ファイルのヒント、構文、ダークスロット、端末の色を選びます。],
   [`remya set <id> <value|->`], [システム、共有、またはアプリの設定を検証し、アトミックに永続化して適用します（`-` で標準入力から値を読み取ります）。`google-account.connect`、`google-account.avatar-sync`、`google-account.disconnect`、`google-account.cancel` を含みます。],
   [`remya google-calendar <json|->`], [接続済みアカウントの Google カレンダーと展開された繰り返しの予定を読み取ります（`-` で標準入力から JSON を読み取ります）。],
   [`remya google-tasks <json|->`], [アカウントに紐づく Google ToDo リスト操作を実行します（`-` で標準入力から JSON を読み取ります）。],

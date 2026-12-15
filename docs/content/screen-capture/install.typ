@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or update Core first, then Screen Capture. The NixOS module includes it.
+Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.5.0`. Install or update Core first, then Screen Capture. The NixOS module includes it.
 
 = Install
 
@@ -25,7 +25,7 @@ Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.4.0`. Install or up
     The tools for screenshots, recording and video trimming come with the package.
   ]),
   tab("Other Linux (Release archive)", [
-    Install Core first, then download `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases], and run:
+    Install Core first, then download `remya_screen_capture-0.6.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub Releases], and run:
     #archive-install("screen-capture")
     Make sure your distribution provides `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font`, and `fontconfig`, plus `gpu-screen-recorder`, `ffmpeg`, `mpv`, and `libepoxy` if you use screen recording and video trimming.
   ]),
@@ -49,6 +49,9 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("remya_screen_capture color"))
 hl.bind("Print", hl.dsp.exec_cmd("remya_screen_capture screen"))
 hl.bind("SUPER + SHIFT + T", hl.dsp.exec_cmd("remya_screen_capture text"))
 hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
+
+-- Screen ruler
+hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 ```
 
 #tip[
@@ -64,9 +67,10 @@ hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
   [#kbd("Print")], [Capture the screen under the pointer.],
   [#kbd("Super") + #kbd("Shift") + #kbd("T")], [Copy text from a region or window.],
   [#kbd("Super") + #kbd("Shift") + #kbd("Q")], [Scan a QR code in a region or window.],
+  [#kbd("Super") + #kbd("Shift") + #kbd("M")], [Measure with the screen ruler.],
 )
 
-Shortcuts inside the app are listed on the #link("/docs/screen-capture/screenshots")[screenshots], #link("/docs/screen-capture/recording")[recording] and #link("/docs/screen-capture/color-picker")[color picker] pages.
+Shortcuts inside the app are listed on the #link("/docs/screen-capture/screenshots")[screenshots], #link("/docs/screen-capture/recording")[recording], #link("/docs/screen-capture/color-picker")[color picker] and #link("/docs/screen-capture/ruler")[screen ruler] pages.
 
 = Update
 

@@ -14,7 +14,7 @@
 - `remyad`, `remya-core-update` y `remya` se instalan en `$XDG_DATA_HOME/remya/remya_core/`, con enlace simbólico en `~/.local/bin/remya`.
 - La configuración reside bajo `$XDG_CONFIG_HOME/remya/` (consulta #link("/docs/core/settings-model")[Modelo de configuración]); los esquemas de aplicaciones bajo `$XDG_DATA_HOME/remya/apps/`.
 - Las credenciales opcionales del cliente Google Desktop OAuth residen en `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json` (modo `0600`). Los tokens de actualización y los metadatos concedidos se almacenan en el depósito de claves Secret Service del usuario (`libsecret`).
-- La caché, los datos y el estado residen bajo `$XDG_CACHE_HOME/remya/core/` (incluidos `google-avatar-*.png` y `google-calendar/`), `$XDG_DATA_HOME/remya/core/` y `$XDG_STATE_HOME/remya/core/`.
+- La caché, los datos y el estado residen bajo `$XDG_CACHE_HOME/remya/core/` (incluidos `google-avatar-*.png` y `google-calendar/`), `$XDG_DATA_HOME/remya/core/` (incluidos los temas de código descargados en `code-themes/`) y `$XDG_STATE_HOME/remya/core/`.
 
 = Archivos de Hyprland
 
@@ -36,5 +36,5 @@ Para paneles integrados verificados que siguen siendo visibles con brillo sin pr
 - *Instalaciones desde fuente* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, con una regla polkit por usuario.
 
 #note[
-  Core no realiza ninguna migración automática desde el paquete todo-en-uno de Settings anterior a la separación. Consulta #link("https://github.com/remya-apps/remya-core/blob/v0.4.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para conocer las rutas exactas de los archivos.
+  Core no realiza ninguna migración automática desde el paquete todo-en-uno de Settings anterior a la separación. Consulta #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para conocer las rutas exactas de los archivos.
 ]

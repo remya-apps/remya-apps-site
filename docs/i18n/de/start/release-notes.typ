@@ -4,6 +4,38 @@
 
 Veröffentlichungsverlauf über die gesamte Suite, neueste Versionen zuerst. Jede App hat zudem ihr eigenes Änderungsprotokoll: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-16
+
+== Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")
+
+- Miss Entfernungen und Flächen mit dem Bildschirmlineal. Wähle vor der Aufnahme ein Mikrofon, benenne Screenshot-Dateien nach einem Muster und markiere mit Spotlights und abgerundeten Rechtecken.
+- Ungültige Einstellungen werden gemeldet, bevor die Aufnahme startet.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[Versionshinweise], #link("/docs/screen-capture")[Screen-Capture-Doku]
+
+== Remy'a Launcher v0.3.0 #badge("beta", "Beta")
+
+- Datumsrechnung, ein Berechnungstyp, den du anheften kannst, und ein Taschenrechner-Verlauf, der angeheftet bleibt. Dateiergebnisse nutzen gemeinsame Symbole und Vorschauen für SVG- und Rasterbilder.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[Versionshinweise], #link("/docs/launcher")[Launcher-Doku]
+
+== Remy'a Bar v0.5.0 #badge("beta", "Beta")
+
+- Zeige Fenster aus einer Arbeitsbereich-Pill in der Vorschau und ziehe sie auf einen anderen Arbeitsbereich. Die Ablage zeigt eine Dateivorschau, und die stündliche Vorhersage stellt Niederschlag zusammen mit der Temperatur dar.
+- Eine Schnelleinstellungen-Kachel öffnet das Bildschirmlineal, wenn Screen Capture 0.6.0 installiert ist. Enthalten die Bar-Einstellungen bereits eine `[actions]`-Tabelle, füge `ruler = ""` hinzu.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[Versionshinweise], #link("/docs/bar")[Bar-Doku]
+
+== Remy'a Core v0.5.0 #badge("beta", "Beta")
+
+- Verwaltete Schnappschüsse folgen einer überprüften Systemänderung, ohne sie auf den Desktop zurückzuschreiben. Ausstehende Bestätigungen und fehlgeschlagene Schreibvorgänge bleiben unverändert.
+- Gemeinsame Code-Designs, Material-Dateisymbole und Bildvorschauen. Geänderte App-Registrierungen gelten beim nächsten Aufruf.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[Versionshinweise], #link("/docs/core")[Core-Doku]
+
+= 2026-12-14
+
+== Remy'a Settings v0.1.0-dev.20261214.0 #badge("dev", "Dev")
+
+- Gemeinsame Code-Designs für Hell und Dunkel sowie ein einfacherer Hinweis, wenn gespeicherte Einstellungen vom System abweichen.
+- Erfordert Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Versionshinweise], #link("/docs/settings")[Settings-Doku]
+
 = 2026-12-05
 
 == Remy'a Bar v0.4.1 #badge("beta", "Beta")

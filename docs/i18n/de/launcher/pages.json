@@ -7,22 +7,22 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Launcher leistet und wo die Entwicklung heute steht.",
-      "sourceHash": "daf4e3a78aec7bcd"
+      "sourceHash": "5ae6eac76bf366a8"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Launcher, aktiviere die Hintergrundhelfer und richte Hyprland-Tastenkombinationen ein.",
-      "sourceHash": "ca80c87acfdcfd07"
+      "sourceHash": "cff0644ffcc89f6f"
     },
     "search": {
       "title": "Suchen & Starten",
       "description": "Finde und öffne Apps, Dateien, Websites und Fenster über ein einziges Suchfeld.",
-      "sourceHash": "c4129f34a6649cf1"
+      "sourceHash": "5989eb993d6ec196"
     },
     "calculator": {
       "title": "Taschenrechner",
       "description": "Führe Rechnungen sowie Einheiten- und Währungsumrechnungen direkt im Launcher aus.",
-      "sourceHash": "42451d53f6477f54"
+      "sourceHash": "c164bb56f3ff4004"
     },
     "emoji": {
       "title": "Emojis & Symbole",
@@ -42,12 +42,12 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Launcher-Release geändert hat.",
-      "sourceHash": "b05d86760d155417"
+      "sourceHash": "3ce24f57b9ec842e"
     },
     "whats-next": {
       "title": "Wie es weitergeht",
-      "description": "Zurückgestellte Funktionen und geplante Arbeiten nach v0.2.0.",
-      "sourceHash": "fbeef4d4205a9c56"
+      "description": "Zurückgestellte Funktionen und geplante Arbeiten nach v0.3.0.",
+      "sourceHash": "837141bda218c086"
     },
     "cli": {
       "title": "Befehlszeile",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Hintergrunddienste, Speicherung der Zwischenablage, Abhängigkeiten und Tech-Stack.",
-      "sourceHash": "b79dc9056c0965bd"
+      "sourceHash": "4440e1e28da063ea"
     }
   }
 }

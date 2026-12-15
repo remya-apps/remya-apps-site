@@ -7,52 +7,57 @@
     "index": {
       "title": "概览",
       "description": "了解 Screen Capture 的功能与当前开发阶段。",
-      "sourceHash": "162887e34c6d0092"
+      "sourceHash": "9584eb235b5e05d3"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Screen Capture，并在 Hyprland 中为截图、录屏与取色器绑定快捷键。",
-      "sourceHash": "238d2f1e9e490f79"
+      "sourceHash": "fef9cb56877c6851"
     },
     "screenshots": {
       "title": "截图与编辑",
       "description": "捕获区域、窗口、全屏或滚动长页面，识别文字或扫描二维码，随后进行标注与裁剪。",
-      "sourceHash": "e7c5589dc52a1f2c"
+      "sourceHash": "389480ffc4e8b7a1"
     },
     "recording": {
       "title": "录制屏幕",
       "description": "录制系统音频与麦克风、在屏幕上实时涂鸦，并裁剪导出视频。",
-      "sourceHash": "4e6ba2c31a21d95b"
+      "sourceHash": "88f230ef9bc5a972"
     },
     "color-picker": {
       "title": "屏幕取色",
       "description": "吸取屏幕上的任意像素，并以您需要的格式复制。",
       "sourceHash": "ed9d48f790f552c9"
     },
+    "ruler": {
+      "title": "屏幕标尺",
+      "description": "在屏幕上测量距离与面积，以逻辑像素或物理像素显示。",
+      "sourceHash": "29a3bee88a6b96a7"
+    },
     "settings": {
       "title": "设置",
       "description": "配置录屏、取色器与文字识别行为，以及应用主题。",
-      "sourceHash": "cbc0463321627acb"
+      "sourceHash": "2824d38bb0dcb4cd"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Screen Capture 各版本的更新内容。",
-      "sourceHash": "d3cb44fe74c44424"
+      "sourceHash": "9686da1b666fc291"
     },
     "whats-next": {
       "title": "后续计划",
       "description": "近期更新内容以及后续规划的查阅入口。",
-      "sourceHash": "b4d24cbfa76ac1eb"
+      "sourceHash": "89f12fc61b957773"
     },
     "cli": {
       "title": "命令行",
       "description": "截图子命令，以及设置与后台标志。",
-      "sourceHash": "8e22890c51c1ff93"
+      "sourceHash": "381f5f6e7dc8e82a"
     },
     "internals": {
       "title": "配置与内部机制",
       "description": "偏好设置存储、系统依赖、后台服务以及技术栈。",
-      "sourceHash": "12c61eea6409b020"
+      "sourceHash": "cbfe5b1aa7a05f22"
     }
   }
 }

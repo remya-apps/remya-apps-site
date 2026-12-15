@@ -6,9 +6,13 @@
 
 #raw("remya_screen_capture --settings", block: true, lang: "fish")
 
+#html.elem("h2", attrs: (id: "screenshots"))[截圖]
+
+儲存截圖時使用的檔名。預設為 `Screenshot_{date}_{time}`。檔名也可以使用 `{year}`、`{month}`、`{day}`、`{hour}`、`{minute}`、`{second}`、`{width}` 與 `{height}`。檔名不可包含 `/`，且最多 200 個字元。
+
 = 錄影
 
-設定預設是否錄製系統音訊、麥克風與滑鼠游標。
+設定預設是否錄製系統音訊、麥克風與滑鼠游標。麥克風本身在錄影設定列中選擇。
 
 = 取色器
 
@@ -31,3 +35,7 @@
 = 主題
 
 Material 主題會透過 #link("/docs/core")[Remy'a Core] 與您的其他 Remy'a 應用程式保持同步。
+
+#note[
+  若已儲存的設定無效，Screen Capture 會在開始擷取前以視窗顯示問題。請修正該設定，然後再次執行相同指令。
+]

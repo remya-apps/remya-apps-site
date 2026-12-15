@@ -191,6 +191,22 @@
 #let tip(body) = callout("tip", body)
 #let warning(body) = callout("warning", body)
 
+// Theme-adaptive showcase SVGs served from /showcase. Captions are optional.
+#let showcase(src, alt, caption: none) = context {
+  if target() == "html" {
+    let image = html.elem("img", attrs: (src: src, alt: alt, loading: "lazy"))
+    let body = if caption == none { image } else { image + html.elem("figcaption", caption) }
+    html.elem("figure", attrs: (class: "docs-figure"), body)
+  }
+}
+
+#let showcase-row(..items) = context {
+  let panels = items.pos()
+  if target() == "html" {
+    html.elem("div", attrs: (class: "docs-figure-row"), panels.join())
+  }
+}
+
 #let kbd(value) = context {
   if target() == "html" {
     html.elem("kbd", value)

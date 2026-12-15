@@ -7,52 +7,57 @@
     "index": {
       "title": "Обзор",
       "description": "Что умеет Screen Capture и на какой стадии разработки он находится сейчас.",
-      "sourceHash": "162887e34c6d0092"
+      "sourceHash": "9584eb235b5e05d3"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Screen Capture и назначьте клавиши для скриншотов, записи и пипетки цвета в Hyprland.",
-      "sourceHash": "238d2f1e9e490f79"
+      "sourceHash": "fef9cb56877c6851"
     },
     "screenshots": {
       "title": "Скриншоты и редактирование",
       "description": "Захват области, окна, экрана или длинной страницы с прокруткой, распознавание текста или сканирование QR-кода, затем аннотации и кадрирование.",
-      "sourceHash": "e7c5589dc52a1f2c"
+      "sourceHash": "389480ffc4e8b7a1"
     },
     "recording": {
       "title": "Запись экрана",
       "description": "Запись со звуком, рисование прямо поверх экрана, а затем обрезка и экспорт видео.",
-      "sourceHash": "4e6ba2c31a21d95b"
+      "sourceHash": "88f230ef9bc5a972"
     },
     "color-picker": {
       "title": "Выбор цветов",
       "description": "Определите любой пиксель на экране и скопируйте цвет в нужном формате.",
       "sourceHash": "ed9d48f790f552c9"
     },
+    "ruler": {
+      "title": "Экранная линейка",
+      "description": "Измеряйте расстояния и площади на экране, в логических или физических пикселях.",
+      "sourceHash": "29a3bee88a6b96a7"
+    },
     "settings": {
       "title": "Настройки",
       "description": "Задайте поведение записи, пипетки цвета и распознавания текста, а также тему приложения.",
-      "sourceHash": "cbc0463321627acb"
+      "sourceHash": "2824d38bb0dcb4cd"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Screen Capture.",
-      "sourceHash": "d3cb44fe74c44424"
+      "sourceHash": "9686da1b666fc291"
     },
     "whats-next": {
       "title": "Что дальше",
       "description": "Недавние обновления и где следить за дальнейшими планами.",
-      "sourceHash": "b4d24cbfa76ac1eb"
+      "sourceHash": "89f12fc61b957773"
     },
     "cli": {
       "title": "Командная строка",
       "description": "Подкоманды захвата, а также флаги настроек и фонового режима.",
-      "sourceHash": "8e22890c51c1ff93"
+      "sourceHash": "381f5f6e7dc8e82a"
     },
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Хранение параметров, зависимости, фоновый сервис и стек технологий.",
-      "sourceHash": "12c61eea6409b020"
+      "sourceHash": "cbfe5b1aa7a05f22"
     }
   }
 }

@@ -14,7 +14,8 @@
   [`remya_screen_capture screen`], [Снять экран под указателем и показать панель результата. Без оверлея выделения.],
   [`remya_screen_capture record`], [Открыть выбор области записи или переключить активную сессию записи.],
   [`remya_screen_capture color`], [Запустить сразу в режиме пипетки цвета.],
-  [`remya_screen_capture --settings [page]`], [Открыть настройки, при необходимости на странице: `recording`, `color-picker`, `text-recognition`, `startup` или `material-theme`.],
+  [`remya_screen_capture ruler`], [Измерить расстояния и площади на экране под указателем.],
+  [`remya_screen_capture --settings [page]`], [Открыть настройки, при необходимости на странице: `recording`, `color-picker`, `text-recognition`, `screenshot`, `startup` или `material-theme`.],
   [`remya_screen_capture --background`], [Запустить резидентный прогретый процесс, используемый `top.remya.screen_capture.gui.service`, когда включён быстрый запуск.],
 )
 

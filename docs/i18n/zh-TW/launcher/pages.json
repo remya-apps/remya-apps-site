@@ -7,22 +7,22 @@
     "index": {
       "title": "概覽",
       "description": "認識 Launcher 的功能與目前進度。",
-      "sourceHash": "daf4e3a78aec7bcd"
+      "sourceHash": "5ae6eac76bf366a8"
     },
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Launcher、啟用背景輔助服務，並設定 Hyprland 快捷鍵。",
-      "sourceHash": "ca80c87acfdcfd07"
+      "sourceHash": "cff0644ffcc89f6f"
     },
     "search": {
       "title": "搜尋與啟動",
       "description": "從單一搜尋框尋找並開啟應用程式、檔案、網站與視窗。",
-      "sourceHash": "c4129f34a6649cf1"
+      "sourceHash": "5989eb993d6ec196"
     },
     "calculator": {
       "title": "計算機",
       "description": "直接在啟動器內進行數學計算、單位與匯率換算。",
-      "sourceHash": "42451d53f6477f54"
+      "sourceHash": "c164bb56f3ff4004"
     },
     "emoji": {
       "title": "Emoji 與符號",
@@ -42,12 +42,12 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Launcher 各個版本的變更紀錄。",
-      "sourceHash": "b05d86760d155417"
+      "sourceHash": "3ce24f57b9ec842e"
     },
     "whats-next": {
       "title": "後續規劃",
-      "description": "v0.2.0 之後延後實作的功能與後續工作。",
-      "sourceHash": "fbeef4d4205a9c56"
+      "description": "v0.3.0 之後延後實作的功能與後續工作。",
+      "sourceHash": "837141bda218c086"
     },
     "cli": {
       "title": "命令列",
@@ -57,7 +57,7 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "背景服務、剪貼簿儲存方式、相依套件與技術架構。",
-      "sourceHash": "b79dc9056c0965bd"
+      "sourceHash": "4440e1e28da063ea"
     }
   }
 }

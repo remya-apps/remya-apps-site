@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。請先安裝或更新 Core，再安裝 Screen Capture。
+Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。請先安裝或更新 Core，再安裝 Screen Capture。NixOS 模組已內含 Core。
 
 = 安裝
 
@@ -17,8 +17,15 @@ Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.4.0`。請先安裝�
     安裝所需的系統套件（第二行僅在使用螢幕錄影與影片編輯器時需要）：
     #raw("sudo pacman -S grim wl-clipboard gtk-layer-shell wayland wayland-protocols inter-font fontconfig\nsudo pacman -S gpu-screen-recorder ffmpeg mpv libepoxy", block: true, lang: "fish")
   ]),
+  tab("NixOS (flake)", [
+    將 Screen Capture 發行版加入系統 `flake.nix` 的 inputs，並將其模組加入 `modules` 清單。此模組已內含對應的 Core，因此您不需要另外加入 Core：
+    #nix-install("screen-capture")
+    接著使用您自己的主機名稱重新建置：
+    #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
+    截圖、錄影與影片剪輯所需的工具已隨套件提供。
+  ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_screen_capture-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub Releases] 下載 `remya_screen_capture-0.6.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
     #archive-install("screen-capture")
     請確認您的發行版已安裝 `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font` 與 `fontconfig`；若要使用螢幕錄影與影片剪輯功能，還需安裝 `gpu-screen-recorder`、`ffmpeg`、`mpv` 與 `libepoxy`。
   ]),
@@ -42,6 +49,9 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("remya_screen_capture color"))
 hl.bind("Print", hl.dsp.exec_cmd("remya_screen_capture screen"))
 hl.bind("SUPER + SHIFT + T", hl.dsp.exec_cmd("remya_screen_capture text"))
 hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
+
+-- Screen ruler
+hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 ```
 
 #tip[
@@ -57,10 +67,13 @@ hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("remya_screen_capture qr"))
   [#kbd("Print")], [擷取指標所在的螢幕。],
   [#kbd("Super") + #kbd("Shift") + #kbd("T")], [從區域或視窗複製文字。],
   [#kbd("Super") + #kbd("Shift") + #kbd("Q")], [掃描區域或視窗中的 QR 碼。],
+  [#kbd("Super") + #kbd("Shift") + #kbd("M")], [以螢幕尺規測量。],
 )
 
-應用程式內部的快捷鍵請參閱 #link("/docs/screen-capture/screenshots")[截圖]、#link("/docs/screen-capture/recording")[錄影] 與 #link("/docs/screen-capture/color-picker")[取色器] 頁面。
+應用程式內部的快捷鍵請參閱 #link("/docs/screen-capture/screenshots")[截圖]、#link("/docs/screen-capture/recording")[錄影]、#link("/docs/screen-capture/color-picker")[取色器] 與 #link("/docs/screen-capture/ruler")[螢幕尺規] 頁面。
 
 = 更新
 
 使用您的 AUR 輔助工具進行更新（例如 `paru -Syu`），或使用新版發布封存檔重複上述安裝步驟。
+
+在 NixOS 上，請修改 `flake.nix` 中發行版 URL 的版本並重新建置。若您同時使用多款 Remy'a 應用程式，請一併更新，讓它們共用同一個 Core。

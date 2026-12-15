@@ -7,7 +7,8 @@ Every D-Bus method on `top.remya.Core1` has a matching `remya` subcommand. Outpu
 #table(
   columns: 2,
   table.header([Command], [Purpose]),
-  [`remya get <key>`], [Read `theme`, `catalog`, `page:<id>`, `system`, `display`, `display-brightness`, `display-gamma`, `night-light`, `hostname`, `date-time`, `network`, `proxy`, `airplane`, `bluetooth`, `sound`, `power`, `battery-saver`, `battery-history:<json>`, `cameras`, `account-information`, `google-account`, `passkeys`, `kiosk`, `formats`, `typography`, `search-index`, `storage`, `printers`, `cleanup`, `startup`, `background`, `accent`, `fonts`, `system-information`, `updates`, `about`, or `<app-id>.<key>`.],
+  [`remya get <key>`], [Read `theme`, `catalog`, `page:<id>`, `system`, `display`, `display-brightness`, `display-gamma`, `night-light`, `hostname`, `date-time`, `network`, `proxy`, `airplane`, `bluetooth`, `sound`, `power`, `battery-saver`, `battery-history:<json>`, `cameras`, `account-information`, `google-account`, `passkeys`, `kiosk`, `formats`, `typography`, `code-theme`, `search-index`, `storage`, `printers`, `cleanup`, `startup`, `background`, `accent`, `fonts`, `system-information`, `updates`, `about`, or `<app-id>.<key>`.],
+  [`remya highlight`], [Highlight text from standard input with the shared code theme. `--path`, `--language`, `--dark` and `--ansi` choose the file hint, syntax, dark slot and terminal colors.],
   [`remya set <id> <value|->`], [Validate, atomically persist, and apply a system, shared, or app setting (`-` reads the value from stdin). Includes `google-account.connect`, `google-account.avatar-sync`, `google-account.disconnect`, and `google-account.cancel`.],
   [`remya google-calendar <json|->`], [Read Google calendars and expanded recurring events for the connected account (`-` reads JSON from stdin).],
   [`remya google-tasks <json|->`], [Run an account-bound Google Tasks operation (`-` reads JSON from stdin).],

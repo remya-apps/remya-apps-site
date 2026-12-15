@@ -31,8 +31,10 @@ El ámbito predeterminado *Todo* busca en las aplicaciones instaladas y también
 - Busca por nombre de archivo y pulsa #kbd("Right") para completar rutas.
 - #kbd("Ctrl") + #kbd("G") busca dentro del contenido de los archivos.
 - Acota los resultados con filtros como `ext:md` o `in:~/Documents`.
-- Consulta una vista previa en vivo del archivo seleccionado y pulsa #kbd("Ctrl") + #kbd("K") para ver acciones.
+- Consulta una vista previa en vivo del archivo seleccionado, incluidas imágenes SVG y de mapa de bits, y pulsa #kbd("Ctrl") + #kbd("K") para ver acciones. Los iconos de archivos y carpetas provienen del conjunto de iconos Material compartido.
 - Incluye opcionalmente archivos usados recientemente del historial propio de Launcher, la lista de archivos recientes de tu escritorio, `zoxide` o `memy`.
+
+#showcase("/showcase/launcher/launcher-files.svg", "Ámbito de archivos con una vista previa junto a los resultados", caption: [La búsqueda de archivos muestra una vista previa junto al resultado, incluidas las imágenes.])
 
 = Web
 

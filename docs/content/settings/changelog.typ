@@ -2,6 +2,12 @@
 
 #title[Changelog]
 
+= v0.1.0-dev.20261214.0 #release-date("2026-12-14") #badge("dev", "Dev")
+
+- Shared code themes for light and dark, on Colors and themes. Remy'a apps use the same choice for syntax highlighting.
+- When saved settings disagree with the system, the notice is simpler and its actions line up.
+- Requires Core `v0.5.0`. #link("https://github.com/remya-apps/remya-settings/releases/tag/v0.1.0-dev.20261214.0")[Release on GitHub]
+
 = v0.1.0-dev.20261204.0 #release-date("2026-12-05") #badge("dev", "Dev")
 
 - Passkeys on a USB security key, a single-application kiosk page, and shared font, time and date preferences.

@@ -8,12 +8,14 @@ Remy'a Launcher is a keyboard-first launcher for Hyprland. One search box finds 
   Launcher is in *Beta*. It needs #link("/docs/core")[Remy'a Core] installed alongside it, and shortcuts or behavior may still evolve.
 ]
 
+#showcase("/showcase/launcher/launcher-all.svg", "Launcher search mixing apps, files and calculations", caption: [One search box ranks apps, files, pages and calculations together.])
+
 = Highlights
 
 - *Apps and windows*: launch apps, jump to their open windows, or switch between Hyprland windows.
-- *Files*: search by name or inside files, with a live preview and quick actions.
+- *Files*: search by name or inside files, with shared file icons, a live preview (including SVG and raster images) and quick actions.
 - *Web*: open bookmarks and history from Firefox and Chromium (opt-in), or search the web with keywords.
-- *Calculator*: math, units, chemistry calculations, time zones and exchange rates, all on your machine.
+- *Calculator*: math, units, chemistry, dates, time zones and exchange rates, all on your machine. Pin a calculation type, and pin history entries so they stay after Launcher reopens.
 - *Chars (Emoji & symbols)*: the full Emoji 18.0 set in 7 languages plus symbols, searchable offline.
 - *Clipboard history*: everything you copy, including images, with pinning.
 - *Optional fast startup*: keep Launcher resident in the background so it opens immediately.
