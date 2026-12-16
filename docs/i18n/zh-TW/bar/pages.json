@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "專為 Hyprland 打造的流暢狀態列，整合工作區、媒體、系統狀態、天氣、日曆、Tasks、通知與快速設定。",
-      "sourceHash": "cbf667c0643aacb1"
+      "sourceHash": "92a86e31f80c3a37"
     },
     "install": {
       "title": "安裝與更新",
@@ -29,6 +29,11 @@
       "description": "Bar 各個版本的變更紀錄。",
       "sourceHash": "7f07b7838167a3e9"
     },
+    "benchmark": {
+      "title": "效能測試",
+      "description": "發布效能測試的用途、閒置記憶體與 CPU 的測量方式，以及 v0.5.0 的結果。",
+      "sourceHash": "1328c533da28b3a3"
+    },
     "cli": {
       "title": "命令列",
       "description": "Bar 支援的命令列旗標、設定頁面 ID 與 D-Bus 快捷鍵訊號。",
@@ -37,7 +42,12 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "Bar 使用的檔案、服務、相依套件與圖層命名空間。",
-      "sourceHash": "14c3d66ba077b154"
+      "sourceHash": "64a56707ee7bc44b"
+    },
+    "development": {
+      "title": "開發",
+      "description": "技術堆疊、儲存庫配置、環境設定、橋接程式碼重新產生，以及要執行的檢查。",
+      "sourceHash": "d7f8ce4b1d8f7060"
     }
   }
 }

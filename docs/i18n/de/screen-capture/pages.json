@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Screen Capture leistet und wo die Entwicklung heute steht.",
-      "sourceHash": "9584eb235b5e05d3"
+      "sourceHash": "186cfa3dfd638d58"
     },
     "install": {
       "title": "Installation & Updates",
@@ -44,6 +44,11 @@
       "description": "Was sich in jedem Screen-Capture-Release geändert hat.",
       "sourceHash": "9686da1b666fc291"
     },
+    "benchmark": {
+      "title": "Benchmark",
+      "description": "Warum der Release-Benchmark existiert, wie Overlay-Start, Arbeitsspeicher und CPU gemessen werden und das Ergebnis von v0.6.0.",
+      "sourceHash": "1b9ec37da15910b7"
+    },
     "whats-next": {
       "title": "Wie es weitergeht",
       "description": "Aktuelle Updates und wo kommende Pläne zu finden sind.",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Speicherung von Einstellungen, Abhängigkeiten, Hintergrunddienst und Tech-Stack.",
-      "sourceHash": "cbfe5b1aa7a05f22"
+      "sourceHash": "d5cd6edd27b60299"
+    },
+    "development": {
+      "title": "Entwicklung",
+      "description": "Stack, Repository-Aufbau, Bridge-Regenerierung, Einrichtung und die auszuführenden Prüfungen.",
+      "sourceHash": "836b3917a1bd933b"
     }
   }
 }

@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "El servicio en segundo plano que necesita cada aplicación Remy'a: instálalo una vez y no hay nada que abrir.",
-      "sourceHash": "d8a752b2c393a45d"
+      "sourceHash": "2b528ac934d53125"
     },
     "install": {
       "title": "Instalar y actualizar",
@@ -38,6 +38,16 @@
       "title": "D-Bus y archivos",
       "description": "Dónde instala Core los archivos, qué servicios registra y qué archivos de Hyprland escribe.",
       "sourceHash": "58e128895bda8d87"
+    },
+    "benchmark": {
+      "title": "Evaluación",
+      "description": "La comprobación de memoria al recargar de remyad y la medición compartida de arranque y residencia que usan las aplicaciones.",
+      "sourceHash": "a061f88e8f43679f"
+    },
+    "development": {
+      "title": "Desarrollo",
+      "description": "Cómo compilar el demonio y la CLI, el shell de NixOS y las comprobaciones que hay que ejecutar.",
+      "sourceHash": "3653edb5ced73fc1"
     }
   }
 }

@@ -7,7 +7,7 @@
     "index": {
       "title": "概览",
       "description": "了解 Launcher 的功能与当前开发阶段。",
-      "sourceHash": "5ae6eac76bf366a8"
+      "sourceHash": "c06c28fd962fd20a"
     },
     "install": {
       "title": "安装与更新",
@@ -44,6 +44,11 @@
       "description": "Launcher 各版本的更新内容。",
       "sourceHash": "3ce24f57b9ec842e"
     },
+    "benchmark": {
+      "title": "性能测试",
+      "description": "发布性能测试的目的、启动时间、内存与 CPU 的测量方式，以及 v0.3.0 的结果。",
+      "sourceHash": "0e06c568e0914907"
+    },
     "whats-next": {
       "title": "后续计划",
       "description": "v0.3.0 之后暂缓的功能与接下来的工作方向。",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "后台服务、剪贴板存储、系统依赖以及技术栈。",
-      "sourceHash": "4440e1e28da063ea"
+      "sourceHash": "885a61396722714b"
+    },
+    "development": {
+      "title": "开发",
+      "description": "技术栈、仓库布局、环境准备以及应运行的检查。",
+      "sourceHash": "fd3c061cfc7b3102"
     }
   }
 }

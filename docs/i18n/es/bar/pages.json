@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "Una barra de estado fluida para Hyprland con espacios de trabajo, multimedia, estadísticas del sistema, clima, calendario, tareas, notificaciones y Configuración rápida.",
-      "sourceHash": "cbf667c0643aacb1"
+      "sourceHash": "92a86e31f80c3a37"
     },
     "install": {
       "title": "Instalar y actualizar",
@@ -29,6 +29,11 @@
       "description": "Qué cambió en cada lanzamiento de Bar.",
       "sourceHash": "7f07b7838167a3e9"
     },
+    "benchmark": {
+      "title": "Evaluación",
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden la memoria y la CPU en reposo, y el resultado de la v0.5.0.",
+      "sourceHash": "1328c533da28b3a3"
+    },
     "cli": {
       "title": "Línea de comandos",
       "description": "Opciones de línea de comandos, IDs de páginas de configuración y señales D-Bus de atajos que acepta Bar.",
@@ -37,7 +42,12 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Archivos, servicios, dependencias y espacios de nombres de capa que utiliza Bar.",
-      "sourceHash": "14c3d66ba077b154"
+      "sourceHash": "64a56707ee7bc44b"
+    },
+    "development": {
+      "title": "Desarrollo",
+      "description": "Pila, organización del repositorio, preparación, regeneración del puente y las comprobaciones que hay que ejecutar.",
+      "sourceHash": "d7f8ce4b1d8f7060"
     }
   }
 }

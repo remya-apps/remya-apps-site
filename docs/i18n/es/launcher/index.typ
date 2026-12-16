@@ -26,3 +26,4 @@ Todo es accesible desde el teclado: cambia de ámbito con #kbd("Ctrl") + #kbd("1
 
 + #link("/docs/launcher/install")[Instala Launcher] y #link("/docs/launcher/install#set-up-keyboard-bindings")[asígnalo a teclas] en Hyprland.
 + Aprende a #link("/docs/launcher/search")[buscar y abrir].
++ La #link("/docs/launcher/benchmark")[evaluación] mide el tiempo de ambos modos de arranque y la memoria residente de este lanzamiento.

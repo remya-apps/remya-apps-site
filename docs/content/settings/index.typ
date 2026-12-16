@@ -25,3 +25,4 @@ Settings is a lightweight window: closing it never stops anything running in the
 - #link("/docs/settings/using-settings")[Using Settings] — every category and what's available today
 - #link("/docs/settings/changelog")[Changelog]
 - #link("/docs/settings/whats-next")[What's next]
+- #link("/docs/settings/development")[Development], for the repository layout and the checks to run

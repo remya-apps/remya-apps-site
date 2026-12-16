@@ -25,3 +25,4 @@ Settings — это лёгкое окно: его закрытие никогд�
 - #link("/docs/settings/using-settings")[Использование Settings] — все категории и что доступно сегодня
 - #link("/docs/settings/changelog")[Список изменений]
 - #link("/docs/settings/whats-next")[Что дальше]
+- #link("/docs/settings/development")[Разработка] — структура репозитория и проверки, которые нужно запустить

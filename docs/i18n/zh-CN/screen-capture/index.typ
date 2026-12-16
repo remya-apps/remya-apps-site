@@ -23,3 +23,4 @@ Remy'a Screen Capture 将截图、滚动长截图、离线文字识别、二维�
 
 + #link("/docs/screen-capture/install")[安装 Screen Capture] 并在 Hyprland 中 #link("/docs/screen-capture/install#set-up-keyboard-bindings")[绑定快捷键]。
 + 了解 #link("/docs/screen-capture/screenshots")[截图与编辑器]、#link("/docs/screen-capture/recording")[屏幕录制]、#link("/docs/screen-capture/color-picker")[取色器] 以及 #link("/docs/screen-capture/ruler")[屏幕标尺] 的用法。
++ #link("/docs/screen-capture/benchmark")[性能测试] 测量本版本区域遮罩层的启动耗时，以及常驻内存。

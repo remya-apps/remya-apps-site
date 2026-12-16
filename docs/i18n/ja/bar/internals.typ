@@ -30,4 +30,4 @@ Bar は Flutter（3.47.9）と Material Design 3 Expressive、および Rust（2
 
 通知パネルとサイドバーはレイヤー名前空間 `top.remya.bar/notifications-panel` と `top.remya.bar/sidebar` を使用します。これらに対して Hyprland の `layersIn` アニメーションを無効にしてください（#link("/docs/bar/install")[インストールと更新] を参照）。
 
-コマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナルについては #link("/docs/bar/cli")[コマンドライン] を参照してください。
+コマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナルについては #link("/docs/bar/cli")[コマンドライン] を参照してください。ソースからのビルドは #link("/docs/bar/development")[開発] にあります。

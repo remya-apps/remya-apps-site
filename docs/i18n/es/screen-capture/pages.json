@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Screen Capture y en qué estado se encuentra hoy.",
-      "sourceHash": "9584eb235b5e05d3"
+      "sourceHash": "186cfa3dfd638d58"
     },
     "install": {
       "title": "Instalar y actualizar",
@@ -44,6 +44,11 @@
       "description": "Qué cambió en cada lanzamiento de Screen Capture.",
       "sourceHash": "9686da1b666fc291"
     },
+    "benchmark": {
+      "title": "Evaluación",
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque de la superposición, la memoria y la CPU, y el resultado de la v0.6.0.",
+      "sourceHash": "1b9ec37da15910b7"
+    },
     "whats-next": {
       "title": "Próximamente",
       "description": "Actualizaciones recientes y dónde consultar los próximos planes.",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Almacenamiento de preferencias, dependencias, servicio en segundo plano y pila tecnológica.",
-      "sourceHash": "cbfe5b1aa7a05f22"
+      "sourceHash": "d5cd6edd27b60299"
+    },
+    "development": {
+      "title": "Desarrollo",
+      "description": "Pila, organización del repositorio, regeneración del puente, preparación y las comprobaciones que hay que ejecutar.",
+      "sourceHash": "836b3917a1bd933b"
     }
   }
 }

@@ -7,7 +7,7 @@
     "index": {
       "title": "概要",
       "description": "すべての Remy'a アプリが必要とするバックグラウンドサービス。一度インストールすれば開く必要はありません。",
-      "sourceHash": "d8a752b2c393a45d"
+      "sourceHash": "2b528ac934d53125"
     },
     "install": {
       "title": "インストールと更新",
@@ -38,6 +38,16 @@
       "title": "D-Bus とファイル",
       "description": "Core がファイルをインストールする場所、登録するサービス、書き込む Hyprland ファイル。",
       "sourceHash": "58e128895bda8d87"
+    },
+    "benchmark": {
+      "title": "ベンチマーク",
+      "description": "remyad の再読み込み時メモリの確認と、各アプリが使う共有の起動時間と常駐の測定。",
+      "sourceHash": "a061f88e8f43679f"
+    },
+    "development": {
+      "title": "開発",
+      "description": "デーモンと CLI のビルド方法、NixOS シェル、実行するチェック。",
+      "sourceHash": "3653edb5ced73fc1"
     }
   }
 }

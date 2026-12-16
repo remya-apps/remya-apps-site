@@ -23,4 +23,4 @@ Remy'a Core 是每款 Remy'a 應用程式都需要的背景服務。只需安裝
 
 = 下一步
 
-前往 #link("/docs/core/install")[安裝 Core]，然後從 #link("/docs/start")[快速開始頁面] 挑選並安裝您需要的應用程式。
+前往 #link("/docs/core/install")[安裝 Core]，然後從 #link("/docs/start")[快速開始頁面] 挑選並安裝您需要的應用程式。建置背景服務，以及重新載入記憶體檢查，分別在 #link("/docs/core/development")[開發] 與 #link("/docs/core/benchmark")[效能測試]。

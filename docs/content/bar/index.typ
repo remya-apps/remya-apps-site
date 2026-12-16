@@ -37,3 +37,4 @@ Bar is made for people running Hyprland who want a polished, ready-to-use bar in
 
 + #link("/docs/bar/install")[Install Bar] (and Core), and #link("/docs/bar/install#set-up-keyboard-bindings")[set up keyboard bindings] for Quick Settings, volume and brightness.
 + Read #link("/docs/bar/using-bar")[Using Bar] for a tour, then adjust it in #link("/docs/bar/settings")[Settings].
++ The #link("/docs/bar/benchmark")[benchmark] is the idle memory and CPU of this release.

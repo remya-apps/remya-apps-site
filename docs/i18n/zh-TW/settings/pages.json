@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "認識 Remy'a Settings 的功能與開發進度。",
-      "sourceHash": "0b43a84dee2383c8"
+      "sourceHash": "c62e40545b49e7d2"
     },
     "install": {
       "title": "安裝與更新",
@@ -38,6 +38,11 @@
       "title": "內部架構",
       "description": "Settings 如何與 Core 協作、探索已安裝的應用程式並與系統互動。",
       "sourceHash": "8d1cd72fe72ea650"
+    },
+    "development": {
+      "title": "開發",
+      "description": "儲存庫配置、攝影機預覽橋接、環境設定，以及要執行的檢查。",
+      "sourceHash": "897c8bc3899de7bb"
     }
   }
 }

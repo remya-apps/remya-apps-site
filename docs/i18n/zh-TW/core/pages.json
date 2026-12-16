@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "每個 Remy'a 應用程式都需要的背景服務：只需安裝一次，無需手動開啟任何視窗。",
-      "sourceHash": "d8a752b2c393a45d"
+      "sourceHash": "2b528ac934d53125"
     },
     "install": {
       "title": "安裝與更新",
@@ -38,6 +38,16 @@
       "title": "D-Bus 與檔案",
       "description": "Core 安裝檔案的路徑、註冊的服務，以及會寫入哪些 Hyprland 設定檔。",
       "sourceHash": "58e128895bda8d87"
+    },
+    "benchmark": {
+      "title": "效能測試",
+      "description": "remyad 的重新載入記憶體檢查，以及各應用程式共用的啟動與常駐測量。",
+      "sourceHash": "a061f88e8f43679f"
+    },
+    "development": {
+      "title": "開發",
+      "description": "如何建置背景服務與 CLI、NixOS shell，以及要執行的檢查。",
+      "sourceHash": "3653edb5ced73fc1"
     }
   }
 }

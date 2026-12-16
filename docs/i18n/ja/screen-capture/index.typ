@@ -23,3 +23,4 @@ Remy'a Screen Capture は、スクリーンショット、スクロールキャ�
 
 + #link("/docs/screen-capture/install")[Screen Capture をインストール] し、Hyprland で #link("/docs/screen-capture/install#set-up-keyboard-bindings")[キーに割り当て] ます。
 + #link("/docs/screen-capture/screenshots")[スクリーンショットエディター]、#link("/docs/screen-capture/recording")[画面録画]、#link("/docs/screen-capture/color-picker")[カラーピッカー]、#link("/docs/screen-capture/ruler")[画面ルーラー] の使い方を確認してください。
++ #link("/docs/screen-capture/benchmark")[ベンチマーク] は、このリリースの領域オーバーレイと常駐メモリを測ります。

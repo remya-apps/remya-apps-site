@@ -26,3 +26,4 @@ Remy'a Launcher 是一款面向 Hyprland、以键盘为核心的启动器。只�
 
 + #link("/docs/launcher/install")[安装 Launcher] 并在 Hyprland 中 #link("/docs/launcher/install#set-up-keyboard-bindings")[配置快捷键]。
 + 学习如何 #link("/docs/launcher/search")[搜索与启动]。
++ #link("/docs/launcher/benchmark")[性能测试] 测量本版本两种启动模式的耗时，以及常驻内存。

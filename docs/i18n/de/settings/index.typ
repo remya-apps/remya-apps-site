@@ -25,3 +25,4 @@ Settings ist ein leichtgewichtiges Fenster: Wenn du es schließt, läuft im Hint
 - #link("/docs/settings/using-settings")[Settings verwenden] — alle Kategorien und was heute verfügbar ist
 - #link("/docs/settings/changelog")[Änderungsprotokoll]
 - #link("/docs/settings/whats-next")[Wie es weitergeht]
+- #link("/docs/settings/development")[Entwicklung], für den Repository-Aufbau und die auszuführenden Prüfungen

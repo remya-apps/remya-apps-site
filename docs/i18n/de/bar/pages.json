@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Eine flüssige Statusleiste für Hyprland mit Arbeitsbereichen, Medien, Systemwerten, Wetter, Kalender, Aufgaben, Benachrichtigungen und Schnelleinstellungen.",
-      "sourceHash": "cbf667c0643aacb1"
+      "sourceHash": "92a86e31f80c3a37"
     },
     "install": {
       "title": "Installation & Updates",
@@ -29,6 +29,11 @@
       "description": "Was sich in jedem Bar-Release geändert hat.",
       "sourceHash": "7f07b7838167a3e9"
     },
+    "benchmark": {
+      "title": "Benchmark",
+      "description": "Warum der Release-Benchmark existiert, wie Arbeitsspeicher und CPU im Leerlauf gemessen werden und das Ergebnis von v0.5.0.",
+      "sourceHash": "1328c533da28b3a3"
+    },
     "cli": {
       "title": "Befehlszeile",
       "description": "Befehlszeilen-Flags, Seiten-IDs für Einstellungen und D-Bus-Tastenkürzelsignale, die Bar annimmt.",
@@ -37,7 +42,12 @@
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Dateien, Dienste, Abhängigkeiten und Layer-Namespaces, die Bar verwendet.",
-      "sourceHash": "14c3d66ba077b154"
+      "sourceHash": "64a56707ee7bc44b"
+    },
+    "development": {
+      "title": "Entwicklung",
+      "description": "Stack, Repository-Aufbau, Einrichtung, Bridge-Regenerierung und die auszuführenden Prüfungen.",
+      "sourceHash": "d7f8ce4b1d8f7060"
     }
   }
 }

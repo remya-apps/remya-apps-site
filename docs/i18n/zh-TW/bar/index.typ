@@ -37,3 +37,4 @@ Bar 專為在 Hyprland 上使用且不想自行東拼西湊各種指令碼、希
 
 + 前往 #link("/docs/bar/install")[安裝 Bar]（與 Core），並 #link("/docs/bar/install#set-up-keyboard-bindings")[設定快速設定、音量與亮度的鍵盤快捷鍵]。
 + 閱讀 #link("/docs/bar/using-bar")[使用 Bar] 快速導覽各項功能，再到 #link("/docs/bar/settings")[設定] 依照個人喜好微調。
++ #link("/docs/bar/benchmark")[效能測試] 是這個版本的閒置記憶體與 CPU。

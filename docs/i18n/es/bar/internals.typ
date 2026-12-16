@@ -30,4 +30,4 @@ Otras integraciones: multimedia usa MPRIS; la bandeja es un host nativo StatusNo
 
 El panel de notificaciones y la barra lateral usan los espacios de nombres de capa `top.remya.bar/notifications-panel` y `top.remya.bar/sidebar`; desactiva la animación `layersIn` de Hyprland sobre ellos (consulta #link("/docs/bar/install")[Instalar y actualizar]).
 
-Para opciones de línea de comandos, IDs de páginas de configuración y señales D-Bus de atajos, consulta #link("/docs/bar/cli")[Línea de comandos].
+Para opciones de línea de comandos, IDs de páginas de configuración y señales D-Bus de atajos, consulta #link("/docs/bar/cli")[Línea de comandos]. Compilar desde el código fuente se explica en #link("/docs/bar/development")[Desarrollo].

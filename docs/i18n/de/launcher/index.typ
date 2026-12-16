@@ -26,3 +26,4 @@ Alles ist über die Tastatur erreichbar: Wechsle Bereiche mit #kbd("Ctrl") + #kb
 
 + #link("/docs/launcher/install")[Installiere Launcher] und #link("/docs/launcher/install#set-up-keyboard-bindings")[belege Tasten] in Hyprland.
 + Erfahre, wie du #link("/docs/launcher/search")[suchst und startest].
++ Der #link("/docs/launcher/benchmark")[Benchmark] misst beide Startmodi und den residenten Arbeitsspeicher dieses Releases.

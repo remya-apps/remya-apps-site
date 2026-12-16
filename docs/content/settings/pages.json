@@ -8,6 +8,7 @@
   ] },
   { "title": "For developers", "audience": "developer", "pages": [
     { "slug": "cli", "file": "cli.typ", "title": "Command line", "description": "Command-line options and Core commands for opening Settings." },
-    { "slug": "internals", "file": "internals.typ", "title": "Internals", "description": "How Settings works with Core, finds installed apps, and talks to the system." }
+    { "slug": "internals", "file": "internals.typ", "title": "Internals", "description": "How Settings works with Core, finds installed apps, and talks to the system." },
+    { "slug": "development", "file": "development.typ", "title": "Development", "description": "Repository layout, the camera preview bridge, setup and the checks to run." }
   ] }
 ] }

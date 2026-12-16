@@ -25,3 +25,4 @@ Settings 是一个轻量级窗口：关闭它绝不会停止任何后台运行�
 - #link("/docs/settings/using-settings")[使用 Settings] — 各分类介绍及当前已可用的项目
 - #link("/docs/settings/changelog")[更新日志]
 - #link("/docs/settings/whats-next")[后续计划]
+- #link("/docs/settings/development")[开发]，介绍仓库布局以及应运行的检查

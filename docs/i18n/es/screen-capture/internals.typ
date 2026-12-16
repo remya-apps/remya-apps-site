@@ -46,4 +46,6 @@ Una unidad de usuario opcional `top.remya.screen_capture.gui.service` mantiene u
 
 Flutter 3.50.2, Rust 2024, GPU Screen Recorder, libmpv y FFmpeg. Licenciado bajo PolyForm Noncommercial 1.0.0.
 
+Compilar desde el código fuente, incluida la regeneración del puente, se explica en #link("/docs/screen-capture/development")[Desarrollo].
+
 Código fuente: #link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture].

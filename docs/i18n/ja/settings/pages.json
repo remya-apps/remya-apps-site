@@ -7,7 +7,7 @@
     "index": {
       "title": "概要",
       "description": "Remy'a Settings でできることと開発の進捗状況。",
-      "sourceHash": "0b43a84dee2383c8"
+      "sourceHash": "c62e40545b49e7d2"
     },
     "install": {
       "title": "インストールと更新",
@@ -38,6 +38,11 @@
       "title": "内部構造",
       "description": "Settings が Core と連携し、インストール済みアプリを検出し、システムと通信する仕組み。",
       "sourceHash": "8d1cd72fe72ea650"
+    },
+    "development": {
+      "title": "開発",
+      "description": "リポジトリ構成、カメラプレビューのブリッジ、セットアップ、実行するチェック。",
+      "sourceHash": "897c8bc3899de7bb"
     }
   }
 }

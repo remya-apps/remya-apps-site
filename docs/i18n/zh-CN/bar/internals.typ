@@ -30,4 +30,4 @@ Bar 基于 Flutter（3.47.9）和 Material Design 3 Expressive 构建，并结�
 
 通知面板和侧边栏分别使用 `top.remya.bar/notifications-panel` 和 `top.remya.bar/sidebar` 图层命名空间；请在 Hyprland 中禁用它们的 `layersIn` 动画（参见 #link("/docs/bar/install")[安装与更新]）。
 
-有关命令行参数、设置页面 ID 以及 D-Bus 快捷键信号，请参阅 #link("/docs/bar/cli")[命令行]。
+有关命令行参数、设置页面 ID 以及 D-Bus 快捷键信号，请参阅 #link("/docs/bar/cli")[命令行]。从源码构建见 #link("/docs/bar/development")[开发]。

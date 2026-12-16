@@ -37,3 +37,4 @@ Bar está diseñado para quienes usan Hyprland y buscan una barra pulida y lista
 
 + #link("/docs/bar/install")[Instala Bar] (y Core), y #link("/docs/bar/install#set-up-keyboard-bindings")[configura los atajos de teclado] para Configuración rápida, volumen y brillo.
 + Lee #link("/docs/bar/using-bar")[Usar Bar] para hacer un recorrido y luego ajústalo en #link("/docs/bar/settings")[Configuración].
++ La #link("/docs/bar/benchmark")[evaluación] es la memoria y la CPU en reposo de este lanzamiento.

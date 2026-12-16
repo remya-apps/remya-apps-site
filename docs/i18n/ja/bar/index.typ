@@ -37,3 +37,4 @@ Bar は、スクリプトを組み合わせて自作するのではなく、最�
 
 + #link("/docs/bar/install")[Bar（および Core）をインストール] し、クイック設定や音量・輝度操作の #link("/docs/bar/install#set-up-keyboard-bindings")[キーボードバインドを設定] します。
 + #link("/docs/bar/using-bar")[Bar の使い方] で全体像を確認し、#link("/docs/bar/settings")[設定] で好みに合わせて調整してください。
++ このリリースのアイドル時のメモリと CPU は #link("/docs/bar/benchmark")[ベンチマーク] です。

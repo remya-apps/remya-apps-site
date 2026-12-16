@@ -51,6 +51,18 @@
           "file": "dbus-and-files.typ",
           "title": "D-Bus & files",
           "description": "Where Core installs files, which services it registers, and which Hyprland files it writes."
+        },
+        {
+          "slug": "benchmark",
+          "file": "benchmark.typ",
+          "title": "Benchmark",
+          "description": "The reload-memory check for remyad, and the shared startup and residency measurement the apps use."
+        },
+        {
+          "slug": "development",
+          "file": "development.typ",
+          "title": "Development",
+          "description": "How to build the daemon and CLI, the NixOS shell, and the checks to run."
         }
       ]
     }

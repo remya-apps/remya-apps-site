@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Remy'a Settings leistet und wie weit die Entwicklung ist.",
-      "sourceHash": "0b43a84dee2383c8"
+      "sourceHash": "c62e40545b49e7d2"
     },
     "install": {
       "title": "Installation & Updates",
@@ -38,6 +38,11 @@
       "title": "Interna",
       "description": "Wie Settings mit Core zusammenarbeitet, installierte Apps findet und mit dem System kommuniziert.",
       "sourceHash": "8d1cd72fe72ea650"
+    },
+    "development": {
+      "title": "Entwicklung",
+      "description": "Repository-Aufbau, die Bridge der Kameravorschau, Einrichtung und die auszuführenden Prüfungen.",
+      "sourceHash": "897c8bc3899de7bb"
     }
   }
 }

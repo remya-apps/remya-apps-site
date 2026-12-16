@@ -7,7 +7,7 @@
     "index": {
       "title": "概览",
       "description": "面向 Hyprland 的流畅状态栏，集成工作区、媒体控制、系统状态、天气、日历、任务、通知与快捷设置。",
-      "sourceHash": "cbf667c0643aacb1"
+      "sourceHash": "92a86e31f80c3a37"
     },
     "install": {
       "title": "安装与更新",
@@ -29,6 +29,11 @@
       "description": "Bar 各版本的更新内容。",
       "sourceHash": "7f07b7838167a3e9"
     },
+    "benchmark": {
+      "title": "性能测试",
+      "description": "发布性能测试的目的、空闲内存与 CPU 的测量方式，以及 v0.5.0 的结果。",
+      "sourceHash": "1328c533da28b3a3"
+    },
     "cli": {
       "title": "命令行",
       "description": "Bar 支持的命令行参数、设置页面 ID 以及 D-Bus 快捷键信号。",
@@ -37,7 +42,12 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "Bar 使用的文件路径、系统服务、依赖项与图层命名空间。",
-      "sourceHash": "14c3d66ba077b154"
+      "sourceHash": "64a56707ee7bc44b"
+    },
+    "development": {
+      "title": "开发",
+      "description": "技术栈、仓库布局、环境准备、桥接重新生成以及应运行的检查。",
+      "sourceHash": "d7f8ce4b1d8f7060"
     }
   }
 }

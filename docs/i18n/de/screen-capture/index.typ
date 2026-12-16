@@ -23,3 +23,4 @@ Remy'a Screen Capture vereint Screenshots, Scroll-Aufnahmen, Offline-Texterkennu
 
 + #link("/docs/screen-capture/install")[Installiere Screen Capture] und #link("/docs/screen-capture/install#set-up-keyboard-bindings")[belege Tasten] in Hyprland.
 + Lerne den #link("/docs/screen-capture/screenshots")[Screenshot-Editor], die #link("/docs/screen-capture/recording")[Aufnahme], den #link("/docs/screen-capture/color-picker")[Farbwähler] und das #link("/docs/screen-capture/ruler")[Bildschirmlineal] kennen.
++ Der #link("/docs/screen-capture/benchmark")[Benchmark] misst das Bereichs-Overlay und den residenten Arbeitsspeicher dieses Releases.

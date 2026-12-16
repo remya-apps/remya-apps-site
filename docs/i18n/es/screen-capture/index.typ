@@ -23,3 +23,4 @@ Remy'a Screen Capture reúne capturas de pantalla, captura con desplazamiento, r
 
 + #link("/docs/screen-capture/install")[Instala Screen Capture] y #link("/docs/screen-capture/install#set-up-keyboard-bindings")[asígnalo a teclas] en Hyprland.
 + Conoce el #link("/docs/screen-capture/screenshots")[editor de capturas], la #link("/docs/screen-capture/recording")[grabación], el #link("/docs/screen-capture/color-picker")[selector de color] y la #link("/docs/screen-capture/ruler")[regla de pantalla].
++ La #link("/docs/screen-capture/benchmark")[evaluación] mide el tiempo de la superposición de región y la memoria residente de este lanzamiento.

@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Remy'a Settings y qué tan avanzado está.",
-      "sourceHash": "0b43a84dee2383c8"
+      "sourceHash": "c62e40545b49e7d2"
     },
     "install": {
       "title": "Instalar y actualizar",
@@ -38,6 +38,11 @@
       "title": "Detalles internos",
       "description": "Cómo funciona Settings con Core, encuentra aplicaciones instaladas y se comunica con el sistema.",
       "sourceHash": "8d1cd72fe72ea650"
+    },
+    "development": {
+      "title": "Desarrollo",
+      "description": "Organización del repositorio, el puente de vista previa de cámara, preparación y las comprobaciones que hay que ejecutar.",
+      "sourceHash": "897c8bc3899de7bb"
     }
   }
 }

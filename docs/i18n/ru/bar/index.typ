@@ -37,3 +37,4 @@ Bar создан для пользователей Hyprland, которым ну
 
 + #link("/docs/bar/install")[Установите Bar] (и Core) и #link("/docs/bar/install#set-up-keyboard-bindings")[настройте горячие клавиши] для Быстрых настроек, громкости и яркости.
 + Прочитайте #link("/docs/bar/using-bar")[Использование Bar] для обзора возможностей, а затем подстройте панель под себя в #link("/docs/bar/settings")[Настройках].
++ #link("/docs/bar/benchmark")[Замер] показывает память и CPU этого релиза в простое.

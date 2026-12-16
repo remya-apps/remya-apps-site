@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Der Hintergrunddienst, den jede Remy'a-App benötigt: einmal installieren, und es muss nichts geöffnet werden.",
-      "sourceHash": "d8a752b2c393a45d"
+      "sourceHash": "2b528ac934d53125"
     },
     "install": {
       "title": "Installation & Updates",
@@ -38,6 +38,16 @@
       "title": "D-Bus & Dateien",
       "description": "Wo Core Dateien installiert, welche Dienste es registriert und welche Hyprland-Dateien es schreibt.",
       "sourceHash": "58e128895bda8d87"
+    },
+    "benchmark": {
+      "title": "Benchmark",
+      "description": "Die Prüfung des Speichers beim Neuladen für remyad und die gemeinsame Messung von Start und residentem Betrieb, die die Apps nutzen.",
+      "sourceHash": "a061f88e8f43679f"
+    },
+    "development": {
+      "title": "Entwicklung",
+      "description": "Wie du den Daemon und die CLI baust, die NixOS-Shell und die auszuführenden Prüfungen.",
+      "sourceHash": "3653edb5ced73fc1"
     }
   }
 }

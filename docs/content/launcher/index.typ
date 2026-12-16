@@ -26,3 +26,4 @@ Everything is reachable from the keyboard: switch scopes with #kbd("Ctrl") + #kb
 
 + #link("/docs/launcher/install")[Install Launcher] and #link("/docs/launcher/install#set-up-keyboard-bindings")[bind it to keys] in Hyprland.
 + Learn how to #link("/docs/launcher/search")[search and launch].
++ The #link("/docs/launcher/benchmark")[benchmark] times both startup modes and the resident memory of this release.

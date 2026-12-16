@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Launcher leistet und wo die Entwicklung heute steht.",
-      "sourceHash": "5ae6eac76bf366a8"
+      "sourceHash": "c06c28fd962fd20a"
     },
     "install": {
       "title": "Installation & Updates",
@@ -44,6 +44,11 @@
       "description": "Was sich in jedem Launcher-Release geändert hat.",
       "sourceHash": "3ce24f57b9ec842e"
     },
+    "benchmark": {
+      "title": "Benchmark",
+      "description": "Warum der Release-Benchmark existiert, wie Start, Arbeitsspeicher und CPU gemessen werden und das Ergebnis von v0.3.0.",
+      "sourceHash": "0e06c568e0914907"
+    },
     "whats-next": {
       "title": "Wie es weitergeht",
       "description": "Zurückgestellte Funktionen und geplante Arbeiten nach v0.3.0.",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Hintergrunddienste, Speicherung der Zwischenablage, Abhängigkeiten und Tech-Stack.",
-      "sourceHash": "4440e1e28da063ea"
+      "sourceHash": "885a61396722714b"
+    },
+    "development": {
+      "title": "Entwicklung",
+      "description": "Stack, Repository-Aufbau, Einrichtung und die auszuführenden Prüfungen.",
+      "sourceHash": "fd3c061cfc7b3102"
     }
   }
 }

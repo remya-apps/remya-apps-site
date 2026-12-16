@@ -23,4 +23,4 @@ Each Remy'a app talks to Core instead of to the other apps. That means you can i
 
 = Next steps
 
-#link("/docs/core/install")[Install Core], then install the apps you want from the #link("/docs/start")[start page].
+#link("/docs/core/install")[Install Core], then install the apps you want from the #link("/docs/start")[start page]. Building the daemon, and the reload-memory check, are on #link("/docs/core/development")[Development] and #link("/docs/core/benchmark")[Benchmark].

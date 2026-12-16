@@ -23,3 +23,4 @@ Remy'a Screen Capture объединяет скриншоты, захват с �
 
 + #link("/docs/screen-capture/install")[Установите Screen Capture] и #link("/docs/screen-capture/install#set-up-keyboard-bindings")[привяжите его к клавишам] в Hyprland.
 + Изучите #link("/docs/screen-capture/screenshots")[редактор скриншотов], #link("/docs/screen-capture/recording")[запись экрана], #link("/docs/screen-capture/color-picker")[пипетку цвета] и #link("/docs/screen-capture/ruler")[экранную линейку].
++ #link("/docs/screen-capture/benchmark")[Замер] измеряет оверлей области и резидентную память этого релиза.

@@ -23,4 +23,4 @@ Cada aplicación Remy'a habla con Core en lugar de hablar con las demás aplicac
 
 = Siguientes pasos
 
-#link("/docs/core/install")[Instala Core], y luego instala las aplicaciones que quieras desde la #link("/docs/start")[página de inicio].
+#link("/docs/core/install")[Instala Core], y luego instala las aplicaciones que quieras desde la #link("/docs/start")[página de inicio]. Compilar el demonio y la comprobación de memoria al recargar se explican en #link("/docs/core/development")[Desarrollo] y #link("/docs/core/benchmark")[Evaluación].

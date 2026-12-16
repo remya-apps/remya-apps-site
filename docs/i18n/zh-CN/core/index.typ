@@ -23,4 +23,4 @@ Remy'a Core 是每款 Remy'a 应用所需的共享后台服务。只需安装一
 
 = 下一步
 
-请先 #link("/docs/core/install")[安装 Core]，然后前往 #link("/docs/start")[快速开始页面] 安装您需要的应用。
+请先 #link("/docs/core/install")[安装 Core]，然后前往 #link("/docs/start")[快速开始页面] 安装您需要的应用。构建守护进程与重新加载内存检查见 #link("/docs/core/development")[开发] 和 #link("/docs/core/benchmark")[性能测试]。

@@ -7,7 +7,7 @@
     "index": {
       "title": "概览",
       "description": "Remy'a Settings 的功能介绍及当前开发进度。",
-      "sourceHash": "0b43a84dee2383c8"
+      "sourceHash": "c62e40545b49e7d2"
     },
     "install": {
       "title": "安装与更新",
@@ -38,6 +38,11 @@
       "title": "内部机制",
       "description": "Settings 如何与 Core 协作、发现已安装应用以及与系统交互。",
       "sourceHash": "8d1cd72fe72ea650"
+    },
+    "development": {
+      "title": "开发",
+      "description": "仓库布局、摄像头预览桥接、环境准备以及应运行的检查。",
+      "sourceHash": "897c8bc3899de7bb"
     }
   }
 }

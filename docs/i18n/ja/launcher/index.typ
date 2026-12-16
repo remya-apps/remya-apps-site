@@ -26,3 +26,4 @@ Remy'a Launcher は Hyprland 向けのキーボード中心ランチャーです
 
 + #link("/docs/launcher/install")[Launcher をインストール] し、Hyprland で #link("/docs/launcher/install#set-up-keyboard-bindings")[キーに割り当て] ます。
 + #link("/docs/launcher/search")[検索と起動] の使い方を確認してください。
++ #link("/docs/launcher/benchmark")[ベンチマーク] は、このリリースの両方の起動モードと常駐メモリを測ります。

@@ -55,4 +55,6 @@ Páginas registradas para `remya_launcher --settings <page>` (también mostradas
 
 Flutter 3.50.2, Rust 2024, SQLite y gtk-layer-shell. Licenciado bajo PolyForm Noncommercial 1.0.0.
 
+Compilar desde el código fuente se explica en #link("/docs/launcher/development")[Desarrollo].
+
 Código fuente: #link("https://github.com/remya-apps/remya-launcher")[remya-apps/remya-launcher].

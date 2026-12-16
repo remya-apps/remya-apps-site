@@ -25,3 +25,4 @@ Settings は軽量なウィンドウであり、閉じてもバックグラウ�
 - #link("/docs/settings/using-settings")[Settings の使い方] — 全カテゴリと現在利用可能な項目
 - #link("/docs/settings/changelog")[変更履歴]
 - #link("/docs/settings/whats-next")[今後の予定]
+- #link("/docs/settings/development")[開発] — リポジトリ構成と、実行するチェック

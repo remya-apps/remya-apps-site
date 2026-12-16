@@ -7,7 +7,7 @@
     "index": {
       "title": "概览",
       "description": "了解 Screen Capture 的功能与当前开发阶段。",
-      "sourceHash": "9584eb235b5e05d3"
+      "sourceHash": "186cfa3dfd638d58"
     },
     "install": {
       "title": "安装与更新",
@@ -44,6 +44,11 @@
       "description": "Screen Capture 各版本的更新内容。",
       "sourceHash": "9686da1b666fc291"
     },
+    "benchmark": {
+      "title": "性能测试",
+      "description": "发布性能测试的目的、遮罩层启动、内存与 CPU 的测量方式，以及 v0.6.0 的结果。",
+      "sourceHash": "1b9ec37da15910b7"
+    },
     "whats-next": {
       "title": "后续计划",
       "description": "近期更新内容以及后续规划的查阅入口。",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "偏好设置存储、系统依赖、后台服务以及技术栈。",
-      "sourceHash": "cbfe5b1aa7a05f22"
+      "sourceHash": "d5cd6edd27b60299"
+    },
+    "development": {
+      "title": "开发",
+      "description": "技术栈、仓库布局、桥接重新生成、环境准备以及应运行的检查。",
+      "sourceHash": "836b3917a1bd933b"
     }
   }
 }

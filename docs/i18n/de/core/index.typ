@@ -23,4 +23,4 @@ Jede Remy'a-App kommuniziert mit Core statt direkt mit den anderen Apps. So kann
 
 = Nächste Schritte
 
-#link("/docs/core/install")[Installiere Core] und danach die gewünschten Apps über die #link("/docs/start")[Startseite].
+#link("/docs/core/install")[Installiere Core] und danach die gewünschten Apps über die #link("/docs/start")[Startseite]. Das Bauen des Daemons und die Prüfung des Speichers beim Neuladen stehen unter #link("/docs/core/development")[Entwicklung] und #link("/docs/core/benchmark")[Benchmark].

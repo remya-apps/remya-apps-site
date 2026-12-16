@@ -7,7 +7,7 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Launcher y en qué estado se encuentra hoy.",
-      "sourceHash": "5ae6eac76bf366a8"
+      "sourceHash": "c06c28fd962fd20a"
     },
     "install": {
       "title": "Instalar y actualizar",
@@ -44,6 +44,11 @@
       "description": "Qué cambió en cada lanzamiento de Launcher.",
       "sourceHash": "3ce24f57b9ec842e"
     },
+    "benchmark": {
+      "title": "Evaluación",
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque, la memoria y la CPU, y el resultado de la v0.3.0.",
+      "sourceHash": "0e06c568e0914907"
+    },
     "whats-next": {
       "title": "Próximamente",
       "description": "Funciones aplazadas y próximo trabajo tras la v0.3.0.",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Servicios en segundo plano, almacenamiento del portapapeles, dependencias y pila tecnológica.",
-      "sourceHash": "4440e1e28da063ea"
+      "sourceHash": "885a61396722714b"
+    },
+    "development": {
+      "title": "Desarrollo",
+      "description": "Pila, organización del repositorio, preparación y las comprobaciones que hay que ejecutar.",
+      "sourceHash": "fd3c061cfc7b3102"
     }
   }
 }

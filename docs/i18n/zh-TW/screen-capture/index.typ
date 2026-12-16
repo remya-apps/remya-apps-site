@@ -23,3 +23,4 @@ Remy'a Screen Capture 將螢幕截圖、捲動截圖、離線文字辨識、QR �
 
 + 前往 #link("/docs/screen-capture/install")[安裝 Screen Capture]，並在 Hyprland 中 #link("/docs/screen-capture/install#set-up-keyboard-bindings")[設定鍵盤快捷鍵]。
 + 了解 #link("/docs/screen-capture/screenshots")[截圖與編輯器]、#link("/docs/screen-capture/recording")[螢幕錄影]、#link("/docs/screen-capture/color-picker")[取色器] 與 #link("/docs/screen-capture/ruler")[螢幕尺規] 的用法。
++ #link("/docs/screen-capture/benchmark")[效能測試] 會測量這個版本的區域覆蓋層與常駐記憶體。

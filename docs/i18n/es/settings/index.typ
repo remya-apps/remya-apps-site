@@ -25,3 +25,4 @@ Settings es una ventana ligera: cerrarla nunca detiene nada que se esté ejecuta
 - #link("/docs/settings/using-settings")[Usar Settings] — cada categoría y lo que está disponible hoy
 - #link("/docs/settings/changelog")[Registro de cambios]
 - #link("/docs/settings/whats-next")[Próximamente]
+- #link("/docs/settings/development")[Desarrollo] — organización del repositorio y comprobaciones que hay que ejecutar

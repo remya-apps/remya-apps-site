@@ -30,4 +30,4 @@ Other integrations: media uses MPRIS; the tray is a native StatusNotifierItem (S
 
 The notification panel and sidebar use the layer namespaces `top.remya.bar/notifications-panel` and `top.remya.bar/sidebar`; disable Hyprland's `layersIn` animation on them (see #link("/docs/bar/install")[Install & update]).
 
-For command-line flags, settings page IDs, and D-Bus shortcut signals, see #link("/docs/bar/cli")[Command line].
+For command-line flags, settings page IDs, and D-Bus shortcut signals, see #link("/docs/bar/cli")[Command line]. Building from source is on #link("/docs/bar/development")[Development].

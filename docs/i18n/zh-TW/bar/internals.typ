@@ -30,4 +30,4 @@ Bar 使用 Flutter（3.47.9）與 Material Design 3 Expressive 打造，並結�
 
 通知面板與側邊欄分別使用 `top.remya.bar/notifications-panel` 與 `top.remya.bar/sidebar` 圖層命名空間；請停用 Hyprland 套用在它們身上的 `layersIn` 動畫（詳見 #link("/docs/bar/install")[安裝與更新]）。
 
-命令列旗標、設定頁面 ID 與 D-Bus 快捷鍵訊號請參閱 #link("/docs/bar/cli")[命令列]。
+命令列旗標、設定頁面 ID 與 D-Bus 快捷鍵訊號請參閱 #link("/docs/bar/cli")[命令列]。從原始碼建置請見 #link("/docs/bar/development")[開發]。

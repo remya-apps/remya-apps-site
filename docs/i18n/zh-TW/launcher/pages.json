@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "認識 Launcher 的功能與目前進度。",
-      "sourceHash": "5ae6eac76bf366a8"
+      "sourceHash": "c06c28fd962fd20a"
     },
     "install": {
       "title": "安裝與更新",
@@ -44,6 +44,11 @@
       "description": "Launcher 各個版本的變更紀錄。",
       "sourceHash": "3ce24f57b9ec842e"
     },
+    "benchmark": {
+      "title": "效能測試",
+      "description": "發布效能測試的用途、啟動時間、記憶體與 CPU 的測量方式，以及 v0.3.0 的結果。",
+      "sourceHash": "0e06c568e0914907"
+    },
     "whats-next": {
       "title": "後續規劃",
       "description": "v0.3.0 之後延後實作的功能與後續工作。",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "背景服務、剪貼簿儲存方式、相依套件與技術架構。",
-      "sourceHash": "4440e1e28da063ea"
+      "sourceHash": "885a61396722714b"
+    },
+    "development": {
+      "title": "開發",
+      "description": "技術堆疊、儲存庫配置、環境設定，以及要執行的檢查。",
+      "sourceHash": "fd3c061cfc7b3102"
     }
   }
 }

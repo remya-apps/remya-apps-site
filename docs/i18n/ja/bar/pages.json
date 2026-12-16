@@ -7,7 +7,7 @@
     "index": {
       "title": "概要",
       "description": "ワークスペース、メディア、システム統計、天気、カレンダー、タスク、通知、クイック設定を備えた Hyprland 向けの滑らかなステータスバー。",
-      "sourceHash": "cbf667c0643aacb1"
+      "sourceHash": "92a86e31f80c3a37"
     },
     "install": {
       "title": "インストールと更新",
@@ -29,6 +29,11 @@
       "description": "Bar の各リリースにおける変更点。",
       "sourceHash": "7f07b7838167a3e9"
     },
+    "benchmark": {
+      "title": "ベンチマーク",
+      "description": "リリースベンチマークの目的、アイドル時のメモリと CPU の測定方法、v0.5.0 の結果。",
+      "sourceHash": "1328c533da28b3a3"
+    },
     "cli": {
       "title": "コマンドライン",
       "description": "Bar が受け付けるコマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナル。",
@@ -37,7 +42,12 @@
     "internals": {
       "title": "設定と内部構造",
       "description": "Bar が使用するファイル、サービス、依存関係、レイヤー名前空間。",
-      "sourceHash": "14c3d66ba077b154"
+      "sourceHash": "64a56707ee7bc44b"
+    },
+    "development": {
+      "title": "開発",
+      "description": "技術スタック、リポジトリ構成、セットアップ、ブリッジの再生成、実行するチェック。",
+      "sourceHash": "d7f8ce4b1d8f7060"
     }
   }
 }

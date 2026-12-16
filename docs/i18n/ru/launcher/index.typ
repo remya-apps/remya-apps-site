@@ -26,3 +26,4 @@ Remy'a Launcher — это клавиатурный лаунчер для Hyprla
 
 + #link("/docs/launcher/install")[Установите Launcher] и #link("/docs/launcher/install#set-up-keyboard-bindings")[привяжите его к клавишам] в Hyprland.
 + Узнайте, как #link("/docs/launcher/search")[искать и запускать].
++ #link("/docs/launcher/benchmark")[Замер] измеряет оба режима запуска и резидентную память этого релиза.

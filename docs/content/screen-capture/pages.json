@@ -8,10 +8,12 @@
     { "slug": "ruler", "file": "ruler.typ", "title": "Screen ruler", "description": "Measure distances and areas on screen, in logical or physical pixels." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Choose recording, color picker and text recognition behavior, plus the app theme." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Screen Capture release." },
+    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how overlay startup, memory and CPU are measured, and the v0.6.0 result." },
     { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Recent updates and where to find upcoming plans." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [
     { "slug": "cli", "file": "cli.typ", "title": "Command line", "description": "Capture subcommands and the settings and background flags." },
-    { "slug": "internals", "file": "internals.typ", "title": "Configuration & internals", "description": "Preference storage, dependencies, background service and tech stack." }
+    { "slug": "internals", "file": "internals.typ", "title": "Configuration & internals", "description": "Preference storage, dependencies, background service and tech stack." },
+    { "slug": "development", "file": "development.typ", "title": "Development", "description": "Stack, repository layout, bridge regeneration, setup and the checks to run." }
   ] }
 ] }

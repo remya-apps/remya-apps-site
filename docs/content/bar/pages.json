@@ -33,6 +33,12 @@
           "file": "changelog.typ",
           "title": "Changelog",
           "description": "What changed in each Bar release."
+        },
+        {
+          "slug": "benchmark",
+          "file": "benchmark.typ",
+          "title": "Benchmark",
+          "description": "Why the release benchmark exists, how idle memory and CPU are measured, and the v0.5.0 result."
         }
       ]
     },
@@ -51,6 +57,12 @@
           "file": "internals.typ",
           "title": "Configuration & internals",
           "description": "Files, services, dependencies and layer namespaces Bar uses."
+        },
+        {
+          "slug": "development",
+          "file": "development.typ",
+          "title": "Development",
+          "description": "Stack, repository layout, setup, bridge regeneration and the checks to run."
         }
       ]
     }

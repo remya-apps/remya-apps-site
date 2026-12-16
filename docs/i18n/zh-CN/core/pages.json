@@ -7,7 +7,7 @@
     "index": {
       "title": "概览",
       "description": "每个 Remy'a 应用都依赖的后台服务：只需安装一次，无需打开任何窗口。",
-      "sourceHash": "d8a752b2c393a45d"
+      "sourceHash": "2b528ac934d53125"
     },
     "install": {
       "title": "安装与更新",
@@ -38,6 +38,16 @@
       "title": "D-Bus 与文件",
       "description": "Core 安装文件的位置、注册的服务以及写入的 Hyprland 配置文件。",
       "sourceHash": "58e128895bda8d87"
+    },
+    "benchmark": {
+      "title": "性能测试",
+      "description": "`remyad` 的重新加载内存检查，以及各应用使用的共用启动与常驻测量。",
+      "sourceHash": "a061f88e8f43679f"
+    },
+    "development": {
+      "title": "开发",
+      "description": "如何构建守护进程与 CLI、NixOS shell，以及应运行的检查。",
+      "sourceHash": "3653edb5ced73fc1"
     }
   }
 }

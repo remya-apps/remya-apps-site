@@ -37,3 +37,4 @@ Bar 专为希望开箱即用、拥有精致体验而不必自己用脚本拼凑�
 
 + #link("/docs/bar/install")[安装 Bar]（以及 Core），并 #link("/docs/bar/install#set-up-keyboard-bindings")[配置快捷键绑定] 以呼出快捷设置和音量、亮度浮层。
 + 阅读 #link("/docs/bar/using-bar")[使用 Bar] 了解各部分功能，然后在 #link("/docs/bar/settings")[设置] 中按个人喜好调整。
++ #link("/docs/bar/benchmark")[性能测试] 是本版本空闲时的内存与 CPU。

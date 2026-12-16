@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "認識 Screen Capture 的功能與目前進度。",
-      "sourceHash": "9584eb235b5e05d3"
+      "sourceHash": "186cfa3dfd638d58"
     },
     "install": {
       "title": "安裝與更新",
@@ -44,6 +44,11 @@
       "description": "Screen Capture 各個版本的變更紀錄。",
       "sourceHash": "9686da1b666fc291"
     },
+    "benchmark": {
+      "title": "效能測試",
+      "description": "發布效能測試的用途、覆蓋層啟動時間、記憶體與 CPU 的測量方式，以及 v0.6.0 的結果。",
+      "sourceHash": "1b9ec37da15910b7"
+    },
     "whats-next": {
       "title": "後續規劃",
       "description": "近期更新內容與未來開發計畫一覽。",
@@ -57,7 +62,12 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "偏好設定儲存方式、相依套件、背景服務與技術架構。",
-      "sourceHash": "cbfe5b1aa7a05f22"
+      "sourceHash": "d5cd6edd27b60299"
+    },
+    "development": {
+      "title": "開發",
+      "description": "技術堆疊、儲存庫配置、橋接程式碼重新產生、環境設定，以及要執行的檢查。",
+      "sourceHash": "836b3917a1bd933b"
     }
   }
 }

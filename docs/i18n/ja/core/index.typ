@@ -23,4 +23,4 @@ Remy'a Core は、すべての Remy'a アプリが必要とするバックグラ
 
 = 次のステップ
 
-#link("/docs/core/install")[Core をインストール] し、#link("/docs/start")[はじめにページ] から使いたいアプリをインストールしてください。
+#link("/docs/core/install")[Core をインストール] し、#link("/docs/start")[はじめにページ] から使いたいアプリをインストールしてください。デーモンのビルドと、再読み込み時のメモリ確認は、#link("/docs/core/development")[開発] と #link("/docs/core/benchmark")[ベンチマーク] にあります。

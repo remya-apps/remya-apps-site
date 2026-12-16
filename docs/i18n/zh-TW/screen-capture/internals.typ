@@ -46,4 +46,6 @@
 
 Flutter 3.50.2、Rust 2024、GPU Screen Recorder、libmpv 與 FFmpeg。採用 PolyForm Noncommercial 1.0.0 授權條款。
 
+從原始碼建置（包含重新產生橋接程式碼）請見 #link("/docs/screen-capture/development")[開發]。
+
 原始碼：#link("https://github.com/remya-apps/remya-screen-capture")[remya-apps/remya-screen-capture]。

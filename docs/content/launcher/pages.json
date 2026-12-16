@@ -8,10 +8,12 @@
     { "slug": "clipboard", "file": "clipboard.typ", "title": "Clipboard history", "description": "Browse, pin and reuse everything you copied." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Adjust clipboard, emoji, file search, web and theme options." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Launcher release." },
+    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how startup, memory and CPU are measured, and the v0.3.0 result." },
     { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Deferred features and upcoming work after v0.3.0." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [
     { "slug": "cli", "file": "cli.typ", "title": "Command line", "description": "Every command-line option Launcher accepts." },
-    { "slug": "internals", "file": "internals.typ", "title": "Configuration & internals", "description": "Background services, clipboard storage, dependencies and tech stack." }
+    { "slug": "internals", "file": "internals.typ", "title": "Configuration & internals", "description": "Background services, clipboard storage, dependencies and tech stack." },
+    { "slug": "development", "file": "development.typ", "title": "Development", "description": "Stack, repository layout, setup and the checks to run." }
   ] }
 ] }

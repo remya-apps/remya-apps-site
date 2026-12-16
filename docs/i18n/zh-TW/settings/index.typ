@@ -25,3 +25,4 @@ Settings 本身是一個輕量視窗：關閉它絕對不會停止任何在背�
 - #link("/docs/settings/using-settings")[使用 Settings] — 所有分類與目前可用功能一覽
 - #link("/docs/settings/changelog")[更新日誌]
 - #link("/docs/settings/whats-next")[後續規劃]
+- #link("/docs/settings/development")[開發]，說明儲存庫配置與要執行的檢查

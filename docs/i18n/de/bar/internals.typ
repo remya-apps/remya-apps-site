@@ -30,4 +30,4 @@ Weitere Integrationen: Medien nutzen MPRIS; das Tray ist ein nativer StatusNotif
 
 Das Benachrichtigungspanel und die Seitenleiste verwenden die Layer-Namespaces `top.remya.bar/notifications-panel` und `top.remya.bar/sidebar`; deaktiviere Hyprlands `layersIn`-Animation für sie (siehe #link("/docs/bar/install")[Installation & Updates]).
 
-Befehlszeilen-Flags, Seiten-IDs der Einstellungen und D-Bus-Tastenkürzelsignale findest du unter #link("/docs/bar/cli")[Befehlszeile].
+Befehlszeilen-Flags, Seiten-IDs der Einstellungen und D-Bus-Tastenkürzelsignale findest du unter #link("/docs/bar/cli")[Befehlszeile]. Das Bauen aus dem Quellcode steht unter #link("/docs/bar/development")[Entwicklung].

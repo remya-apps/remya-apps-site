@@ -37,3 +37,4 @@ Bar richtet sich an alle, die Hyprland nutzen und eine ausgereifte, sofort einsa
 
 + #link("/docs/bar/install")[Installiere Bar] (und Core) und #link("/docs/bar/install#set-up-keyboard-bindings")[richte die Tastenkombinationen] für Schnelleinstellungen, Lautstärke und Helligkeit ein.
 + Lies #link("/docs/bar/using-bar")[Bar verwenden] für einen Rundgang und passe danach alles in den #link("/docs/bar/settings")[Einstellungen] an.
++ Der #link("/docs/bar/benchmark")[Benchmark] ist der Arbeitsspeicher und die CPU dieses Releases im Leerlauf.
