@@ -141,6 +141,8 @@ export const ru: Messages = {
     codeCopied: "Скопировано!",
     codeCopyFailed: "Ошибка копирования",
     codeCopyAriaTemplate: "Копировать код {lang}",
+    copyPageSource: "Копировать страницу в Typst",
+    pageSource: "Исходный код Typst",
     dataTableAriaLabel: "Таблица данных",
     tabDefaultTemplate: "Вкладка {index}",
     translationOutdated: "Этот перевод может быть устаревшим: английская страница изменилась после перевода.",

@@ -141,6 +141,8 @@ export const de: Messages = {
     codeCopied: "Kopiert!",
     codeCopyFailed: "Kopieren fehlgeschlagen",
     codeCopyAriaTemplate: "{lang}-Code kopieren",
+    copyPageSource: "Seite als Typst kopieren",
+    pageSource: "Typst-Quelltext",
     dataTableAriaLabel: "Datentabelle",
     tabDefaultTemplate: "Tab {index}",
     translationOutdated: "Diese Übersetzung ist möglicherweise veraltet. Die englische Seite wurde seit der Übersetzung geändert.",

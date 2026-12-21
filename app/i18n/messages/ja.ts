@@ -141,6 +141,8 @@ export const ja: Messages = {
     codeCopied: "コピー完了",
     codeCopyFailed: "コピー失敗",
     codeCopyAriaTemplate: "{lang} コードをコピー",
+    copyPageSource: "ページを Typst でコピー",
+    pageSource: "Typst ソース",
     dataTableAriaLabel: "データテーブル",
     tabDefaultTemplate: "タブ {index}",
     translationOutdated: "この翻訳は古くなっている可能性があります。翻訳後に英語版のページが更新されました。",

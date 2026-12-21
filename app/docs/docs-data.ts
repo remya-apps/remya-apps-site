@@ -52,6 +52,13 @@ export const docHref = (
   locale: Locale = DEFAULT_LOCALE,
 ) => localizeHref(locale, "/docs/" + collection + (page === "index" ? "" : "/" + page));
 
+/** Where a page's Typst source is served, as plain text: its address plus .typ, index included. */
+export const docSourceHref = (
+  collection: string,
+  page: string,
+  locale: Locale = DEFAULT_LOCALE,
+) => localizeHref(locale, `/docs/${collection}/${page}.typ`);
+
 export const allCollections = (locale: Locale = DEFAULT_LOCALE) =>
   docsBuild(locale).collections;
 

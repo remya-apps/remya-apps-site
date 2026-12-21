@@ -140,6 +140,8 @@ export const zhTW: Messages = {
     codeCopied: "已複製！",
     codeCopyFailed: "複製失敗",
     codeCopyAriaTemplate: "複製 {lang} 程式碼",
+    copyPageSource: "複製本頁 Typst 原文",
+    pageSource: "Typst 原文",
     dataTableAriaLabel: "資料表格",
     tabDefaultTemplate: "分頁 {index}",
     translationOutdated: "此譯文可能已過時：英文原文在翻譯後有更新。",

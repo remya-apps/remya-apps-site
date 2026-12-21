@@ -42,6 +42,11 @@ next-env.d.ts
 
 # generated Typst documentation
 /docs/.generated/
+# Typst sources and llms.txt, written by scripts/build-docs.mjs
+/public/docs/
+/public/*/docs/
+/public/components.typ
+/public/llms.txt
 .claude
 
 # generated app icon palettes

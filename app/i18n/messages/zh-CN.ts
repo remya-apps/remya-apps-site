@@ -136,6 +136,8 @@ export const zhCN: Messages = {
     codeCopied: "已复制！",
     codeCopyFailed: "复制失败",
     codeCopyAriaTemplate: "复制 {lang} 代码",
+    copyPageSource: "复制本页 Typst 原文",
+    pageSource: "Typst 原文",
     dataTableAriaLabel: "数据表",
     tabDefaultTemplate: "标签页 {index}",
     translationOutdated: "此译文可能已过时：英文原文在翻译后有更新。",

@@ -125,6 +125,8 @@ export type Messages = {
     codeCopied: string;
     codeCopyFailed: string;
     codeCopyAriaTemplate: string;
+    copyPageSource: string;
+    pageSource: string;
     dataTableAriaLabel: string;
     tabDefaultTemplate: string;
     translationOutdated: string;

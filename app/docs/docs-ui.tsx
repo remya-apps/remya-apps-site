@@ -237,6 +237,49 @@ export function DocsSearch({
   );
 }
 
+const sourceActionClass =
+  "state-layer inline-flex h-9 cursor-pointer items-center gap-2 rounded-full border-0 bg-transparent px-3 text-label-l font-medium text-on-surface-variant no-underline hover:text-on-surface";
+
+/** Copies the page's Typst source, or opens it as plain text, for reading or for an AI agent. */
+export function DocsSourceActions({
+  href,
+  labels,
+}: {
+  href: string;
+  labels: { copy: string; copied: string; copyFailed: string; source: string };
+}) {
+  const [state, setState] = useState<string>();
+  return (
+    <div className="flex flex-wrap items-center gap-1">
+      <button
+        className={sourceActionClass}
+        type="button"
+        onClick={async () => {
+          try {
+            const text = fetch(href).then((response) => {
+              if (!response.ok) throw new Error(response.statusText);
+              return response.text();
+            });
+            // Safari wants the write to start within the click, so the text is a promise.
+            await navigator.clipboard.write([new ClipboardItem({ "text/plain": text })]);
+            setState(labels.copied);
+          } catch {
+            setState(labels.copyFailed);
+          }
+          window.setTimeout(() => setState(undefined), 1600);
+        }}
+      >
+        <Icon name={state === labels.copied ? "check" : "copy"} className="size-4.5" />
+        <span aria-live="polite">{state ?? labels.copy}</span>
+      </button>
+      <a className={sourceActionClass} href={href} type="text/plain">
+        <Icon name="code" className="size-4.5" />
+        {labels.source}
+      </a>
+    </div>
+  );
+}
+
 export function DocsEnhancements({ labels }: { labels: DocsEnhancementLabels }) {
   useEffect(() => {
     const article = document.querySelector(".docs-typst-content");

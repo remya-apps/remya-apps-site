@@ -39,7 +39,13 @@ export function SiteShell({
   const htmlLang = LOCALES[locale].htmlLang;
 
   return (
-    <html lang={htmlLang} className={brandFont.variable} suppressHydrationWarning>
+    // Jumps within a page glide; Next.js turns that off while it changes pages.
+    <html
+      lang={htmlLang}
+      className={brandFont.variable}
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
       <head>
         <meta name="color-scheme" content="light dark" suppressHydrationWarning />
         <script dangerouslySetInnerHTML={{ __html: restoreTheme }} />

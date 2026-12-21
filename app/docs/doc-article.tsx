@@ -13,10 +13,11 @@ import {
   collectionBySlug,
   docHref,
   docPage,
+  docSourceHref,
   orderedPages,
   type TranslationStatus,
 } from "./docs-data";
-import { DocsEnhancements } from "./docs-ui";
+import { DocsEnhancements, DocsSourceActions } from "./docs-ui";
 import { Icon } from "./icons";
 
 export function docMetadata(
@@ -31,7 +32,11 @@ export function docMetadata(
   return {
     title: slug === "index" ? collection.title : page.title,
     description: slug === "index" ? collection.description : page.description,
-    alternates: { languages: alternateLanguages(path) },
+    alternates: {
+      languages: alternateLanguages(path),
+      // The page as Typst source, for AI agents and other readers of plain text.
+      types: { "text/plain": docSourceHref(collectionSlug, slug, locale) },
+    },
   };
 }
 
@@ -99,7 +104,8 @@ export function DocArticle({
 
   return (
     <>
-      <nav className="mt-4 mb-6" aria-label={t.docs.breadcrumbAriaLabel}>
+      <div className="mt-4 mb-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+      <nav aria-label={t.docs.breadcrumbAriaLabel}>
         <ol className="m-0 flex list-none flex-wrap items-center gap-1 p-0 text-label-l text-on-surface-variant">
           <li>
             <Link
@@ -136,6 +142,16 @@ export function DocArticle({
           )}
         </ol>
       </nav>
+      <DocsSourceActions
+        href={docSourceHref(collectionSlug, slug, locale)}
+        labels={{
+          copy: t.docs.copyPageSource,
+          copied: t.docs.codeCopied,
+          copyFailed: t.docs.codeCopyFailed,
+          source: t.docs.pageSource,
+        }}
+      />
+      </div>
       <div className="grid grid-cols-[minmax(0,1fr)_13rem] gap-[clamp(1rem,3vw,2.5rem)] [@media(width<=1050px)]:grid-cols-1">
         <article className="min-w-0 max-w-[75ch] text-body-l">
           {/* Only repository-owned .typ files are compiled: never pass untrusted HTML here. */}

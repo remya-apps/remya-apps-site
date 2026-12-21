@@ -8,12 +8,13 @@
 // English HTML for the rest. Pages record their translation status so the site
 // can flag outdated and untranslated pages; see scripts/docs-sources.mjs.
 import { execFile } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { promisify } from "node:util";
 import {
   ALL_LOCALES,
   SOURCE_LOCALE,
+  TRANSLATION_LOCALES,
   docsRoot,
   pagesOf,
   readEnglishDocs,
@@ -26,6 +27,11 @@ import {
 const execFileAsync = promisify(execFile);
 
 const DOCS_BUILD_VERSION = 4;
+const SITE = "https://apps.remya.top";
+// Typst sources and llms.txt go here, for readers of plain text such as AI agents.
+const publicRoot = join(root, "public");
+const sourcePath = (locale, collection, page) =>
+  join(publicRoot, locale === SOURCE_LOCALE ? "" : locale, "docs", collection, `${page}.typ`);
 
 const { apps } = readJson(join(docsRoot, "apps.json"));
 const hiddenAppSlugs = new Set(apps.filter((app) => app.published === false).map((app) => app.slug));
@@ -180,6 +186,10 @@ const localeBuilds = targetLocales.map((locale) => {
   };
 });
 
+for (const locale of targetLocales) {
+  rmSync(join(publicRoot, locale === SOURCE_LOCALE ? "" : locale, "docs"), { recursive: true, force: true });
+}
+
 const localeTasks = [];
 const builtPages = new Map();
 for (const { locale, collections } of localeBuilds) {
@@ -195,6 +205,10 @@ for (const { locale, collections } of localeBuilds) {
             ? await compileTypst(page.source, locale, `${locale}/${collection.slug}/${page.file}`)
             : englishHtml.get(pageKey(collection.slug, page.slug));
           if (!translated) html = localizeInternalLinks(html, locale);
+          // The source the reader sees: English where the page is not translated.
+          const sourceFile = sourcePath(locale, collection.slug, page.slug);
+          mkdirSync(dirname(sourceFile), { recursive: true });
+          copyFileSync(page.source, sourceFile);
           if (translated && collection.slug === "start" && page.slug === "index" && hiddenAppSlugs.has("screen-locker")) {
             html = stripHiddenLockerMentions(html);
           }
@@ -248,6 +262,30 @@ for (const { locale, collections, issues } of localeBuilds) {
   }
   console.log(`docs [${locale}]: compiled ${summary}.`);
   for (const issue of issues) console.warn(`docs [${locale}]: warning: ${issue}`);
+}
+
+// https://llmstxt.org
+if (targetLocales.includes(SOURCE_LOCALE)) {
+  copyFileSync(join(docsRoot, "components.typ"), join(publicRoot, "components.typ"));
+  const translations = TRANSLATION_LOCALES.map((locale) => `/${locale}/`).join(", ");
+  const sections = english.map(({ slug, title, description, groups }) => {
+    const links = pagesOf({ groups }).map(
+      (page) => `- [${page.title}](${SITE}/docs/${slug}/${page.slug}.typ): ${page.description}`,
+    );
+    return `## ${title}\n\n${description}\n\n${links.join("\n")}`;
+  });
+  // The summary is the site's tagline, siteDescription in app/i18n/messages/en.ts.
+  writeFileSync(
+    join(publicRoot, "llms.txt"),
+    `# Remy'a apps
+
+> Desktop apps for Linux and Hyprland.
+
+These docs are written in Typst. Each link below is the Typst source of a page, as plain text; the same page as HTML is at that address without \`.typ\`, and an \`index\` page is at the address of its folder. Pages import ${SITE}/components.typ. Translations have the same paths under ${translations}; English is the reference.
+
+${sections.join("\n\n")}
+`,
+  );
 }
 
 if (localeBuilds.some(({ locale }) => locale !== SOURCE_LOCALE)) {
