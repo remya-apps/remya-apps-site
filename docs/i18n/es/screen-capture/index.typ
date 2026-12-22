@@ -12,7 +12,7 @@ Remy'a Screen Capture reúne capturas de pantalla, captura con desplazamiento, r
 
 = Aspectos destacados
 
-- *Todo tipo de capturas*: una región personalizada, una sola ventana, la pantalla bajo el puntero o una página larga capturada mediante desplazamiento automático.
+- *Todo tipo de capturas*: una región personalizada, una sola ventana, la pantalla bajo el puntero o una página larga capturada mediante desplazamiento automático o a mano.
 - *Nada se escapa*: la pantalla se congela en el instante en que pulsas el atajo, de modo que los menús y los efectos al pasar el puntero permanecen en la captura.
 - *Herramientas integradas y editor*: anota, recorta, reconoce texto o escanea códigos QR y luego copia o guarda sin salir de la aplicación. El reconocimiento de texto se ejecuta sin conexión.
 - *Grabación de pantalla*: graba con audio del sistema y un micrófono elegido, dibuja en pantalla mientras grabas y luego recorta y exporta a MP4, WebM, GIF o MKV.

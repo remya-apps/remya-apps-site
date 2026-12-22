@@ -10,13 +10,21 @@ Pulsa tu atajo de captura de pantalla. La pantalla se congela de inmediato, así
 - *Ventana*: elige una sola ventana. Un clic la copia y #kbd("Enter") la abre en el editor.
 - *Texto*: arrastrar copia el texto reconocido. Un clic lee la ventana bajo el puntero, o toda la pantalla si no hay ventana. Mantén #kbd("Shift") para ajustar la selección y luego elige *Extraer texto*.
 - *Código QR*: arrastrar escanea de inmediato. Un clic escanea la ventana. El texto decodificado se copia, y un único enlace `http` o `https` ofrece *Abrir*. Mantén #kbd("Shift") y luego *Escanear QR* para ajustar primero.
-- *Desplazamiento*: selecciona una región y luego elige *Desplazamiento*; Screen Capture desplazará hacia abajo automáticamente y unirá las partes en una sola imagen larga.
+- *Desplazamiento*: selecciona una región y luego elige *Desplazamiento*. Screen Capture puede desplazar la página por ti, o puedes desplazarla a mano, y une las partes en una sola imagen larga.
 
 Pulsa #kbd("Tab") para rotar entre Región, Ventana, Texto y Código QR. Después de arrastrar una región con el botón izquierdo, elige *Copiar* (#kbd("Ctrl") + #kbd("C")), *Editar* (#kbd("Enter")) o *Desplazamiento*.
 
 `remya_screen_capture screen` captura la pantalla bajo el puntero y abre la barra de resultado (copiar, guardar o editar) sin la superposición.
 
 Para ajustar con precisión una selección, mantén #kbd("Shift") mientras arrastras para conservar la relación de aspecto, o mueve sus bordes 1 píxel con las teclas de flecha, o 10 píxeles con #kbd("Shift") + teclas de flecha.
+
+= Captura con desplazamiento
+
+Después de elegir *Desplazamiento*, el panel empieza en modo automático. La superposición deja el puntero fuera de la captura. Haz clic en la selección para elegir dónde gira la rueda. Si mueves o usas el puntero, el desplazamiento automático se pausa hasta que te detienes.
+
+Elige *Desplazar a mano*, o pulsa #kbd("M"), para desplazar la página tú mismo. Desplázate hacia abajo en la selección. Si te pasas, desplázate un poco hacia atrás hasta que el contenido vuelva a alinearse. Pulsa #kbd("M") de nuevo para volver al desplazamiento automático.
+
+Pulsa #kbd("Enter") o elige *Listo* para conservar la imagen. #kbd("Esc") vuelve atrás.
 
 = Anotar y recortar
 

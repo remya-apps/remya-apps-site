@@ -13,8 +13,8 @@ Drücke #kbd("Ctrl") + #kbd("5") oder tippe `=`, um den Taschenrechner zu öffne
 - Ganzzahlen in verschiedenen Zahlensystemen, Bitbreiten und Vorzeichenmodi.
 - Prüfen, wie eine Zahl als FP32, FP16 oder BF16 gespeichert wird.
 - Zeitzonenumrechnungen.
-- Datumsrechnung: eine Dauer addieren oder subtrahieren (`today + 2 weeks 3 days`) oder zwei Daten vergleichen (`today - 2025-01-01`).
-- Währungswechselkurse der Europäischen Zentralbank (werden nur auf ausdrückliche Aktualisierung abgerufen).
+- Datumsrechnung: eine Dauer addieren oder subtrahieren (`today + 2 weeks 3 days`), mit Klammern gruppieren (`today - (2 weeks + 3 days)`), zwei Daten vergleichen (`today - 2025-01-01` oder `days until 2027-01-01`) und Formulierungen wie `3 days ago`, `in 2 weeks`, `3 weeks after Mar 20 2026` oder chinesische Formen wie `3天后` nutzen.
+- Währungswechselkurse der Europäischen Zentralbank. Fehlen Kurse oder sind sie veraltet, ruft Launcher sie in dieser Sitzung einmal ab und zeigt das Ergebnis, sobald sie eintreffen. Eine fehlgeschlagene Aktualisierung behält die letzten nutzbaren Kurse; du kannst weiterhin mit *Aktualisieren* oder #kbd("Ctrl") + #kbd("R") aktualisieren. Währungsergebnisse zeigen Flaggen neben den Codes. Ein gerundeter Betrag ist mit `approx.` nach der Zahl gekennzeichnet. Kurs und EZB-Datum stehen auf zwei Zeilen unter dem Ergebnis.
 
 Launcher wählt den Berechnungstyp anhand dessen, was du tippst. Hefte Mathematik, Einheiten, Währung, Datum oder Bits an, wenn die nächste Eingabe in diesem Typ bleiben soll. Ein angehefteter Verlaufseintrag bleibt angeheftet, nachdem du Launcher schließt und wieder öffnest.
 

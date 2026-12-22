@@ -25,21 +25,21 @@ Screen Capture 儲存庫中的 `benchmark/run.py` 負責上限。計時與取樣
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.6.0
+= v0.7.0
 
-2026-12-16 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。這次執行通過。每項啟動數字都是 10 次開啟的中位數。
+2026-12-22 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。每項啟動數字都是 10 次開啟的中位數。這個版本的上限是 500 ms、100 MiB 與 1% CPU。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [說明]),
-  [隨需啟動], [1352 ms], [1500 ms], [每次開啟都是新的處理程序，快速啟動關閉。],
-  [常駐], [966 ms], [1050 ms], [由預熱處理程序回應，涵蓋每一台顯示器。],
-  [記憶體], [101 MiB], [130 MiB], [預熱應用程式在 60 秒閒置期間的 PSS 中位數。],
-  [CPU], [單一核心的 0.0%], [1%], [該時間窗內預熱單元的平均 CPU。],
+  [隨需啟動], [591 ms], [500 ms], [每次開啟都是新的處理程序，快速啟動關閉。],
+  [常駐], [528 ms], [500 ms], [由預熱處理程序回應，涵蓋每一台顯示器。],
+  [記憶體], [64 MiB], [100 MiB], [預熱應用程式在 60 秒閒置期間的 PSS 中位數。],
+  [CPU], [單一核心的 0.1%], [1%], [該時間窗內預熱單元的平均 CPU。],
 )
 
-開啟快速啟動時，區域覆蓋層會在 966 ms 內開啟；閒置時維持 101 MiB 常駐，CPU 為單一核心的 0.0%。隨需啟動則為 1352 ms。
+開啟快速啟動時，區域覆蓋層會在 528 ms 內開啟；閒置時維持 64 MiB 常駐，CPU 為單一核心的 0.1%。隨需啟動則為 591 ms。
 
-已提交的紀錄是 #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`]，包含每個樣本與套件的 SHA-256。
+已提交的紀錄是 #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`]，包含每個樣本與套件的 SHA-256。
 
 環境設定與其他檢查在 #link("/docs/screen-capture/development")[開發] 頁面。

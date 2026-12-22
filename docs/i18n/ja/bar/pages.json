@@ -7,17 +7,17 @@
     "index": {
       "title": "概要",
       "description": "ワークスペース、メディア、システム統計、天気、カレンダー、タスク、通知、クイック設定を備えた Hyprland 向けの滑らかなステータスバー。",
-      "sourceHash": "92a86e31f80c3a37"
+      "sourceHash": "9a5b970b6c347ba2"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Bar をインストールし、自動起動と Hyprland のキーバインドを設定する方法。",
-      "sourceHash": "35c1d065d2af0808"
+      "sourceHash": "adb4811872250006"
     },
     "using-bar": {
       "title": "Bar の使い方",
       "description": "バーの各部分の表示内容と、パネル・クイック設定・ポップアップでできること。",
-      "sourceHash": "09efdecc88dcd6ae"
+      "sourceHash": "71ee9d6340fdbe0d"
     },
     "settings": {
       "title": "設定",
@@ -27,27 +27,27 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Bar の各リリースにおける変更点。",
-      "sourceHash": "7f07b7838167a3e9"
+      "sourceHash": "89d4cf2e1d084fd1"
     },
     "benchmark": {
       "title": "ベンチマーク",
-      "description": "リリースベンチマークの目的、アイドル時のメモリと CPU の測定方法、v0.5.0 の結果。",
-      "sourceHash": "1328c533da28b3a3"
+      "description": "リリースベンチマークの目的、アイドル時のメモリと CPU の測定方法、v0.6.0 の結果。",
+      "sourceHash": "09e3082677e54a23"
     },
     "cli": {
       "title": "コマンドライン",
       "description": "Bar が受け付けるコマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナル。",
-      "sourceHash": "2cd126e0670378f0"
+      "sourceHash": "f76d60f59500b855"
     },
     "internals": {
       "title": "設定と内部構造",
       "description": "Bar が使用するファイル、サービス、依存関係、レイヤー名前空間。",
-      "sourceHash": "64a56707ee7bc44b"
+      "sourceHash": "82210d272c273e1f"
     },
     "development": {
       "title": "開発",
       "description": "技術スタック、リポジトリ構成、セットアップ、ブリッジの再生成、実行するチェック。",
-      "sourceHash": "d7f8ce4b1d8f7060"
+      "sourceHash": "010f8b5388376643"
     }
   }
 }

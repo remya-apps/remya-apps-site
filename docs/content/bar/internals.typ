@@ -17,14 +17,14 @@ Installing:
 - registers Bar's preference schema with Core at `$XDG_DATA_HOME/remya/apps/remya-bar.json` (preferences are read through Core as `AppPreferences('remya-bar')`);
 - enables the user unit `top.remya.bar.service` under `graphical-session.target`.
 
-Notification history is stored in SQLite.
+Notification history is stored in SQLite. Shelf state is `$XDG_STATE_HOME/remya/bar/shelf.json`. Pasted images live in `shelf-images/` beside it and are removed after they leave the shelf and undo can no longer restore them.
 
 = Dependencies
 
 - *Required*: `gtk-layer-shell` (dynamically linked, LGPL), `wayland`, `libxkbcommon`, `sqlite`, `inter-font`, `noto-fonts-cjk`, `networkmanager`, `bluez`, and Remy'a Core.
 - *Optional*: `nvidia-utils` (`libnvidia-ml.so.1`, used through NVML for NVIDIA GPU metrics) and `codexbar-cli` (the `codexbar` binary, for AI quota rings).
 
-Other integrations: media uses MPRIS; the tray is a native StatusNotifierItem (SNI) host and DBusMenu client; software dimming uses `hyprsunset`; Google Calendar, Google Tasks and Google profile picture sync use Core's Google OAuth integration.
+Other integrations: media uses MPRIS; the tray is a native StatusNotifierItem (SNI) host and DBusMenu client; software dimming uses `hyprsunset`; Google Calendar, Google Tasks and Google profile picture sync use Core's Google OAuth integration; Quick Settings can toggle Core automatic brightness from the brightness slider.
 
 = Layer namespaces & CLI
 

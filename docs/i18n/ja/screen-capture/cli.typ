@@ -7,7 +7,7 @@
 #table(
   columns: 2,
   table.header([コマンド], [動作]),
-  [`remya_screen_capture` / `region`], [領域オーバーレイを開きます。左ドラッグのあと、Copy、Edit、Scrolling を選べます。クリックすると画面全体をコピーします。],
+  [`remya_screen_capture` / `region`], [領域オーバーレイを開きます。左ドラッグのあと、Copy、Edit、Scrolling を選べます。スクロールは自動または手動です。クリックすると画面全体をコピーします。],
   [`remya_screen_capture window`], [ウィンドウモードでオーバーレイを開きます。],
   [`remya_screen_capture text`], [領域を選択してそのテキストをコピーするか、ウィンドウをクリックします。],
   [`remya_screen_capture qr`], [領域を選択して QR コードを読み取るか、ウィンドウをクリックします。],

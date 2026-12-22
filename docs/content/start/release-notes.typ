@@ -4,6 +4,31 @@
 
 Release history across the whole suite, newest first. Each app also has its own changelog: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- Scrolling capture can scroll by hand. Automatic scrolling keeps the pointer out of the shot and pauses while you use the pointer.
+- The region overlay opens faster, and fast startup uses less idle memory.
+- Requires Core `v0.6.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Release notes], #link("/docs/screen-capture")[Screen Capture docs]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- Grouped and natural-language dates, exchange rates that refresh when they are missing or stale, a search query that stays when you switch scopes, and symbols found by everyday and LaTeX names.
+- Requires Core `v0.6.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Release notes], #link("/docs/launcher")[Launcher docs]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- Paste a clipboard image onto the shelf, edit staged text, and open a file's location. The Quick Settings brightness slider can turn automatic brightness on or off.
+- Weather-matched colors follow the condition glyphs. Cloudy and fog keep the app theme.
+- Requires Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Release notes], #link("/docs/bar")[Bar docs]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- Automatic brightness can follow the light on each supported display. It is off until you turn it on.
+- Theme and appearance updates are less likely to stay blocked.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Release notes], #link("/docs/core")[Core docs]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

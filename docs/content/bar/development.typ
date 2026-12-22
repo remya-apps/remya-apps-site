@@ -6,7 +6,7 @@ How the Bar repository is put together, what you need to build it, and which che
 
 = Stack
 
-- *Flutter* is pinned to 3.47.9 with FVM, and the UI is Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 can crash while presenting a Wayland frame with Mesa EGL. Do not bump the pin until #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] has been run on a live Hyprland session.
+- *Flutter* is pinned to 3.47.9 with FVM, and the UI is Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 can crash while presenting a Wayland frame with Mesa EGL. Do not bump the pin until #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] has been run on a live Hyprland session.
 - *Rust* is the 2024 edition, in a Cargo workspace at the repository root, on the channel in `rust-toolchain.toml`.
 - *`flutter_rust_bridge` 2.13.0* connects two handwritten crates to Flutter: `remya_bar_hyprland` (Hyprland IPC) and `remya_bar_system` (cached `/proc`, sysfs, GPU and MPRIS). Generated bridge code is not edited by hand.
 - *GTK and `gtk-layer-shell`* own the per-monitor bar windows, the floating `BarPopup` hosts, and the standalone `--settings` window. The layer-shell library is LGPL and stays dynamically linked.
@@ -39,7 +39,7 @@ Arch packages used to build and run:
   table.header([Packages], [Used for]),
   [`gtk-layer-shell`, `wayland`, `libxkbcommon`, `wayland-protocols`], [Layer-shell surfaces, input, and `wayland-scanner`.],
   [`sqlite`], [Notification history.],
-  [`wl-clipboard`], [Optional. Copy and paste on the shelf.],
+  [`wl-clipboard`], [Optional. Copy and paste on the shelf, including clipboard images.],
   [`inter-font`, `noto-fonts-cjk`], [UI type and CJK fallback. CJK is optional at build time.],
   [`networkmanager`, `bluez`], [Quick Settings network and Bluetooth toggles.],
   [`nvidia-utils`], [Optional. `libnvidia-ml.so.1` for NVIDIA GPU metrics.],

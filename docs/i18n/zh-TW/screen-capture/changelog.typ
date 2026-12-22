@@ -2,6 +2,14 @@
 
 #title[更新日誌]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- 捲動截圖可以手動捲動。按 #kbd("M") 或選擇 *手動捲動*，捲動頁面，再選擇 *完成*。
+- 自動捲動會讓指標不進入擷取畫面，在您使用指標時暫停，並讓您點擊滾輪應轉動的位置。
+- 區域覆蓋層開啟更快。快速啟動在閒置時保留較少記憶體。
+- 需要 Remy'a Core `v0.6.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub 版本說明]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *螢幕尺規*：`remya_screen_capture ruler` 可測量距離與面積。它會吸附到鄰近邊緣，並在有縮放的顯示器上以邏輯像素或實體像素回報。

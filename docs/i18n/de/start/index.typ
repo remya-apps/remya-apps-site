@@ -7,8 +7,8 @@ Remy'a Apps ist eine Suite von Desktop-Apps in Material Design 3 Expressive für
 = Die Apps
 
 - #link("/docs/bar")[*Bar*] — eine Statusleiste mit Arbeitsbereichen, Mediensteuerung, Systemmonitor, Timern, einer Ablage, KI-Nutzungsanzeige, Benachrichtigungen, Lautstärke- und Helligkeitseinblendungen sowie Schnelleinstellungen.
-- #link("/docs/screen-capture")[*Screen Capture*] — Screenshots (einschließlich Scroll-Aufnahmen und des aktuellen Bildschirms), Offline-Texterkennung, QR-Scan, ein Markierungseditor, Bildschirmaufnahmen mit Schnittfunktion, ein Farbwähler und ein Bildschirmlineal.
-- #link("/docs/launcher")[*Launcher*] — ein tastaturzentrierter Launcher für Apps, Dateien, Websuche, offene Fenster, einen Taschenrechner (einschließlich Datum), Emojis und Zwischenablageverlauf.
+- #link("/docs/screen-capture")[*Screen Capture*] — Screenshots (einschließlich Scroll-Aufnahmen, automatisch oder von Hand, und des aktuellen Bildschirms), Offline-Texterkennung, QR-Scan, ein Markierungseditor, Bildschirmaufnahmen mit Schnittfunktion, ein Farbwähler und ein Bildschirmlineal.
+- #link("/docs/launcher")[*Launcher*] — ein tastaturzentrierter Launcher für Apps, Dateien, Websuche, offene Fenster, einen Taschenrechner (einschließlich Datum und Währungen), Emojis und Symbole sowie Zwischenablageverlauf.
 - #link("/docs/settings")[*Settings*] — eine Systemeinstellungs-App für deinen Desktop sowie ein Schnellzugriff auf die eigenen Einstellungen jeder installierten Remy'a-App.
 
 Jede App benötigt außerdem *Remy'a Core*. Du wählst es nicht wie die Apps oben einzeln aus: Es ist ein kleiner Hintergrunddienst, der einmalig zusammen mit einer beliebigen App installiert wird und dein Design, dein Konto sowie deine Einstellungen zwischen ihnen synchron hält. Weitere Informationen findest du unter #link("/docs/core")[Core].

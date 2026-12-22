@@ -7,7 +7,7 @@
 #table(
   columns: 2,
   table.header([指令], [動作]),
-  [`remya_screen_capture` / `region`], [開啟區域覆蓋層。按住左鍵拖曳，再選擇複製、編輯或捲動。點擊則複製整個螢幕。],
+  [`remya_screen_capture` / `region`], [開啟區域覆蓋層。按住左鍵拖曳，再選擇複製、編輯或捲動。捲動可以是自動或手動。點擊則複製整個螢幕。],
   [`remya_screen_capture window`], [以視窗模式開啟覆蓋層。],
   [`remya_screen_capture text`], [選取區域並複製其中的文字，或點擊一個視窗。],
   [`remya_screen_capture qr`], [選取區域並掃描其中的 QR 碼，或點擊一個視窗。],

@@ -28,7 +28,7 @@
 
 - FVM с SDK Flutter, закреплённым в `.fvmrc`.
 - Rust из `rustup`.
-- Соседний checkout `../remya-core` на Core `v0.5.0` на время разработки, для `remya_client` и `remya_ui`. Релизному бандлу он не нужен.
+- Соседний checkout `../remya-core` на Core `v0.6.0` на время разработки, для `remya_client` и `remya_ui`. Релизному бандлу он не нужен.
 - Установленный и работающий Remy'a Core для настоящей сессии.
 
 #table(

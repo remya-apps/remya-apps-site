@@ -19,8 +19,8 @@ Desde la `v0.2.0`, las preferencias de grabación y del selector de color reside
 
 = Canalización de captura
 
-- *Congelación al iniciar*: el escritorio se congela mientras la superposición se inicializa, de modo que se captura la interfaz transitoria, con vistas previas multipantalla nítidas.
-- *Captura con desplazamiento*: desplazamiento automático mediante `zwlr_virtual_pointer_v1`, con unión de PNG realizada en Rust.
+- *Congelación al iniciar*: cada salida se captura en paralelo en memoria compartida y se muestra sin un viaje de ida y vuelta por PNG, de modo que se captura la interfaz transitoria, con vistas previas multipantalla nítidas.
+- *Captura con desplazamiento*: desplazamiento automático mediante `zwlr_virtual_pointer_v1`, u observación mientras el usuario desplaza. La unión de PNG se hace en Rust. Los cambios solo al pasar el puntero y los desplazamientos hacia atrás no se añaden dos veces.
 - *Escaneo QR*: decodificación de códigos QR en Rust usando `rqrr`.
 - *Reconocimiento de texto*: PP-OCRv6 sin conexión en el crate de Rust `ocr`. Fast cubre 49 idiomas y omite el japonés. Balanced y Accurate cubren 50 idiomas. Los archivos de modelo viven en `$XDG_DATA_HOME/remya-screen-capture/ocr`.
 - *Muestras de color*: los fotogramas congelados del selector de color se decodifican a RGBA8 en Rust.

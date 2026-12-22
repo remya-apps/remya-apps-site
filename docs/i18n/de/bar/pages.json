@@ -7,17 +7,17 @@
     "index": {
       "title": "Übersicht",
       "description": "Eine flüssige Statusleiste für Hyprland mit Arbeitsbereichen, Medien, Systemwerten, Wetter, Kalender, Aufgaben, Benachrichtigungen und Schnelleinstellungen.",
-      "sourceHash": "92a86e31f80c3a37"
+      "sourceHash": "9a5b970b6c347ba2"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Bar, richte den Autostart ein und konfiguriere Hyprland-Tastenkombinationen.",
-      "sourceHash": "35c1d065d2af0808"
+      "sourceHash": "adb4811872250006"
     },
     "using-bar": {
       "title": "Bar verwenden",
       "description": "Was jeder Bereich der Leiste zeigt und was ihre Panels, Schnelleinstellungen und Pop-ups können.",
-      "sourceHash": "09efdecc88dcd6ae"
+      "sourceHash": "71ee9d6340fdbe0d"
     },
     "settings": {
       "title": "Einstellungen",
@@ -27,27 +27,27 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Bar-Release geändert hat.",
-      "sourceHash": "7f07b7838167a3e9"
+      "sourceHash": "89d4cf2e1d084fd1"
     },
     "benchmark": {
       "title": "Benchmark",
-      "description": "Warum der Release-Benchmark existiert, wie Arbeitsspeicher und CPU im Leerlauf gemessen werden und das Ergebnis von v0.5.0.",
-      "sourceHash": "1328c533da28b3a3"
+      "description": "Warum der Release-Benchmark existiert, wie Arbeitsspeicher und CPU im Leerlauf gemessen werden und das Ergebnis von v0.6.0.",
+      "sourceHash": "09e3082677e54a23"
     },
     "cli": {
       "title": "Befehlszeile",
       "description": "Befehlszeilen-Flags, Seiten-IDs für Einstellungen und D-Bus-Tastenkürzelsignale, die Bar annimmt.",
-      "sourceHash": "2cd126e0670378f0"
+      "sourceHash": "f76d60f59500b855"
     },
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Dateien, Dienste, Abhängigkeiten und Layer-Namespaces, die Bar verwendet.",
-      "sourceHash": "64a56707ee7bc44b"
+      "sourceHash": "82210d272c273e1f"
     },
     "development": {
       "title": "Entwicklung",
       "description": "Stack, Repository-Aufbau, Einrichtung, Bridge-Regenerierung und die auszuführenden Prüfungen.",
-      "sourceHash": "d7f8ce4b1d8f7060"
+      "sourceHash": "010f8b5388376643"
     }
   }
 }

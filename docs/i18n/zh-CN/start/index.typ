@@ -7,8 +7,8 @@ Remy'a Apps 是一套专为 Hyprland 打造的 Material Design 3 Expressive 桌�
 = 包含的应用
 
 - #link("/docs/bar")[*Bar*] — 集成工作区、媒体控制、系统监控、计时器、暂存架、AI 用量、通知、音量与亮度屏幕浮层（OSD）以及快捷设置的状态栏。
-- #link("/docs/screen-capture")[*Screen Capture*] — 集截图（含滚动长截图与当前屏幕）、离线文字识别、二维码扫描、标注编辑器、带裁剪功能的录屏、取色器以及屏幕标尺于一体。
-- #link("/docs/launcher")[*Launcher*] — 键盘优先的启动器，支持启动应用、搜索文件、网页搜索、切换窗口、计算器（含日期）、表情符号以及剪贴板历史。
+- #link("/docs/screen-capture")[*Screen Capture*] — 集截图（含滚动长截图，可自动或手动滚动，以及当前屏幕）、离线文字识别、二维码扫描、标注编辑器、带裁剪功能的录屏、取色器以及屏幕标尺于一体。
+- #link("/docs/launcher")[*Launcher*] — 键盘优先的启动器，支持启动应用、搜索文件、网页搜索、切换窗口、计算器（含日期与货币）、表情与符号以及剪贴板历史。
 - #link("/docs/settings")[*Settings*] — 桌面系统设置中心，同时提供直达所有已安装 Remy'a 应用设置的快捷入口。
 
 每款应用也都需要 *Remy'a Core*。您无需像上面这些应用一样单独挑选它：它是一个共享的轻量后台服务，在安装任意应用时会自动随附安装一次，负责在各应用之间同步主题、账号和设置。详情请参阅 #link("/docs/core")[Core 文档]。

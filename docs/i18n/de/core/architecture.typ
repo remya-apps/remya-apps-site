@@ -14,5 +14,6 @@ Core ist das gemeinsame Backend für jede Remy'a-App unter Hyprland (Rust 2024, 
 - *`remya`*: die Befehlszeilenschnittstelle, aus Dart kompiliert, mit voller Funktionsparität zu `top.remya.Core1`. Siehe die #link("/docs/core/cli")[CLI-Referenz].
 - *`remya-core-update`*: ein dedizierter Root-Updater (`upgrade [--include-held]`). Er führt genau ein fest definiertes `pacman -Syu` über `pkexec` aus und bietet keine beliebigen Befehle oder Paketinstallationen an.
 - *Client-Pakete*: `packages/remya_client`, ein reiner Dart-D-Bus-Client; `packages/remya_ui`, der gemeinsame Material-Design-Controller, Identitäts-Assets, Konto- und Profilbild-Steuerelemente, Datei- und Bildvorschauen sowie die gemeinsamen Einstellungssteuerelemente; und `packages/remya_file_icons`, die gemeinsamen Material-Symbole für Dateien und Ordner.
+- *Automatische Helligkeit*: `remyad` kann die Hardware-Helligkeit anhand eines Lichtsensors, einer Tageslichtschätzung oder einer von dir gewählten Kamera anpassen. Sie startet deaktiviert.
 
 Core speichert außerdem das gemeinsame Material-Design dauerhaft. Siehe #link("/docs/core/settings-model")[Einstellungsmodell] für die Speicherung von Einstellungen und #link("/docs/core/dbus-and-files")[D-Bus & Dateien] für Dateipfade.

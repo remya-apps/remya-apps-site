@@ -2,6 +2,13 @@
 
 #title[Changelog]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Automatic brightness can follow the light on each supported display. It is off until you turn it on. Core uses an ambient light sensor or a daylight estimate, and uses a camera only if you select one.
+- A manual brightness change stays until the light changes. You can reset learned brightness, and you can leave a display out.
+- Changing the shared theme or appearance is less likely to stay blocked after another update.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Release notes]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - When a managed system preference changes outside Remy'a, Core updates its saved snapshot on refresh if it can verify the new value. That update does not write back to the desktop. Pending confirmations and failed writes are left as they are.

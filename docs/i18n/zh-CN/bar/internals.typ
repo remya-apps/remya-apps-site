@@ -17,14 +17,14 @@ Bar 基于 Flutter（3.47.9）和 Material Design 3 Expressive 构建，并结�
 - 在 `$XDG_DATA_HOME/remya/apps/remya-bar.json` 向 Core 注册 Bar 的偏好设置模式（偏好设置通过 Core 以 `AppPreferences('remya-bar')` 进行读写）；
 - 在 `graphical-session.target` 下启用用户服务单元 `top.remya.bar.service`。
 
-通知历史存储在 SQLite 数据库中。
+通知历史存储在 SQLite 数据库中。暂存架状态位于 `$XDG_STATE_HOME/remya/bar/shelf.json`。粘贴的图片保存在旁边的 `shelf-images/` 中，并在它们离开暂存架且撤销无法再恢复之后删除。
 
 = 依赖项
 
 - *必需*：`gtk-layer-shell`（动态链接，LGPL）、`wayland`、`libxkbcommon`、`sqlite`、`inter-font`、`noto-fonts-cjk`、`networkmanager`、`bluez` 以及 Remy'a Core。
 - *可选*：`nvidia-utils`（通过 NVML 使用 `libnvidia-ml.so.1` 获取 NVIDIA GPU 指标）和 `codexbar-cli`（`codexbar` 可执行文件，用于 AI 额度圆环）。
 
-其他集成：媒体控制使用 MPRIS；托盘实现了原生的 StatusNotifierItem（SNI）宿主与 DBusMenu 客户端；软件调暗使用 `hyprsunset`；Google 日历、Google Tasks 以及 Google 头像同步通过 Core 的 Google OAuth 集成实现。
+其他集成：媒体控制使用 MPRIS；托盘实现了原生的 StatusNotifierItem（SNI）宿主与 DBusMenu 客户端；软件调暗使用 `hyprsunset`；Google 日历、Google Tasks 以及 Google 头像同步通过 Core 的 Google OAuth 集成实现；快捷设置可以从亮度滑块切换 Core 的自动亮度。
 
 = 图层命名空间与命令行
 

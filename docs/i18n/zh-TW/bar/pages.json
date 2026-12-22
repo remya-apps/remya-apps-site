@@ -7,17 +7,17 @@
     "index": {
       "title": "概覽",
       "description": "專為 Hyprland 打造的流暢狀態列，整合工作區、媒體、系統狀態、天氣、日曆、Tasks、通知與快速設定。",
-      "sourceHash": "92a86e31f80c3a37"
+      "sourceHash": "9a5b970b6c347ba2"
     },
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Bar、設定開機自動啟動，並配置 Hyprland 快捷鍵。",
-      "sourceHash": "35c1d065d2af0808"
+      "sourceHash": "adb4811872250006"
     },
     "using-bar": {
       "title": "使用 Bar",
       "description": "了解狀態列各區塊顯示的內容，以及其面板、快速設定與彈出視窗的功能。",
-      "sourceHash": "09efdecc88dcd6ae"
+      "sourceHash": "71ee9d6340fdbe0d"
     },
     "settings": {
       "title": "設定",
@@ -27,27 +27,27 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Bar 各個版本的變更紀錄。",
-      "sourceHash": "7f07b7838167a3e9"
+      "sourceHash": "89d4cf2e1d084fd1"
     },
     "benchmark": {
       "title": "效能測試",
-      "description": "發布效能測試的用途、閒置記憶體與 CPU 的測量方式，以及 v0.5.0 的結果。",
-      "sourceHash": "1328c533da28b3a3"
+      "description": "發布效能測試的用途、閒置記憶體與 CPU 的測量方式，以及 v0.6.0 的結果。",
+      "sourceHash": "09e3082677e54a23"
     },
     "cli": {
       "title": "命令列",
       "description": "Bar 支援的命令列旗標、設定頁面 ID 與 D-Bus 快捷鍵訊號。",
-      "sourceHash": "2cd126e0670378f0"
+      "sourceHash": "f76d60f59500b855"
     },
     "internals": {
       "title": "設定與內部架構",
       "description": "Bar 使用的檔案、服務、相依套件與圖層命名空間。",
-      "sourceHash": "64a56707ee7bc44b"
+      "sourceHash": "82210d272c273e1f"
     },
     "development": {
       "title": "開發",
       "description": "技術堆疊、儲存庫配置、環境設定、橋接程式碼重新產生，以及要執行的檢查。",
-      "sourceHash": "d7f8ce4b1d8f7060"
+      "sourceHash": "010f8b5388376643"
     }
   }
 }

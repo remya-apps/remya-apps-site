@@ -7,17 +7,17 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Screen Capture leistet und wo die Entwicklung heute steht.",
-      "sourceHash": "186cfa3dfd638d58"
+      "sourceHash": "61bf368ec4e44da8"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Screen Capture und lege in Hyprland Tastenkürzel für Screenshots, Aufnahme und Farbwähler fest.",
-      "sourceHash": "fef9cb56877c6851"
+      "sourceHash": "0eeb62906fd5e103"
     },
     "screenshots": {
       "title": "Screenshots & Bearbeitung",
-      "description": "Nimm einen Bereich, ein Fenster, den Bildschirm oder eine scrollende Seite auf, erkenne Text oder scanne einen QR-Code, markiere und schneide dann zu.",
-      "sourceHash": "389480ffc4e8b7a1"
+      "description": "Nimm einen Bereich, ein Fenster, den Bildschirm oder eine scrollende Seite (automatisch oder von Hand) auf, erkenne Text oder scanne einen QR-Code, markiere und schneide dann zu.",
+      "sourceHash": "4c1688fd8298f0c8"
     },
     "recording": {
       "title": "Bildschirm aufnehmen",
@@ -42,32 +42,32 @@
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Screen-Capture-Release geändert hat.",
-      "sourceHash": "9686da1b666fc291"
+      "sourceHash": "34e8eb09538f7410"
     },
     "benchmark": {
       "title": "Benchmark",
-      "description": "Warum der Release-Benchmark existiert, wie Overlay-Start, Arbeitsspeicher und CPU gemessen werden und das Ergebnis von v0.6.0.",
-      "sourceHash": "1b9ec37da15910b7"
+      "description": "Warum der Release-Benchmark existiert, wie Overlay-Start, Arbeitsspeicher und CPU gemessen werden und das Ergebnis von v0.7.0.",
+      "sourceHash": "678b26c89fb250ab"
     },
     "whats-next": {
       "title": "Wie es weitergeht",
       "description": "Aktuelle Updates und wo kommende Pläne zu finden sind.",
-      "sourceHash": "89f12fc61b957773"
+      "sourceHash": "98e75508b61dcfd0"
     },
     "cli": {
       "title": "Befehlszeile",
       "description": "Aufnahme-Unterbefehle sowie die Einstellungs- und Hintergrund-Flags.",
-      "sourceHash": "381f5f6e7dc8e82a"
+      "sourceHash": "ce8a3f6cd70e66f3"
     },
     "internals": {
       "title": "Konfiguration & Interna",
       "description": "Speicherung von Einstellungen, Abhängigkeiten, Hintergrunddienst und Tech-Stack.",
-      "sourceHash": "d5cd6edd27b60299"
+      "sourceHash": "fd4b215bf1a74aa0"
     },
     "development": {
       "title": "Entwicklung",
       "description": "Stack, Repository-Aufbau, Bridge-Regenerierung, Einrichtung und die auszuführenden Prüfungen.",
-      "sourceHash": "836b3917a1bd933b"
+      "sourceHash": "b9124a1d954c75b7"
     }
   }
 }

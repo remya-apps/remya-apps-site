@@ -7,7 +7,7 @@
     "index": {
       "title": "Übersicht",
       "description": "Was Remy'a Apps ist, welche Apps es gibt und was du zum Ausführen brauchst.",
-      "sourceHash": "7b759a3a073935fc"
+      "sourceHash": "8df198c5d5210a0b"
     },
     "install": {
       "title": "Installation",
@@ -17,12 +17,12 @@
     "release-notes": {
       "title": "Versionshinweise",
       "description": "Was sich in jedem Release der gesamten Suite geändert hat.",
-      "sourceHash": "f09aecbf4ce3f0fd"
+      "sourceHash": "6318880086a4fa4a"
     },
     "data-locations": {
       "title": "Speicherorte",
       "description": "Wo Remy'a Einstellungen, Zustände und Zwischenspeicher ablegt und welche Dienste im Hintergrund laufen.",
-      "sourceHash": "15d50a1174dc0536"
+      "sourceHash": "d017a578b408b1a5"
     }
   }
 }

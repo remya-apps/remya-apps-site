@@ -25,21 +25,21 @@ AC 電源につなぎ、普段の Hyprland セッションと普段のディス�
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.3.0
+= v0.4.0
 
-2026-12-16 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。実行は合格しました。各起動時間は、10 回開いたときの中央値です。
+2026-12-22 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。実行は合格しました。各起動時間は、10 回開いたときの中央値です。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [内容]),
-  [オンデマンド], [455 ms], [600 ms], [開くたびに新しいプロセス。高速起動はオフ。],
-  [常駐], [106 ms], [150 ms], [事前に温めたプロセスが応答します。],
-  [メモリ], [136 MiB], [170 MiB], [アイドル 60 秒間における、事前に温めたアプリの PSS の中央値。],
+  [オンデマンド], [527 ms], [600 ms], [開くたびに新しいプロセス。高速起動はオフ。],
+  [常駐], [182 ms], [200 ms], [事前に温めたプロセスが応答します。],
+  [メモリ], [144 MiB], [170 MiB], [アイドル 60 秒間における、事前に温めたアプリの PSS の中央値。],
   [CPU], [1 コアの 0.1%], [1%], [その区間におけるプリウォームユニットの平均 CPU。],
 )
 
-高速起動では Launcher は 106 ms で開きます。アイドル時は 136 MiB を常駐させ、CPU 1 コアの 0.1% を使います。オンデマンドでは 455 ms です。
+高速起動では Launcher は 182 ms で開きます。アイドル時は 144 MiB を常駐させ、CPU 1 コアの 0.1% を使います。オンデマンドでは 527 ms です。
 
-コミット済みの記録は #link("https://github.com/remya-apps/remya-launcher/blob/v0.3.0/benchmark/results/0.3.0.json")[`benchmark/results/0.3.0.json`] で、各サンプルとバンドルの SHA-256 を含みます。
+コミット済みの記録は #link("https://github.com/remya-apps/remya-launcher/blob/v0.4.0/benchmark/results/0.4.0.json")[`benchmark/results/0.4.0.json`] で、各サンプルとバンドルの SHA-256 を含みます。
 
 セットアップとその他の確認は #link("/docs/launcher/development")[開発] ページにあります。

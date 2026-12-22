@@ -22,7 +22,7 @@ Core 是不含 Flutter 的背景服務，加上一支編譯好的 Dart 命令。
 
 = NixOS
 
-開發 shell、私人的 D-Bus 冒煙測試，以及在 Hyprland 虛擬機器裡把 Core 與各應用程式一起執行的方式，記載於 #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/nixos-debug.md")[NixOS 偵錯]。
+開發 shell、私人的 D-Bus 冒煙測試，以及在 Hyprland 虛擬機器裡把 Core 與各應用程式一起執行的方式，記載於 #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[NixOS 偵錯]。自動亮度可用 `python tests/auto_brightness_smoke.py` 檢查，它會在隔離的匯流排上使用假的感測器。
 
 = 檢查
 

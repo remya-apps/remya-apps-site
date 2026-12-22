@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。请先安装或更新 Core，然后再安装或更新 Launcher。NixOS 模块已包含它。
+Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。请先安装或更新 Core，然后再安装或更新 Launcher。NixOS 模块已包含它。
 
 = 安装
 
@@ -25,7 +25,7 @@ Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。请先安装或更�
     `ripgrep`、`wl-clipboard` 以及其他辅助工具已随软件包提供。
   ]),
   tab("其他 Linux（发布归档包）", [
-    请先安装 Core `v0.5.0`，然后从 #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[GitHub Releases] 下载 `remya_launcher-0.3.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行以下命令：
+    请先安装 Core `v0.6.0`，然后从 #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] 下载 `remya_launcher-0.4.0-linux-x86_64.tar.zst` 和 `SHA256SUMS`，并运行以下命令：
     #archive-install("launcher")
     请确保系统中已安装 `gtk-layer-shell` 与 `inter-font`；如需文件内容搜索与 *复制文件* 功能，请一并安装 `ripgrep` 与 `wl-clipboard`。
   ]),

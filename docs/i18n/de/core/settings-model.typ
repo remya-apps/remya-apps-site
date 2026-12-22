@@ -22,6 +22,10 @@ Eine Systemfunktion wird erst dann *verwaltet*, wenn ihre gespeicherte Snapshot-
 
 Werte, die sich naturgemäß laufend ändern, folgen immer dem Live-Zustand: Lautstärke, Stummschaltung, Standard-Audiogeräte, WLAN-Funkmodul, VPN-/Hotspot-Status, CUPS-Warteschlangen und Autostart-Einträge.
 
+= Automatische Helligkeit
+
+Die automatische Helligkeit ist eine Systemeinstellung, nutzt aber weder Manage noch Resolve. Sie startet aus und schreibt nichts, bis zum ersten erfolgreichen Set, das `auto-brightness.toml` anlegt. Gelernte Kurven liegen in dieser Datei. Das Öffnen von Display in Settings schaltet sie nicht ein.
+
 = App-eigene Einstellungen
 
 Apps registrieren strikte Draft-2020-12-JSON-Schemas unter `$XDG_DATA_HOME/remya/apps/<id>.json`. Eine geänderte Registrierung wird beim nächsten Aufruf gelesen, ein Upgrade benötigt also keinen Neustart von Core. Core:

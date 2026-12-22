@@ -24,19 +24,19 @@ Run it on AC power, in the Hyprland session you actually use, with the usual dis
 
 `python benchmark/run.py --output result.json` writes the same record the release commits.
 
-= v0.5.0
+= v0.6.0
 
-Measured on 2026-12-16 on an Intel Core Ultra 7 255H with 3 displays. The run passed.
+Measured on 2026-12-22 on an Intel Core Ultra 7 255H with 3 displays. The run passed.
 
 #table(
   columns: 4,
   table.header([Metric], [Result], [Limit], [What it is]),
-  [Memory], [274 MiB], [375 MiB], [Median PSS of the bar and its children over five idle minutes.],
-  [CPU], [5.6% of one core], [16%], [Mean CPU of `top.remya.bar.service` in the same window.],
+  [Memory], [259 MiB], [375 MiB], [Median PSS of the bar and its children over five idle minutes.],
+  [CPU], [9.1% of one core], [16%], [Mean CPU of `top.remya.bar.service` in the same window.],
 )
 
-The resident bar uses 274 MiB and 5.6% of one CPU core while idle.
+The resident bar uses 259 MiB and 9.1% of one CPU core while idle.
 
-The committed record is #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`]. It includes the SHA-256 of the measured bundle, so the number stays tied to that archive.
+The committed record is #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`]. It includes the SHA-256 of the measured bundle, so the number stays tied to that archive.
 
 Setup and the other checks are on the #link("/docs/bar/development")[development] page.

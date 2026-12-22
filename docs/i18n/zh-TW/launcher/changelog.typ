@@ -2,6 +2,15 @@
 
 #title[更新日誌]
 
+= v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- 計算機接受分組與自然語言日期，包含括號、月份名稱、如 `3 days ago` 與 `in 2 weeks` 的片語，以及中文寫法。當查詢明顯是日期運算時，*全部* 也會顯示相同的解讀。
+- 缺少或過期的匯率會在每個工作階段重新整理一次。貨幣結果會顯示旗幟、在四捨五入後的金額後加上 `approx.`，並將匯率與 ECB 日期列成兩行。若更新失敗，重新整理仍可使用。
+- 以 #kbd("Ctrl") 搭配數字鍵切換作用域時，會保留目前的查詢。
+- 符號可用日常名稱與 LaTeX 指令尋找，例如 ∈ 可用 `in`、`belong to` 或 `\in`。完全相符的符號名稱會排在僅包含該詞的 Emoji 之上。
+- 需要 Remy'a Core `v0.6.0`。
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub 版本說明]
+
 = v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - 日期運算：加減一段時間、比較兩個日期，以及在時區之間轉換時間。

@@ -17,6 +17,8 @@ Launcher ist in *Bereiche* unterteilt. Wechsle zwischen ihnen mit #kbd("Ctrl") +
   [#link("/docs/launcher/emoji")[Zeichen (Emojis & Symbole)]], [#kbd("Ctrl") + #kbd("8")], [`:`],
 )
 
+Der Wechsel der Bereiche mit #kbd("Ctrl") + einer Ziffer behält, was du bereits getippt hast. Ein Präfixzeichen wechselt weiterhin den Bereich und bleibt nicht im Feld.
+
 = Alle & Apps
 
 Der Standardbereich *Alle* durchsucht Apps, Dateien, Ordner sowie Lesezeichen und Verlauf deines Browsers in einer Liste, mit dem relevantesten Ergebnis zuerst, unabhängig vom Typ (siehe #link("#how-results-are-ranked")[Wie Ergebnisse eingeordnet werden]). *Apps* konzentriert sich auf installierte Anwendungen; passt keine App, schlägt es Pakete vor, die du aus lokalen Paketmetadaten installieren könntest.
@@ -24,7 +26,7 @@ Der Standardbereich *Alle* durchsucht Apps, Dateien, Ordner sowie Lesezeichen un
 - #kbd("Enter") öffnet das ausgewählte Ergebnis.
 - #kbd("Alt") + #kbd("1")–#kbd("9") öffnet eines der ersten neun Ergebnisse.
 - #kbd("Ctrl") + #kbd("Right") zeigt die offenen Fenster einer App und zusätzliche Aktionen.
-- Schnelle Berechnungen und direkt eingegebene URLs bleiben oben.
+- Schnelle Berechnungen und direkt eingegebene URLs bleiben oben. Eindeutige Datumsberechnungen wie `3 days ago` oder `today - (2 weeks + 3 days)` erscheinen dort ebenfalls. Ein bloßes Datum wie `today` oder `Mar 20` nicht.
 - Klicke ein Ergebnis mit der rechten Maustaste, um seine Aktionen zu öffnen. Dasselbe Menü gibt es in den Zeilen von Apps, Dateien, Web, Taschenrechner und Zwischenablage.
 - In der gemischten Liste behalten Apps ihre eigenen Symbole. Dateien nutzen ein Quadrat, Webseiten einen Kreis und Befehle eine Keksform.
 

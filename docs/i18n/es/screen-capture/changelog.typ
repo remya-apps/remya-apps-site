@@ -2,6 +2,14 @@
 
 #title[Registro de cambios]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- La captura con desplazamiento puede desplazarse a mano. Pulsa #kbd("M") o elige *Desplazar a mano*, desplaza la página y luego *Listo*.
+- El desplazamiento automático deja el puntero fuera de la captura, se pausa mientras usas el puntero y te permite hacer clic donde debe girar la rueda.
+- La superposición de región se abre más rápido. El inicio rápido conserva menos memoria mientras está en reposo.
+- Requiere Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Notas de lanzamiento en GitHub]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Regla de pantalla*: `remya_screen_capture ruler` mide distancias y áreas. Se ajusta a los bordes cercanos y, en una pantalla con escala, puede informar píxeles lógicos o físicos.

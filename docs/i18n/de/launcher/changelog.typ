@@ -2,6 +2,15 @@
 
 #title[Änderungsprotokoll]
 
+= v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Der Taschenrechner akzeptiert gruppierte und natürlichsprachliche Daten, einschließlich Klammern, Monatsnamen, Formulierungen wie `3 days ago` und `in 2 weeks` sowie chinesischen Formen. Dieselben Lesarten erscheinen in Alle, wenn die Anfrage eindeutig eine Datumsberechnung ist.
+- Fehlende oder veraltete Wechselkurse werden einmal pro Sitzung aktualisiert. Währungsergebnisse zeigen Flaggen, setzen `approx.` hinter einen gerundeten Betrag und listen Kurs und EZB-Datum auf zwei Zeilen. Aktualisieren bleibt verfügbar, wenn eine Aktualisierung fehlschlägt.
+- Der Wechsel der Bereiche mit #kbd("Ctrl") + einer Ziffer behält die aktuelle Anfrage.
+- Symbole lassen sich über Alltagsnamen und LaTeX-Befehle finden, etwa `in`, `belong to` oder `\in` für ∈. Ein exakter Symbolname steht über Emojis, die dieses Wort nur enthalten.
+- Erfordert Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Versionshinweise auf GitHub]
+
 = v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - Datumsrechnung: eine Dauer addieren oder subtrahieren, zwei Daten vergleichen und eine Uhrzeit zwischen Zeitzonen umrechnen.

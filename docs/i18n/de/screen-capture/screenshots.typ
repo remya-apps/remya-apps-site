@@ -10,13 +10,21 @@ Drücke dein Screenshot-Tastenkürzel. Der Bildschirm friert sofort ein, sodass 
 - *Fenster*: ein einzelnes Fenster auswählen. Ein Klick kopiert es, und #kbd("Enter") öffnet es im Editor.
 - *Text*: Ziehen kopiert erkannten Text. Ein Klick liest das Fenster unter dem Zeiger oder den gesamten Bildschirm, wenn kein Fenster da ist. Halte #kbd("Shift"), um die Auswahl anzupassen, und wähle dann *Text extrahieren*.
 - *QR-Code*: Ziehen scannt sofort. Ein Klick scannt das Fenster. Dekodierter Text wird kopiert, und ein einzelner `http`- oder `https`-Link bietet *Öffnen*. Halte #kbd("Shift") und wähle dann *QR scannen*, um zuerst anzupassen.
-- *Scrollen*: einen Bereich auswählen und dann *Scrollen* wählen; Screen Capture scrollt automatisch für dich nach unten und fügt die Einzelbilder zu einem langen Bild zusammen.
+- *Scrollen*: einen Bereich auswählen und dann *Scrollen* wählen. Screen Capture kann die Seite für dich scrollen, oder du scrollst von Hand, und es fügt die Einzelbilder zu einem langen Bild zusammen.
 
 Drücke #kbd("Tab"), um zwischen Bereich, Fenster, Text und QR-Code zu wechseln. Nach dem Ziehen eines Bereichs mit der linken Maustaste wähle *Kopieren* (#kbd("Ctrl") + #kbd("C")), *Bearbeiten* (#kbd("Enter")) oder *Scrollen*.
 
 `remya_screen_capture screen` nimmt den Bildschirm unter dem Zeiger auf und öffnet die Ergebnisleiste (kopieren, speichern oder bearbeiten) ohne das Overlay.
 
 Zur Feinabstimmung einer Auswahl halte beim Ziehen #kbd("Shift") gedrückt, um das Seitenverhältnis beizubehalten, verschiebe die Kanten um 1 Pixel mit den Pfeiltasten oder um 10 Pixel mit #kbd("Shift") + Pfeiltasten.
+
+= Scroll-Aufnahme
+
+Nachdem du *Scrollen* gewählt hast, startet das Panel im automatischen Modus. Das Overlay hält den Zeiger aus dem Bild. Klicke in die Auswahl, um festzulegen, wo das Rad dreht. Bewegst oder nutzt du den Zeiger, pausiert das automatische Scrollen, bis du aufhörst.
+
+Wähle *Von Hand scrollen* oder drücke #kbd("M"), um die Seite selbst zu scrollen. Scrolle in der Auswahl nach unten. Scrollst du zu weit, scrolle ein Stück zurück, bis der Inhalt wieder übereinstimmt. Drücke erneut #kbd("M"), um zum automatischen Scrollen zurückzukehren.
+
+Drücke #kbd("Enter") oder wähle *Fertig*, um das Bild zu behalten. #kbd("Esc") geht zurück.
 
 = Markieren und zuschneiden
 

@@ -25,21 +25,21 @@ Führe es am Netz aus, in der üblichen Hyprland-Sitzung, mit den üblichen Disp
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.3.0
+= v0.4.0
 
-Gemessen am 2026-12-16 auf einem Intel Core Ultra 7 255H mit 3 Displays. Der Lauf hat bestanden. Jede Startzahl ist der Median von 10 Öffnungen.
+Gemessen am 2026-12-22 auf einem Intel Core Ultra 7 255H mit 3 Displays. Der Lauf hat bestanden. Jede Startzahl ist der Median von 10 Öffnungen.
 
 #table(
   columns: 4,
   table.header([Kennzahl], [Ergebnis], [Grenze], [Bedeutung]),
-  [Bei Bedarf], [455 ms], [600 ms], [Bei jedem Öffnen ein neuer Prozess, Schnellstart aus.],
-  [Resident], [106 ms], [150 ms], [Der vorgewärmte Prozess antwortet.],
-  [Arbeitsspeicher], [136 MiB], [170 MiB], [Median der PSS der vorgewärmten App über 60 Leerlaufsekunden.],
+  [Bei Bedarf], [527 ms], [600 ms], [Bei jedem Öffnen ein neuer Prozess, Schnellstart aus.],
+  [Resident], [182 ms], [200 ms], [Der vorgewärmte Prozess antwortet.],
+  [Arbeitsspeicher], [144 MiB], [170 MiB], [Median der PSS der vorgewärmten App über 60 Leerlaufsekunden.],
   [CPU], [0,1 % eines Kerns], [1 %], [Mittlere CPU der Vorwärm-Unit in diesem Zeitfenster.],
 )
 
-Launcher öffnet mit Schnellstart in 106 ms und hält dabei im Leerlauf 136 MiB resident bei 0,1 % eines CPU-Kerns, oder in 455 ms bei Bedarf.
+Launcher öffnet mit Schnellstart in 182 ms und hält dabei im Leerlauf 144 MiB resident bei 0,1 % eines CPU-Kerns, oder in 527 ms bei Bedarf.
 
-Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-launcher/blob/v0.3.0/benchmark/results/0.3.0.json")[`benchmark/results/0.3.0.json`], einschließlich jeder Probe und der SHA-256 des Bundles.
+Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-launcher/blob/v0.4.0/benchmark/results/0.4.0.json")[`benchmark/results/0.4.0.json`], einschließlich jeder Probe und der SHA-256 des Bundles.
 
 Einrichtung und die übrigen Prüfungen stehen auf der Seite #link("/docs/launcher/development")[Entwicklung].

@@ -7,17 +7,17 @@
     "index": {
       "title": "Resumen",
       "description": "Una barra de estado fluida para Hyprland con espacios de trabajo, multimedia, estadísticas del sistema, clima, calendario, tareas, notificaciones y Configuración rápida.",
-      "sourceHash": "92a86e31f80c3a37"
+      "sourceHash": "9a5b970b6c347ba2"
     },
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Bar, configura el inicio automático y establece los atajos de teclado en Hyprland.",
-      "sourceHash": "35c1d065d2af0808"
+      "sourceHash": "adb4811872250006"
     },
     "using-bar": {
       "title": "Usar Bar",
       "description": "Qué muestra cada parte de la barra y qué pueden hacer sus paneles, Configuración rápida y ventanas emergentes.",
-      "sourceHash": "09efdecc88dcd6ae"
+      "sourceHash": "71ee9d6340fdbe0d"
     },
     "settings": {
       "title": "Configuración",
@@ -27,27 +27,27 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Bar.",
-      "sourceHash": "7f07b7838167a3e9"
+      "sourceHash": "89d4cf2e1d084fd1"
     },
     "benchmark": {
       "title": "Evaluación",
-      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden la memoria y la CPU en reposo, y el resultado de la v0.5.0.",
-      "sourceHash": "1328c533da28b3a3"
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden la memoria y la CPU en reposo, y el resultado de la v0.6.0.",
+      "sourceHash": "09e3082677e54a23"
     },
     "cli": {
       "title": "Línea de comandos",
       "description": "Opciones de línea de comandos, IDs de páginas de configuración y señales D-Bus de atajos que acepta Bar.",
-      "sourceHash": "2cd126e0670378f0"
+      "sourceHash": "f76d60f59500b855"
     },
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Archivos, servicios, dependencias y espacios de nombres de capa que utiliza Bar.",
-      "sourceHash": "64a56707ee7bc44b"
+      "sourceHash": "82210d272c273e1f"
     },
     "development": {
       "title": "Desarrollo",
       "description": "Pila, organización del repositorio, preparación, regeneración del puente y las comprobaciones que hay que ejecutar.",
-      "sourceHash": "d7f8ce4b1d8f7060"
+      "sourceHash": "010f8b5388376643"
     }
   }
 }

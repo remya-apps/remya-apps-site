@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.5.0` erfordert #link("/docs/core")[Remy'a Core] `v0.5.0`. Installiere oder aktualisiere zuerst Core und danach Bar. Das NixOS-Modul enthält es bereits.
+  Bar `v0.6.0` erfordert #link("/docs/core")[Remy'a Core] `v0.6.0`. Installiere oder aktualisiere zuerst Core und danach Bar. Das NixOS-Modul enthält es bereits.
 ]
 
 = Installation
@@ -24,7 +24,7 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("Anderes Linux (Release-Archiv)", [
-    Installiere zuerst Core, lade dann `remya_bar-0.5.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[GitHub Releases] herunter. Prüfe den Download, entpacke das Archiv und führe das Installationsskript aus:
+    Installiere zuerst Core, lade dann `remya_bar-0.6.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[GitHub Releases] herunter. Prüfe den Download, entpacke das Archiv und führe das Installationsskript aus:
     #archive-install("bar")
   ]),
 )

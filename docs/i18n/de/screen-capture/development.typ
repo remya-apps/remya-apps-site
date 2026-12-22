@@ -28,7 +28,7 @@ Wie das Screen-Capture-Repository aufgebaut ist, was du zum Bauen brauchst und w
 
 - FVM, mit dem Flutter-SDK, das in `.fvmrc` festgelegt ist.
 - Rust über `rustup`.
-- Ein benachbartes Checkout `../remya-core` auf Core `v0.5.0` während der Entwicklung, für `remya_client` und `remya_ui`. Ein Release-Bundle braucht es nicht.
+- Ein benachbartes Checkout `../remya-core` auf Core `v0.6.0` während der Entwicklung, für `remya_client` und `remya_ui`. Ein Release-Bundle braucht es nicht.
 - Remy'a Core installiert und für eine echte Sitzung laufend.
 
 #table(

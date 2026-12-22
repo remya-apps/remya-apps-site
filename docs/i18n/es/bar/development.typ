@@ -6,7 +6,7 @@ Cómo está organizado el repositorio de Bar, qué necesitas para compilarlo y q
 
 = Pila
 
-- *Flutter* está fijado en 3.47.9 con FVM, y la interfaz es Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 puede fallar al presentar un fotograma de Wayland con Mesa EGL. No subas la versión fijada hasta haber ejecutado #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] en una sesión de Hyprland en vivo.
+- *Flutter* está fijado en 3.47.9 con FVM, y la interfaz es Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 puede fallar al presentar un fotograma de Wayland con Mesa EGL. No subas la versión fijada hasta haber ejecutado #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] en una sesión de Hyprland en vivo.
 - *Rust* es la edición 2024, en un espacio de trabajo de Cargo en la raíz del repositorio, en el canal de `rust-toolchain.toml`.
 - *`flutter_rust_bridge` 2.13.0* conecta con Flutter dos crates escritos a mano: `remya_bar_hyprland` (IPC de Hyprland) y `remya_bar_system` (`/proc`, sysfs, GPU y MPRIS en caché). El código generado del puente no se edita a mano.
 - *GTK y `gtk-layer-shell`* se encargan de las ventanas de barra de cada monitor, de los anfitriones flotantes de `BarPopup` y de la ventana independiente `--settings`. La biblioteca layer-shell es LGPL y sigue enlazada de forma dinámica.
@@ -39,7 +39,7 @@ Paquetes de Arch usados para compilar y ejecutar:
   table.header([Paquetes], [Para qué]),
   [`gtk-layer-shell`, `wayland`, `libxkbcommon`, `wayland-protocols`], [Superficies de layer-shell, entrada y `wayland-scanner`.],
   [`sqlite`], [Historial de notificaciones.],
-  [`wl-clipboard`], [Opcional. Copiar y pegar en el estante.],
+  [`wl-clipboard`], [Opcional. Copiar y pegar en el estante, incluidas imágenes del portapapeles.],
   [`inter-font`, `noto-fonts-cjk`], [Tipografía de la interfaz y reserva CJK. El CJK es opcional al compilar.],
   [`networkmanager`, `bluez`], [Interruptores de red y Bluetooth de Configuración rápida.],
   [`nvidia-utils`], [Opcional. `libnvidia-ml.so.1` para métricas de GPU NVIDIA.],

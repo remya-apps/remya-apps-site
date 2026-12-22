@@ -22,6 +22,10 @@ Core 将配置划分为三个层级，确保安装一款应用永远不会静默
 
 自然实时变化的数值始终跟随实时状态：音量、静音状态、默认音频设备、Wi-Fi 开关、VPN/热点状态、CUPS 打印队列以及自启动条目。
 
+= 自动亮度
+
+自动亮度是一项系统设置，但不使用 Manage 与 Resolve。它默认关闭，并且在第一次成功的 Set 之前不会写入任何内容；这次 Set 会创建 `auto-brightness.toml`。已学习的曲线保存在该文件中。在 Settings 中打开显示器页面不会将其开启。
+
 = 应用自有偏好设置
 
 应用在 `$XDG_DATA_HOME/remya/apps/<id>.json` 中注册严格的 Draft 2020-12 JSON Schema。变更后的注册会在下一次请求时读取，因此升级无需重启 Core。Core 会：

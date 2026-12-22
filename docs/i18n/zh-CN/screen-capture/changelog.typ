@@ -2,6 +2,14 @@
 
 #title[更新日志]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- 滚动截图可以手动滚动。按 #kbd("M") 或选择 *手动滚动*，滚动页面，然后选择 *完成*。
+- 自动滚动会让指针不进入截图，在您使用指针时暂停，并允许您单击滚轮应转动的位置。
+- 区域遮罩层打开更快。快速启动在空闲时占用更少内存。
+- 需要 Remy'a Core `v0.6.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub 发布说明]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *屏幕标尺*：`remya_screen_capture ruler` 测量距离与面积。它会吸附到附近的边缘，在缩放后的显示器上可以报告逻辑像素或物理像素。

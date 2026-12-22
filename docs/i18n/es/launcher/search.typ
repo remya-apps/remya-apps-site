@@ -17,12 +17,15 @@ Launcher se divide en *ámbitos*. Cambia entre ellos con #kbd("Ctrl") + un núme
   [#link("/docs/launcher/emoji")[Caracteres (Emoji y símbolos)]], [#kbd("Ctrl") + #kbd("8")], [`:`],
 )
 
+Cambiar de ámbito con #kbd("Ctrl") + un número conserva lo que ya habías escrito. Un carácter prefijo sigue cambiando de ámbito y no permanece en el campo.
+
 = Todo y Aplicaciones
 
 El ámbito predeterminado *Todo* busca en las aplicaciones instaladas y también muestra cálculos rápidos, hasta 3 archivos coincidentes, hasta 3 resultados web y abre URLs que escribas directamente. *Aplicaciones* se centra en las aplicaciones instaladas; si ninguna aplicación coincide, sugiere paquetes que podrías instalar a partir de los metadatos locales de paquetes.
 
 - #kbd("Enter") abre la aplicación.
 - #kbd("Ctrl") + #kbd("Right") muestra las ventanas abiertas de la aplicación y acciones adicionales.
+- Los cálculos rápidos y las URL que escribes directamente se quedan arriba. Los cálculos de fecha claros, como `3 days ago` o `today - (2 weeks + 3 days)`, también aparecen ahí. Una fecha suelta como `today` o `Mar 20` no.
 - Haz clic derecho en un resultado para abrir sus acciones. El mismo menú está en las filas de Aplicaciones, Archivos, Web, Calculadora y Portapapeles.
 - En la lista mezclada, las aplicaciones conservan sus propios iconos. Los archivos usan un cuadrado, las páginas web un círculo y los comandos una forma de galleta.
 

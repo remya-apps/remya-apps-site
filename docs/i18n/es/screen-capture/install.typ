@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture requiere #link("/docs/core")[Remy'a Core] `v0.5.0`. Instala o actualiza Core primero y luego Screen Capture. El módulo de NixOS lo incluye.
+Screen Capture requiere #link("/docs/core")[Remy'a Core] `v0.6.0`. Instala o actualiza Core primero y luego Screen Capture. El módulo de NixOS lo incluye.
 
 = Instalar
 
@@ -25,7 +25,7 @@ Screen Capture requiere #link("/docs/core")[Remy'a Core] `v0.5.0`. Instala o act
     Las herramientas de capturas, grabación y recorte de vídeo vienen con el paquete.
   ]),
   tab("Otros Linux (Archivo de lanzamiento)", [
-    Instala Core primero, luego descarga `remya_screen_capture-0.6.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub Releases] y ejecuta:
+    Instala Core primero, luego descarga `remya_screen_capture-0.7.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub Releases] y ejecuta:
     #archive-install("screen-capture")
     Asegúrate de que tu distribución proporcione `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` y `fontconfig`, además de `gpu-screen-recorder`, `ffmpeg`, `mpv` y `libepoxy` si usas grabación de pantalla y recorte de vídeo.
   ]),
@@ -73,6 +73,8 @@ hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 Los atajos dentro de la aplicación se enumeran en las páginas de #link("/docs/screen-capture/screenshots")[capturas de pantalla], #link("/docs/screen-capture/recording")[grabación], #link("/docs/screen-capture/color-picker")[selector de color] y #link("/docs/screen-capture/ruler")[regla de pantalla].
 
 = Actualizar
+
+Antes de actualizar, termina cualquier grabación y cierra Screen Capture. Si el inicio rápido está en ejecución, deténlo con `systemctl --user stop top.remya.screen_capture.gui.service`. El instalador vuelve a iniciar el servicio en una sesión gráfica activa. Instala o actualiza Core `v0.6.0` primero.
 
 Actualiza con tu asistente de AUR (por ejemplo `paru -Syu`) o repite los pasos del archivo con un lanzamiento más reciente.
 

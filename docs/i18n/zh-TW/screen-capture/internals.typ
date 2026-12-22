@@ -19,8 +19,8 @@
 
 = 擷取管線
 
-- *啟動時凍結畫面*：覆蓋層初始化時立即凍結桌面畫面，確保暫時性 UI 完整保留，並提供清晰的多螢幕輸出預覽。
-- *捲動截圖*：透過 `zwlr_virtual_pointer_v1` 自動捲動，並以 Rust 進行 PNG 影像拼接。
+- *啟動時凍結畫面*：每個輸出會平行擷取到共用記憶體，並不經過 PNG 往返即可顯示，確保暫時性 UI 完整保留，並提供清晰的多螢幕輸出預覽。
+- *捲動截圖*：透過 `zwlr_virtual_pointer_v1` 自動捲動，或在使用者捲動時觀察畫面。PNG 拼接在 Rust 中完成。僅懸停造成的變更與向後捲動不會重複附加。
 - *QR 碼掃描*：在 Rust 中使用 `rqrr` 解碼 QR 碼。
 - *文字辨識*：Rust `ocr` crate 中的離線 PP-OCRv6。Fast 涵蓋 49 種語言且不含日文。Balanced 與 Accurate 涵蓋 50 種語言。模型檔位於 `$XDG_DATA_HOME/remya-screen-capture/ocr`。
 - *色彩取樣*：取色器的凍結畫面在 Rust 中解碼為 RGBA8。

@@ -2,6 +2,13 @@
 
 #title[Registro de cambios]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- *Estante*: pega una imagen del portapapeles con #kbd("Ctrl") + #kbd("V"). Edita el texto preparado en la vista previa y abre la ubicación de un archivo. Los botones de fila ya no esperan un doble clic.
+- *Configuración rápida*: el icono del deslizador de brillo activa o desactiva el brillo automático. Los cambios automáticos no muestran la ventana emergente de brillo.
+- *Clima*: los colores adaptados al tiempo siguen los glifos de las condiciones. Nublado y niebla conservan el tema de la aplicación.
+- Requiere Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Notas de lanzamiento]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Espacios de trabajo*: pasa el puntero sobre un espacio de trabajo para previsualizar sus ventanas y arrastra una ventana a otro espacio de trabajo.

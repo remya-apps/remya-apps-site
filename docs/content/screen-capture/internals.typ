@@ -19,8 +19,8 @@ Since `v0.2.0`, recording and color picker preferences live in Remy'a Core under
 
 = Capture pipeline
 
-- *Freeze on launch*: the desktop is frozen while the overlay initializes, so transient UI is captured, with sharp multi-output previews.
-- *Scrolling capture*: auto-scrolling through `zwlr_virtual_pointer_v1`, with PNG stitching done in Rust.
+- *Freeze on launch*: every output is captured in parallel into shared memory and shown without a PNG round trip, so transient UI is captured, with sharp multi-output previews.
+- *Scrolling capture*: automatic scrolling through `zwlr_virtual_pointer_v1`, or observation while the user scrolls. PNG stitching is done in Rust. Hover-only changes and backward scrolls are not appended twice.
 - *QR scanning*: QR code decoding in Rust using `rqrr`.
 - *Text recognition*: offline PP-OCRv6 in the Rust `ocr` crate. Fast covers 49 languages and omits Japanese. Balanced and Accurate cover 50 languages. Model files live in `$XDG_DATA_HOME/remya-screen-capture/ocr`.
 - *Color samples*: frozen frames for the color picker are decoded to RGBA8 in Rust.

@@ -22,6 +22,10 @@ When a managed preference changes outside Remy'a and Core can verify the new val
 
 Values that change naturally always follow live state: volume, mute, default audio devices, Wi-Fi radio, VPN/hotspot state, CUPS queues and autostart entries.
 
+= Automatic brightness
+
+Automatic brightness is a system setting, but it does not use Manage and Resolve. It starts off and writes nothing until the first successful Set, which creates `auto-brightness.toml`. Learned curves live in that file. Opening Display in Settings does not turn it on.
+
 = App-owned preferences
 
 Apps register strict Draft 2020-12 JSON Schemas in `$XDG_DATA_HOME/remya/apps/<id>.json`. A changed registration is read on the next request, so an upgrade does not need a Core restart. Core:

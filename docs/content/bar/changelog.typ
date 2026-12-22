@@ -2,6 +2,13 @@
 
 #title[Changelog]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- *Shelf*: paste a clipboard image with #kbd("Ctrl") + #kbd("V"). Edit staged text in the preview, and open a file's location. Row buttons no longer wait for a double click.
+- *Quick Settings*: the brightness slider icon turns automatic brightness on or off. Automatic changes do not show the brightness pop-up.
+- *Weather*: weather-matched colors follow the condition glyphs. Cloudy and fog keep the app theme.
+- Requires Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Release notes]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Workspaces*: point at a workspace to preview its windows, and drag a window onto another workspace.

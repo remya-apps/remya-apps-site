@@ -7,7 +7,7 @@ The executable is `remya_screen_capture`, installed to `~/.local/bin`. Capture a
 #table(
   columns: 2,
   table.header([Command], [Action]),
-  [`remya_screen_capture` / `region`], [Open the region overlay. Left-drag, then Copy, Edit or Scrolling. Click copies the full screen.],
+  [`remya_screen_capture` / `region`], [Open the region overlay. Left-drag, then Copy, Edit or Scrolling. Scrolling can be automatic or by hand. Click copies the full screen.],
   [`remya_screen_capture window`], [Open the overlay in window mode.],
   [`remya_screen_capture text`], [Select a region and copy its text, or click a window.],
   [`remya_screen_capture qr`], [Select a region and scan its QR codes, or click a window.],

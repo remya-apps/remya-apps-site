@@ -4,6 +4,31 @@
 
 Historial de lanzamientos de toda la suite, del más reciente al más antiguo. Cada aplicación también tiene su propio registro de cambios: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- La captura con desplazamiento puede desplazarse a mano. El desplazamiento automático deja el puntero fuera de la captura y se pausa mientras usas el puntero.
+- La superposición de región se abre más rápido, y el inicio rápido usa menos memoria en reposo.
+- Requiere Core `v0.6.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Notas de lanzamiento], #link("/docs/screen-capture")[Documentación de Screen Capture]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- Fechas agrupadas y en lenguaje natural, tipos de cambio que se actualizan cuando faltan o están desfasados, una consulta de búsqueda que se mantiene al cambiar de ámbito, y símbolos encontrados por nombres cotidianos y de LaTeX.
+- Requiere Core `v0.6.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Notas de lanzamiento], #link("/docs/launcher")[Documentación de Launcher]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- Pega una imagen del portapapeles en el estante, edita el texto preparado y abre la ubicación de un archivo. El deslizador de brillo de Configuración rápida puede activar o desactivar el brillo automático.
+- Los colores adaptados al clima siguen los glifos de las condiciones. Nublado y niebla conservan el tema de la aplicación.
+- Requiere Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Notas de lanzamiento], #link("/docs/bar")[Documentación de Bar]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- El brillo automático puede seguir la luz en cada pantalla compatible. Está desactivado hasta que lo actives.
+- Es menos probable que las actualizaciones de tema y apariencia queden bloqueadas.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Notas de lanzamiento], #link("/docs/core")[Documentación de Core]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

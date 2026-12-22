@@ -2,6 +2,15 @@
 
 #title[Changelog]
 
+= v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Calculator accepts grouped and natural-language dates, including parentheses, month names, phrases such as `3 days ago` and `in 2 weeks`, and Chinese forms. The same readings appear in All when the query is clearly a date calculation.
+- Missing or stale exchange rates refresh once per session. Currency results show flags, put `approx.` after a rounded amount, and list the rate and ECB date on two lines. Refresh remains available if an update fails.
+- Switching scopes with #kbd("Ctrl") + a number keeps the current query.
+- Symbols can be found by everyday names and LaTeX commands, such as `in`, `belong to` or `\in` for ∈. An exact symbol name ranks above emoji that only contain that word.
+- Requires Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Release notes on GitHub]
+
 = v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - Date arithmetic: add or subtract a duration, compare two dates, and convert a time between zones.

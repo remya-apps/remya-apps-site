@@ -13,7 +13,7 @@ Die ausführbare Datei heißt `remya_bar` und wird nach `~/.local/bin` installie
   [`remya_bar --settings [page]`], [Öffnet das eigenständige Einstellungsfenster und springt optional direkt zu einer der unten aufgeführten Seiten-IDs.],
   [`remya_bar timer`], [Listet Countdowns oder fügt einen mit einer Dauer (Timer) oder einer Uhrzeit (Wecker) hinzu. `pause`, `resume`, `cancel`, `snooze`, `pin` und `wait` steuern die laufende Leiste.],
   [`remya_bar stopwatch`], [Startet, schaltet um, speichert eine Runde oder setzt die Stoppuhr zurück. Ohne Verb wird ausgegeben, ob sie läuft.],
-  [`remya_bar shelf`], [Listet abgelegte Dateien und Text. `add`, `copy`, `open`, `rm`, `clear`, `paste` und `show` verwalten die Ablage.],
+  [`remya_bar shelf`], [Listet abgelegte Dateien und Text. `add`, `copy`, `open`, `rm`, `clear`, `paste` und `show` verwalten die Ablage. `paste` legt Dateien, Text oder ein Zwischenablagebild ab.],
 )
 
 Timer-, Stoppuhr- und Ablage-Befehle sprechen mit der bereits laufenden Leiste. Sie starten sie nicht. Läuft Bar nicht, beenden sie sich mit "Remy'a Bar is not running".

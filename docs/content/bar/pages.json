@@ -38,7 +38,7 @@
           "slug": "benchmark",
           "file": "benchmark.typ",
           "title": "Benchmark",
-          "description": "Why the release benchmark exists, how idle memory and CPU are measured, and the v0.5.0 result."
+          "description": "Why the release benchmark exists, how idle memory and CPU are measured, and the v0.6.0 result."
         }
       ]
     },

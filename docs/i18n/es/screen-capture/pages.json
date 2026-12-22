@@ -7,17 +7,17 @@
     "index": {
       "title": "Resumen",
       "description": "Qué hace Screen Capture y en qué estado se encuentra hoy.",
-      "sourceHash": "186cfa3dfd638d58"
+      "sourceHash": "61bf368ec4e44da8"
     },
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Screen Capture y asigna teclas en Hyprland para capturas, grabación y el selector de color.",
-      "sourceHash": "fef9cb56877c6851"
+      "sourceHash": "0eeb62906fd5e103"
     },
     "screenshots": {
       "title": "Capturas y edición",
-      "description": "Captura una región, una ventana, la pantalla o una página con desplazamiento, reconoce texto o escanea un código QR, y luego anota y recorta.",
-      "sourceHash": "389480ffc4e8b7a1"
+      "description": "Captura una región, una ventana, la pantalla o una página con desplazamiento (automático o a mano), reconoce texto o escanea un código QR, y luego anota y recorta.",
+      "sourceHash": "4c1688fd8298f0c8"
     },
     "recording": {
       "title": "Grabar tu pantalla",
@@ -42,32 +42,32 @@
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Screen Capture.",
-      "sourceHash": "9686da1b666fc291"
+      "sourceHash": "34e8eb09538f7410"
     },
     "benchmark": {
       "title": "Evaluación",
-      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque de la superposición, la memoria y la CPU, y el resultado de la v0.6.0.",
-      "sourceHash": "1b9ec37da15910b7"
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque de la superposición, la memoria y la CPU, y el resultado de la v0.7.0.",
+      "sourceHash": "678b26c89fb250ab"
     },
     "whats-next": {
       "title": "Próximamente",
       "description": "Actualizaciones recientes y dónde consultar los próximos planes.",
-      "sourceHash": "89f12fc61b957773"
+      "sourceHash": "98e75508b61dcfd0"
     },
     "cli": {
       "title": "Línea de comandos",
       "description": "Subcomandos de captura y las opciones de configuración y de segundo plano.",
-      "sourceHash": "381f5f6e7dc8e82a"
+      "sourceHash": "ce8a3f6cd70e66f3"
     },
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Almacenamiento de preferencias, dependencias, servicio en segundo plano y pila tecnológica.",
-      "sourceHash": "d5cd6edd27b60299"
+      "sourceHash": "fd4b215bf1a74aa0"
     },
     "development": {
       "title": "Desarrollo",
       "description": "Pila, organización del repositorio, regeneración del puente, preparación y las comprobaciones que hay que ejecutar.",
-      "sourceHash": "836b3917a1bd933b"
+      "sourceHash": "b9124a1d954c75b7"
     }
   }
 }

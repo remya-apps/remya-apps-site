@@ -7,8 +7,8 @@
       "shortName": "Core",
       "icon": "/art/world.svg",
       "stage": "Beta",
-      "version": "v0.5.0",
-      "releaseDate": "2026-12-16",
+      "version": "v0.6.0",
+      "releaseDate": "2026-12-22",
       "coreRequirement": null,
       "repository": "remya-core",
       "aurPackages": [
@@ -16,11 +16,17 @@
         "remya-core"
       ],
       "installCommand": "paru -S remya-core-bin",
-      "archiveName": "remya_core-0.5.0-linux-x86_64.tar.zst",
+      "archiveName": "remya_core-0.6.0-linux-x86_64.tar.zst",
       "techStack": "Rust 2024 · D-Bus (top.remya.Core1) · Dart CLI",
       "license": "PolyForm Noncommercial 1.0.0",
       "tagline": "The shared background service every Remy'a app needs. Install it once and your theme, account and preferences stay in sync.",
       "releases": [
+        {
+          "version": "v0.6.0",
+          "date": "2026-12-22",
+          "stage": "Beta",
+          "summary": "Automatic brightness for each supported display, off until you turn it on, and theme updates that no longer stay blocked."
+        },
         {
           "version": "v0.5.0",
           "date": "2026-12-16",
@@ -59,20 +65,26 @@
       "shortName": "Bar",
       "icon": "/art/bar.svg",
       "stage": "Beta",
-      "version": "v0.5.0",
-      "releaseDate": "2026-12-16",
-      "coreRequirement": "v0.5.0",
+      "version": "v0.6.0",
+      "releaseDate": "2026-12-22",
+      "coreRequirement": "v0.6.0",
       "repository": "remya-bar",
       "aurPackages": [
         "remya-bar-bin",
         "remya-bar"
       ],
       "installCommand": "paru -S remya-core-bin remya-bar-bin",
-      "archiveName": "remya_bar-0.5.0-linux-x86_64.tar.zst",
+      "archiveName": "remya_bar-0.6.0-linux-x86_64.tar.zst",
       "techStack": "Flutter 3.47.9 · Rust 2024 · gtk-layer-shell",
       "license": "PolyForm Noncommercial 1.0.0",
       "tagline": "A fluid top or bottom bar with your workspaces, music, system stats, notifications and a Quick Settings panel.",
       "releases": [
+        {
+          "version": "v0.6.0",
+          "date": "2026-12-22",
+          "stage": "Beta",
+          "summary": "Shelf paste of clipboard images, in-place text editing and opening a file's location, a Quick Settings auto-brightness toggle, and weather colors that follow the condition glyphs."
+        },
         {
           "version": "v0.5.0",
           "date": "2026-12-16",
@@ -135,20 +147,26 @@
       "shortName": "Screen Capture",
       "icon": "/art/screen-capture.svg",
       "stage": "Beta",
-      "version": "v0.6.0",
-      "releaseDate": "2026-12-16",
-      "coreRequirement": "v0.5.0",
+      "version": "v0.7.0",
+      "releaseDate": "2026-12-22",
+      "coreRequirement": "v0.6.0",
       "repository": "remya-screen-capture",
       "aurPackages": [
         "remya-screen-capture-bin",
         "remya-screen-capture"
       ],
       "installCommand": "paru -S remya-core-bin remya-screen-capture-bin",
-      "archiveName": "remya_screen_capture-0.6.0-linux-x86_64.tar.zst",
+      "archiveName": "remya_screen_capture-0.7.0-linux-x86_64.tar.zst",
       "techStack": "Flutter 3.50.2 · Rust 2024 · GPU Screen Recorder · libmpv · FFmpeg",
       "license": "PolyForm Noncommercial 1.0.0",
       "tagline": "Screenshots, scrolling captures, markup, screen recording with trimming, and a color picker in one tool.",
       "releases": [
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-22",
+          "stage": "Beta",
+          "summary": "Manual and automatic scrolling capture, a faster region overlay, and a smaller idle fast-start process."
+        },
         {
           "version": "v0.6.0",
           "date": "2026-12-16",
@@ -205,20 +223,26 @@
       "shortName": "Launcher",
       "icon": "/art/launcher.svg",
       "stage": "Beta",
-      "version": "v0.3.0",
-      "releaseDate": "2026-12-16",
-      "coreRequirement": "v0.5.0",
+      "version": "v0.4.0",
+      "releaseDate": "2026-12-22",
+      "coreRequirement": "v0.6.0",
       "repository": "remya-launcher",
       "aurPackages": [
         "remya-launcher-bin",
         "remya-launcher"
       ],
       "installCommand": "paru -S remya-core-bin remya-launcher-bin",
-      "archiveName": "remya_launcher-0.3.0-linux-x86_64.tar.zst",
+      "archiveName": "remya_launcher-0.4.0-linux-x86_64.tar.zst",
       "techStack": "Flutter 3.50.2 · Rust 2024 · SQLite · gtk-layer-shell",
       "license": "PolyForm Noncommercial 1.0.0",
       "tagline": "Open apps, files, websites and windows from the keyboard, do quick math, find emoji, and paste anything you copied before.",
       "releases": [
+        {
+          "version": "v0.4.0",
+          "date": "2026-12-22",
+          "stage": "Beta",
+          "summary": "Grouped and natural-language dates, automatic refresh of stale exchange rates, a search query that stays when you switch scopes, and symbols found by everyday and LaTeX names."
+        },
         {
           "version": "v0.3.0",
           "date": "2026-12-16",

@@ -10,13 +10,21 @@ Press your screenshot shortcut. The screen freezes right away, so open menus and
 - *Window*: pick a single window. Click copies it, and #kbd("Enter") opens it in the editor.
 - *Text*: drag copies recognized text. Click reads the window under the pointer, or the whole screen if there is no window. Hold #kbd("Shift") to adjust the selection, then choose *Extract text*.
 - *QR code*: drag scans immediately. Click scans the window. Decoded text is copied, and a single `http` or `https` link offers *Open*. Hold #kbd("Shift"), then *Scan QR*, to adjust first.
-- *Scrolling*: select a region, then choose *Scrolling*; Screen Capture scrolls down for you and joins the parts into one tall image.
+- *Scrolling*: select a region, then choose *Scrolling*. Screen Capture can scroll the page for you, or you can scroll by hand, and it joins the parts into one tall image.
 
 Press #kbd("Tab") to cycle Region, Window, Text and QR code. After left-dragging a region, choose *Copy* (#kbd("Ctrl") + #kbd("C")), *Edit* (#kbd("Enter")), or *Scrolling*.
 
 `remya_screen_capture screen` captures the display under the pointer and opens the result bar (copy, save or edit) without the overlay.
 
 To fine-tune a selection, hold #kbd("Shift") while dragging to keep the aspect ratio, move its edges by 1 pixel with the arrow keys, or by 10 pixels with #kbd("Shift") + arrow keys.
+
+= Scrolling capture
+
+After you choose *Scrolling*, the panel starts in automatic mode. The overlay keeps the pointer out of the shot. Click in the selection to choose where the wheel turns. If you move or use the pointer, automatic scrolling pauses until you stop.
+
+Choose *Scroll by hand*, or press #kbd("M"), to scroll the page yourself. Scroll down in the selection. If you scroll too far, scroll back a little until the content lines up again. Press #kbd("M") again to return to automatic scrolling.
+
+Press #kbd("Enter") or choose *Done* to keep the image. #kbd("Esc") goes back.
 
 = Annotate and crop
 

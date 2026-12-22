@@ -2,6 +2,14 @@
 
 #title[Changelog]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Scrolling capture can scroll by hand. Press #kbd("M") or choose *Scroll by hand*, scroll the page, then *Done*.
+- Automatic scrolling keeps the pointer out of the capture, pauses while you use the pointer, and lets you click where the wheel should turn.
+- The region overlay opens faster. Fast startup keeps less memory while idle.
+- Requires Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Release notes on GitHub]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Screen ruler*: `remya_screen_capture ruler` measures distances and areas. It snaps to nearby edges, and on a scaled display it can report logical or physical pixels.

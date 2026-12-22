@@ -17,14 +17,14 @@ Bar построен на Flutter (3.47.9) и Material Design 3 Expressive, с R
 - регистрирует схему настроек Bar в Core по пути `$XDG_DATA_HOME/remya/apps/remya-bar.json` (параметры читаются через Core как `AppPreferences('remya-bar')`);
 - включает пользовательский юнит `top.remya.bar.service` под `graphical-session.target`.
 
-История уведомлений хранится в SQLite.
+История уведомлений хранится в SQLite. Состояние полки — `$XDG_STATE_HOME/remya/bar/shelf.json`. Вставленные изображения лежат в `shelf-images/` рядом с ним и удаляются после того, как покидают полку и отмена больше не может их восстановить.
 
 = Зависимости
 
 - *Обязательные*: `gtk-layer-shell` (динамически слинкована, LGPL), `wayland`, `libxkbcommon`, `sqlite`, `inter-font`, `noto-fonts-cjk`, `networkmanager`, `bluez` и Remy'a Core.
 - *Опциональные*: `nvidia-utils` (`libnvidia-ml.so.1`, используется через NVML для метрик GPU NVIDIA) и `codexbar-cli` (бинарный файл `codexbar` для колец квот ИИ).
 
-Прочие интеграции: медиа использует MPRIS; трей представляет собой нативный хост StatusNotifierItem (SNI) и клиент DBusMenu; программное затемнение использует `hyprsunset`; Google Календарь, Google Задачи и синхронизация фото профиля Google используют интеграцию Google OAuth из Core.
+Прочие интеграции: медиа использует MPRIS; трей представляет собой нативный хост StatusNotifierItem (SNI) и клиент DBusMenu; программное затемнение использует `hyprsunset`; Google Календарь, Google Задачи и синхронизация фото профиля Google используют интеграцию Google OAuth из Core; Быстрые настройки могут переключать автоматическую яркость Core с ползунка яркости.
 
 = Пространства имён слоёв и CLI
 

@@ -28,7 +28,7 @@ Screen Capture 儲存庫如何組成、建置需要什麼，以及要執行哪�
 
 - FVM，Flutter SDK 釘選於 `.fvmrc`。
 - 來自 `rustup` 的 Rust。
-- 開發時需要同層、版本為 Core `v0.5.0` 的 `../remya-core` 檢出，供 `remya_client` 與 `remya_ui` 使用。發布套件不需要它。
+- 開發時需要同層、版本為 Core `v0.6.0` 的 `../remya-core` 檢出，供 `remya_client` 與 `remya_ui` 使用。發布套件不需要它。
 - 真實工作階段需要已安裝並正在執行的 Remy'a Core。
 
 #table(

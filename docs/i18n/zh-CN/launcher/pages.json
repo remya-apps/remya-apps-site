@@ -7,27 +7,27 @@
     "index": {
       "title": "概览",
       "description": "了解 Launcher 的功能与当前开发阶段。",
-      "sourceHash": "c06c28fd962fd20a"
+      "sourceHash": "b3332eefc28c9892"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Launcher、启用后台辅助服务并配置 Hyprland 快捷键绑定。",
-      "sourceHash": "cff0644ffcc89f6f"
+      "sourceHash": "9af3c1564682c3ec"
     },
     "search": {
       "title": "搜索与启动",
       "description": "在一个搜索框中查找并打开应用、文件、网页与窗口。",
-      "sourceHash": "5989eb993d6ec196"
+      "sourceHash": "0e52563b54aa0768"
     },
     "calculator": {
       "title": "计算器",
       "description": "直接在启动器中进行数学计算、单位换算与汇率转换。",
-      "sourceHash": "c164bb56f3ff4004"
+      "sourceHash": "40b4a0124c0a5db8"
     },
     "emoji": {
       "title": "表情与符号",
       "description": "离线搜索表情符号与特殊字符，并直接复制或粘贴。",
-      "sourceHash": "137de9f82ac265da"
+      "sourceHash": "f54a0c1f56f70285"
     },
     "clipboard": {
       "title": "剪贴板历史",
@@ -42,17 +42,17 @@
     "changelog": {
       "title": "更新日志",
       "description": "Launcher 各版本的更新内容。",
-      "sourceHash": "3ce24f57b9ec842e"
+      "sourceHash": "564c9b6cb8209fdc"
     },
     "benchmark": {
       "title": "性能测试",
-      "description": "发布性能测试的目的、启动时间、内存与 CPU 的测量方式，以及 v0.3.0 的结果。",
-      "sourceHash": "0e06c568e0914907"
+      "description": "发布性能测试的目的、启动时间、内存与 CPU 的测量方式，以及 v0.4.0 的结果。",
+      "sourceHash": "036b58cda4a387aa"
     },
     "whats-next": {
       "title": "后续计划",
-      "description": "v0.3.0 之后暂缓的功能与接下来的工作方向。",
-      "sourceHash": "837141bda218c086"
+      "description": "v0.4.0 之后暂缓的功能与接下来的工作方向。",
+      "sourceHash": "72d75ba53441fa57"
     },
     "cli": {
       "title": "命令行",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "后台服务、剪贴板存储、系统依赖以及技术栈。",
-      "sourceHash": "885a61396722714b"
+      "sourceHash": "c9e57606c22e7c05"
     },
     "development": {
       "title": "开发",

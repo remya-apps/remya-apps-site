@@ -7,7 +7,7 @@
 #table(
   columns: 2,
   table.header([命令], [操作]),
-  [`remya_screen_capture` / `region`], [打开区域遮罩层。左键拖拽后可选择复制、编辑或滚动截图。单击则复制整个屏幕。],
+  [`remya_screen_capture` / `region`], [打开区域遮罩层。左键拖拽后可选择复制、编辑或滚动截图。滚动可以自动进行，也可以手动进行。单击则复制整个屏幕。],
   [`remya_screen_capture window`], [以窗口模式打开遮罩层。],
   [`remya_screen_capture text`], [选择一个区域并复制其中的文字，或单击一个窗口。],
   [`remya_screen_capture qr`], [选择一个区域并扫描其中的二维码，或单击一个窗口。],

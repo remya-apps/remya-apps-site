@@ -20,14 +20,14 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("Otros Linux (Archivo de lanzamiento)", [
-    Descarga `remya_core-0.5.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-core/releases/tag/v0.5.0")[GitHub Releases]. Comprueba la descarga, descomprímela y ejecuta el instalador:
+    Descarga `remya_core-0.6.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[GitHub Releases]. Comprueba la descarga, descomprímela y ejecuta el instalador:
     #archive-install("core")
     Para instalar también el actualizador opcional del sistema:
     #raw("sudo python tool/install_system_updater.py", block: true, lang: "fish")
   ]),
 )
 
-Core se inicia automáticamente con tu sesión. No hay nada más que configurar.
+Core se inicia automáticamente con tu sesión. No hay nada más que configurar. El #link("/docs/core/automatic-brightness")[brillo automático] basado en sensor necesita `iio-sensor-proxy`. El brillo de monitores externos sigue necesitando `ddcutil`.
 
 = Actualizar
 
@@ -36,5 +36,5 @@ Si instalaste desde el AUR, actualiza con tu asistente de AUR como de costumbre.
 En NixOS, cambia la versión en la URL del lanzamiento de tu `flake.nix` y reconstruye. Si usas varias aplicaciones Remy'a, actualízalas juntas para que compartan el mismo Core. El actualizador opcional del sistema es solo para Arch Linux.
 
 #note[
-  *¿Vienes del antiguo paquete todo-en-uno de Settings?* Tu configuración existente no se traslada automáticamente. Sigue #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para mover los archivos a mano.
+  *¿Vienes del antiguo paquete todo-en-uno de Settings?* Tu configuración existente no se traslada automáticamente. Sigue #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/xdg-layout.md#moving-existing-configuration")[Mover configuración existente] para mover los archivos a mano.
 ]

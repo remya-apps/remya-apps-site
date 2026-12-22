@@ -7,11 +7,11 @@ Remy'a は XDG ベースディレクトリレイアウトに従います。絶�
 #table(
   columns: 2,
   table.header([用途], [デフォルトの保存場所]),
-  [システム設定], [`~/.config/remya/system/`],
+  [システム設定], [`~/.config/remya/system/`（自動輝度を初めて保存したあとは `auto-brightness.toml` を含む）],
   [共有テーマ、時刻と日付の形式、フォント、アクセント、Google アカウントおよび AI 設定], [`~/.config/remya/shared/`],
   [アプリ環境設定（Core が管理）], [`~/.config/remya/<app>/settings.toml`],
   [アプリ環境設定の登録情報], [`~/.local/share/remya/apps/<id>.json`],
-  [デーモン状態および SQLite データベース], [`~/.local/state/remya/`],
+  [デーモン状態および SQLite データベース], [`~/.local/state/remya/`（カメラ測定がカメラを復元するあいだ、Core は一時的に `auto-brightness-camera.json` を保持することがあります）],
   [キャッシュ（アバター、プレビュー、カレンダー）], [`~/.cache/remya/`],
 )
 

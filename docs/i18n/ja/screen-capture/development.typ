@@ -28,7 +28,7 @@ Screen Capture リポジトリの構成、ビルドに必要なもの、実行�
 
 - FVM。Flutter SDK は `.fvmrc` でピンされています。
 - `rustup` の Rust。
-- 開発中は、Core `v0.5.0` の兄弟チェックアウト `../remya-core`。`remya_client` と `remya_ui` 用です。リリースバンドルには不要です。
+- 開発中は、Core `v0.6.0` の兄弟チェックアウト `../remya-core`。`remya_client` と `remya_ui` 用です。リリースバンドルには不要です。
 - 実際のセッションでは、インストールされ動作している Remy'a Core。
 
 #table(

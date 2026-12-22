@@ -2,6 +2,13 @@
 
 #title[Änderungsprotokoll]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- *Ablage*: Füge ein Zwischenablagebild mit #kbd("Ctrl") + #kbd("V") ein. Bearbeite abgelegten Text in der Vorschau und öffne den Speicherort einer Datei. Zeilenschaltflächen warten nicht mehr auf einen Doppelklick.
+- *Schnelleinstellungen*: Das Symbol auf dem Helligkeitsregler schaltet die automatische Helligkeit ein oder aus. Automatische Änderungen zeigen das Helligkeits-Pop-up nicht.
+- *Wetter*: Wetterabhängige Farben folgen den Bedingungssymbolen. Bewölkt und Nebel behalten das App-Design.
+- Erfordert Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Versionshinweise]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Arbeitsbereiche*: Zeige auf einen Arbeitsbereich, um seine Fenster in der Vorschau zu sehen, und ziehe ein Fenster auf einen anderen Arbeitsbereich.

@@ -2,6 +2,14 @@
 
 #title[変更履歴]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- スクロールキャプチャは手動でスクロールできます。#kbd("M") を押すか *Scroll by hand* を選び、ページをスクロールしてから *Done* を選びます。
+- 自動スクロールはポインターをキャプチャの外に保ち、ポインターを使っているあいだは一時停止し、ホイールが回る位置をクリックで選べます。
+- 領域オーバーレイはより速く開きます。高速起動はアイドル時のメモリを少なく保ちます。
+- Remy'a Core `v0.6.0` が必要です。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub のリリースノート]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *画面ルーラー*: `remya_screen_capture ruler` は距離と面積を測ります。近くの端にスナップし、スケールされたディスプレイでは論理ピクセルまたは物理ピクセルで表示できます。

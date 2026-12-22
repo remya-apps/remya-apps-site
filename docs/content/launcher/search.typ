@@ -17,6 +17,8 @@ Launcher is split into *scopes*. Switch between them with #kbd("Ctrl") + a numbe
   [#link("/docs/launcher/emoji")[Chars (Emoji & symbols)]], [#kbd("Ctrl") + #kbd("8")], [`:`],
 )
 
+Switching scopes with #kbd("Ctrl") + a number keeps what you already typed. A prefix character still switches scope and does not stay in the field.
+
 = All & Apps
 
 The default *All* scope searches apps, files, folders, and your browser bookmarks and history in one list, with the most relevant result first, whatever its type (see #link("#how-results-are-ranked")[How results are ranked]). *Apps* focuses on installed applications; if no app matches, it suggests packages you could install from local package metadata.
@@ -24,7 +26,7 @@ The default *All* scope searches apps, files, folders, and your browser bookmark
 - #kbd("Enter") opens the selected result.
 - #kbd("Alt") + #kbd("1")–#kbd("9") opens one of the first nine results.
 - #kbd("Ctrl") + #kbd("Right") shows an app's open windows and extra actions.
-- Quick calculations and URLs you type directly stay at the top.
+- Quick calculations and URLs you type directly stay at the top. Clear date calculations such as `3 days ago` or `today - (2 weeks + 3 days)` appear there too. A bare date such as `today` or `Mar 20` does not.
 - Right-click a result to open its actions. The same menu is on Apps, Files, Web, Calculator and Clipboard rows.
 - In the mixed list, apps keep their own icons. Files use a square, web pages a circle, and commands a cookie shape.
 

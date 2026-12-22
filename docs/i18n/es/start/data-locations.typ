@@ -7,11 +7,11 @@ Remy'a sigue la estructura de directorios base XDG. Solo se respetan las variabl
 #table(
   columns: 2,
   table.header([Propósito], [Ubicación predeterminada]),
-  [Configuración del sistema], [`~/.config/remya/system/`],
+  [Configuración del sistema], [`~/.config/remya/system/` (incluye `auto-brightness.toml` después de guardar el brillo automático por primera vez)],
   [Tema compartido, formatos de hora y fecha, fuentes, acento, cuenta de Google y configuración de IA], [`~/.config/remya/shared/`],
   [Preferencias de aplicaciones (gestionadas por Core)], [`~/.config/remya/<app>/settings.toml`],
   [Registros de preferencias de aplicaciones], [`~/.local/share/remya/apps/<id>.json`],
-  [Estado del demonio y bases de datos SQLite], [`~/.local/state/remya/`],
+  [Estado del demonio y bases de datos SQLite], [`~/.local/state/remya/` (Core puede conservar un momento `auto-brightness-camera.json` mientras una medición de la cámara restaura la cámara)],
   [Caché (avatares, vistas previas, Calendar)], [`~/.cache/remya/`],
 )
 

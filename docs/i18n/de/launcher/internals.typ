@@ -43,8 +43,8 @@ Für `remya_launcher --settings <page>` registrierte Seiten (auch unter *Setting
 
 - *Dateien*: die Inhaltssuche nutzt `ripgrep`; die Aktion *Datei kopieren* nutzt `wl-copy` aus `wl-clipboard`.
 - *Web*: lokaler Index von Firefox- und Chromium-Verlauf sowie Lesezeichen (mit dauerhaften Favicons), nur für ausdrücklich gewählte Profile erstellt.
-- *Taschenrechner*: `fend-core` mit chemischen Berechnungen zu molarer Masse und Konzentration, Datumsrechnung und Wechselkursen von der EZB (Opt-in). Ein angehefteter Berechnungstyp und angeheftete Verlaufseinträge werden mit dem Verlauf gespeichert.
-- *Zeichen*: Offline-Emoji-18.0-Daten in 7 Sprachen. Der Symbolkatalog wird im selben Schema erzeugt und nutzt dieselbe Suche.
+- *Taschenrechner*: `fend-core` mit chemischen Berechnungen zu molarer Masse und Konzentration, gruppierten und natürlichsprachlichen Daten sowie EZB-Kursen, die einmal pro Sitzung aktualisiert werden, wenn sie fehlen oder veraltet sind. Ein angehefteter Berechnungstyp und angeheftete Verlaufseinträge werden mit dem Verlauf gespeichert.
+- *Zeichen*: Offline-Emoji-18.0-Daten in 7 Sprachen. Der Symbolkatalog wird im selben Schema erzeugt und nutzt dieselbe Suche. Symbole indexieren außerdem Unicode-NamesList-Aliase, Typst- und Julia/LaTeX-Namen sowie kuratierte Alltagssynonyme. Ein exaktes Symbolschlüsselwort steht über teilweisen Emoji-Treffern.
 
 = Suchrangfolge
 
@@ -93,7 +93,7 @@ Jede Quelle behält ihre eigenen Wahlen unter demselben Benutzer: Apps und Datei
 
 = Abhängigkeiten
 
-- *Erforderlich*: Remy'a Core `v0.5.0`, `gtk-layer-shell`, `inter-font`.
+- *Erforderlich*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
 - *Optional*: `ripgrep`, `wl-clipboard`.
 
 = Tech-Stack

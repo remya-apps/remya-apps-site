@@ -4,6 +4,31 @@
 
 整个套件的发布历史，按时间由新到旧排列。每款应用也都有各自的更新日志：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- 滚动截图可以手动滚动。自动滚动会让指针不进入画面，并在您使用指针时暂停。
+- 区域遮罩层打开更快，快速启动在空闲时占用更少内存。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[发布说明]，#link("/docs/screen-capture")[Screen Capture 文档]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- 分组与自然语言日期、汇率在缺失或过期时刷新、切换作用域时保留搜索查询，以及按日常名称与 LaTeX 名称查找符号。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[发布说明]，#link("/docs/launcher")[Launcher 文档]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- 将剪贴板图片粘贴到暂存架、编辑已暂存的文本，并打开文件所在位置。快捷设置中的亮度滑块可以打开或关闭自动亮度。
+- 随天气变化的配色跟随天气图标。多云与雾保持应用主题。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[发布说明]，#link("/docs/bar")[Bar 文档]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- 自动亮度可以在每台受支持的显示器上跟随光线。在您开启之前，它保持关闭。
+- 主题与外观更新更不容易一直处于阻塞状态。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[发布说明]，#link("/docs/core")[Core 文档]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

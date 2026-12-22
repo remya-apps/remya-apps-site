@@ -7,7 +7,7 @@
     "index": {
       "title": "概覽",
       "description": "認識 Remy'a Apps 的定位、現有應用程式與執行環境需求。",
-      "sourceHash": "7b759a3a073935fc"
+      "sourceHash": "8df198c5d5210a0b"
     },
     "install": {
       "title": "安裝",
@@ -17,12 +17,12 @@
     "release-notes": {
       "title": "版本說明",
       "description": "全系列應用程式在各個版本中的變更內容。",
-      "sourceHash": "f09aecbf4ce3f0fd"
+      "sourceHash": "6318880086a4fa4a"
     },
     "data-locations": {
       "title": "資料儲存位置",
       "description": "Remy'a 儲存設定、狀態與快取的位置，以及在背景執行的服務。",
-      "sourceHash": "15d50a1174dc0536"
+      "sourceHash": "d017a578b408b1a5"
     }
   }
 }

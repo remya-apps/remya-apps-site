@@ -18,8 +18,8 @@ Remy'a Bar is a fluid status bar for Hyprland. It sits at the top or bottom of e
 - *Weather*: current conditions in the bar and an hourly or 7-day forecast panel with saved locations. The hourly chart draws precipitation behind the temperature line.
 - *Clock, Calendar & Tasks*: month, week and agenda views with optional read-only Google Calendar events and Google Tasks integration. The clock follows the shared Remy'a time and date formats.
 - *Timers*: countdowns, alarms and a stopwatch, with the next one on the bar and a timer you can pin to the desktop.
-- *Shelf*: files, text and new downloads, staged by drag, paste or `remya_bar shelf add`. A preview sits beside the list, including highlighted code and images.
-- *Quick Settings sidebar*: network, Bluetooth, audio, night light, dark mode, Do Not Disturb, airplane mode, power saver, mic mute, power actions, screenshot, recording, a screen ruler, and Launcher clipboard shortcuts, and an on-screen keyboard.
+- *Shelf*: files, text, images and new downloads, staged by drag, paste or `remya_bar shelf add`. Paste also takes a clipboard image. A preview sits beside the list, including highlighted code and images. Edit staged text, or open a file's location.
+- *Quick Settings sidebar*: network, Bluetooth, audio, night light, dark mode, Do Not Disturb, airplane mode, power saver, mic mute, power actions, screenshot, recording, a screen ruler, automatic brightness, and Launcher clipboard shortcuts, and an on-screen keyboard.
 - *Volume and brightness pop-ups* with draggable sliders that stay visible even over fullscreen apps.
 - *Notification history* that survives restarts, with grouped alerts, left or right popup placement, Do Not Disturb and quiet hours.
 - *Top or bottom placement*, row-by-row layout customization, and a shared Material theme across all Remy'a apps.

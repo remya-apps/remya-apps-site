@@ -28,7 +28,7 @@ Cómo está organizado el repositorio de Screen Capture, qué necesitas para com
 
 - FVM, con el SDK de Flutter fijado en `.fvmrc`.
 - Rust desde `rustup`.
-- Una copia hermana `../remya-core` en Core `v0.5.0` mientras desarrollas, para `remya_client` y `remya_ui`. Un paquete de lanzamiento no la necesita.
+- Una copia hermana `../remya-core` en Core `v0.6.0` mientras desarrollas, para `remya_client` y `remya_ui`. Un paquete de lanzamiento no la necesita.
 - Remy'a Core instalado y en ejecución para una sesión real.
 
 #table(

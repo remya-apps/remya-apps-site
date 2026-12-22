@@ -7,17 +7,17 @@
     "index": {
       "title": "概要",
       "description": "Screen Capture でできることと現在の状況。",
-      "sourceHash": "186cfa3dfd638d58"
+      "sourceHash": "61bf368ec4e44da8"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Screen Capture をインストールし、スクリーンショット、録画、カラーピッカーを Hyprland のキーに割り当てる方法。",
-      "sourceHash": "fef9cb56877c6851"
+      "sourceHash": "0eeb62906fd5e103"
     },
     "screenshots": {
       "title": "スクリーンショットと編集",
-      "description": "領域、ウィンドウ、画面、またはスクロールページをキャプチャし、文字を認識するか QR コードを読み取り、注釈付けや切り抜きを行います。",
-      "sourceHash": "389480ffc4e8b7a1"
+      "description": "領域、ウィンドウ、画面、またはスクロールページ（自動または手動）をキャプチャし、文字を認識するか QR コードを読み取り、注釈付けや切り抜きを行います。",
+      "sourceHash": "4c1688fd8298f0c8"
     },
     "recording": {
       "title": "画面の録画",
@@ -42,32 +42,32 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Screen Capture の各リリースにおける変更点。",
-      "sourceHash": "9686da1b666fc291"
+      "sourceHash": "34e8eb09538f7410"
     },
     "benchmark": {
       "title": "ベンチマーク",
-      "description": "リリースベンチマークの目的、オーバーレイの起動時間、メモリ、CPU の測定方法、v0.6.0 の結果。",
-      "sourceHash": "1b9ec37da15910b7"
+      "description": "リリースベンチマークの目的、オーバーレイの起動時間、メモリ、CPU の測定方法、v0.7.0 の結果。",
+      "sourceHash": "678b26c89fb250ab"
     },
     "whats-next": {
       "title": "今後の予定",
       "description": "最近のアップデートと今後の計画の確認先。",
-      "sourceHash": "89f12fc61b957773"
+      "sourceHash": "98e75508b61dcfd0"
     },
     "cli": {
       "title": "コマンドライン",
       "description": "キャプチャのサブコマンドと、設定およびバックグラウンドのフラグ。",
-      "sourceHash": "381f5f6e7dc8e82a"
+      "sourceHash": "ce8a3f6cd70e66f3"
     },
     "internals": {
       "title": "設定と内部構造",
       "description": "設定の保存場所、依存関係、バックグラウンドサービス、技術スタック。",
-      "sourceHash": "d5cd6edd27b60299"
+      "sourceHash": "fd4b215bf1a74aa0"
     },
     "development": {
       "title": "開発",
       "description": "技術スタック、リポジトリ構成、ブリッジの再生成、セットアップ、実行するチェック。",
-      "sourceHash": "836b3917a1bd933b"
+      "sourceHash": "b9124a1d954c75b7"
     }
   }
 }

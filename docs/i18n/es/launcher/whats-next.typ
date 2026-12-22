@@ -2,7 +2,7 @@
 
 #title[Próximamente]
 
-Las funciones previamente en cola aquí — arranque rápido residente opcional, entrada directa `--characters`, cálculos químicos y controles de elección unificados — salieron en la `v0.1.0`. La aritmética de fechas salió en la `v0.3.0`.
+Las funciones previamente en cola aquí — arranque rápido residente opcional, entrada directa `--characters`, cálculos químicos y controles de elección unificados — salieron en la `v0.1.0`. La aritmética de fechas salió en la `v0.3.0`. Las fechas agrupadas y en lenguaje natural, la actualización automática de tipos de cambio, una consulta conservada al cambiar de ámbito y los nombres cotidianos y de LaTeX de los símbolos salieron en la `v0.4.0`.
 
 Aplazado por ahora en la Calculadora:
 

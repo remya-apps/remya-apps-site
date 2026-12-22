@@ -2,6 +2,13 @@
 
 #title[Registro de cambios]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- El brillo automático puede seguir la luz en cada pantalla compatible. Está desactivado hasta que lo actives. Core usa un sensor de luz ambiental o una estimación de luz diurna, y usa una cámara solo si seleccionas una.
+- Un cambio manual de brillo se mantiene hasta que cambia la luz. Puedes restablecer el brillo aprendido y puedes dejar una pantalla fuera.
+- Es menos probable que un cambio del tema o de la apariencia compartidos quede bloqueado tras otra actualización.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Notas de lanzamiento]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - Cuando una preferencia del sistema gestionada cambia fuera de Remy'a, Core actualiza su instantánea guardada al refrescar si puede verificar el valor nuevo. Esa actualización no vuelve a escribir en el escritorio. Las confirmaciones pendientes y las escrituras fallidas se dejan como están.

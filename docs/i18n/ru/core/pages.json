@@ -7,37 +7,42 @@
     "index": {
       "title": "Обзор",
       "description": "Фоновый сервис, необходимый каждому приложению Remy'a: установите один раз — открывать в нём ничего не нужно.",
-      "sourceHash": "2b528ac934d53125"
+      "sourceHash": "262a56c8308010bc"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Core из AUR или архива релиза перед любым другим приложением Remy'a.",
-      "sourceHash": "a6cdc66656ff1f1e"
+      "sourceHash": "6e3641a78b4801f8"
+    },
+    "automatic-brightness": {
+      "title": "Автоматическая яркость",
+      "description": "Как Core может следовать за освещением вокруг вас, какие источники он использует и что остаётся выключенным, пока вы это не включите.",
+      "sourceHash": "4091c42f71f8e9c8"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Core.",
-      "sourceHash": "7d9027c4691ae5e9"
+      "sourceHash": "1692da91f347b00c"
     },
     "architecture": {
       "title": "Архитектура",
       "description": "Демон, инструмент командной строки, системный обновитель и клиентские пакеты, составляющие Core.",
-      "sourceHash": "cb9c41f563fae60a"
+      "sourceHash": "6c86ca02bfe6d467"
     },
     "settings-model": {
       "title": "Модель настроек",
       "description": "Как Core разделяет настройки на уровни, когда берёт под управление системную функцию и как приложения хранят параметры.",
-      "sourceHash": "bc9d8abd0fd1c5f4"
+      "sourceHash": "aa95897de91820bc"
     },
     "cli": {
       "title": "Справочник CLI",
       "description": "Каждая команда remya и что она делает.",
-      "sourceHash": "d6b89b1deba21c13"
+      "sourceHash": "cdde611ce8337106"
     },
     "dbus-and-files": {
       "title": "D-Bus и файлы",
       "description": "Куда Core устанавливает файлы, какие сервисы регистрирует и какие файлы Hyprland записывает.",
-      "sourceHash": "58e128895bda8d87"
+      "sourceHash": "40fa2269498c4eea"
     },
     "benchmark": {
       "title": "Замер",
@@ -47,7 +52,7 @@
     "development": {
       "title": "Разработка",
       "description": "Как собрать демон и CLI, оболочка NixOS и проверки, которые нужно запустить.",
-      "sourceHash": "3653edb5ced73fc1"
+      "sourceHash": "e1b30c4c086a7bf5"
     }
   }
 }

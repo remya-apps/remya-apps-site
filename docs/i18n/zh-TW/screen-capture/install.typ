@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。請先安裝或更新 Core，再安裝 Screen Capture。NixOS 模組已內含 Core。
+Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。請先安裝或更新 Core，再安裝 Screen Capture。NixOS 模組已內含 Core。
 
 = 安裝
 
@@ -25,7 +25,7 @@ Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。請先安裝�
     截圖、錄影與影片剪輯所需的工具已隨套件提供。
   ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.6.0")[GitHub Releases] 下載 `remya_screen_capture-0.6.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub Releases] 下載 `remya_screen_capture-0.7.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
     #archive-install("screen-capture")
     請確認您的發行版已安裝 `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font` 與 `fontconfig`；若要使用螢幕錄影與影片剪輯功能，還需安裝 `gpu-screen-recorder`、`ffmpeg`、`mpv` 與 `libepoxy`。
   ]),
@@ -73,6 +73,8 @@ hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 應用程式內部的快捷鍵請參閱 #link("/docs/screen-capture/screenshots")[截圖]、#link("/docs/screen-capture/recording")[錄影]、#link("/docs/screen-capture/color-picker")[取色器] 與 #link("/docs/screen-capture/ruler")[螢幕尺規] 頁面。
 
 = 更新
+
+升級前請先完成任何錄影並關閉 Screen Capture。若快速啟動正在執行，請以 `systemctl --user stop top.remya.screen_capture.gui.service` 停止它。安裝程式會在作用中的圖形工作階段再次啟動該服務。請先安裝或更新 Core `v0.6.0`。
 
 使用您的 AUR 輔助工具進行更新（例如 `paru -Syu`），或使用新版發布封存檔重複上述安裝步驟。
 

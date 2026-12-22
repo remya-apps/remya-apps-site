@@ -24,19 +24,19 @@ Führe es am Netz aus, in der Hyprland-Sitzung, die du tatsächlich nutzt, mit d
 
 `python benchmark/run.py --output result.json` schreibt denselben Datensatz, den das Release festschreibt.
 
-= v0.5.0
+= v0.6.0
 
-Gemessen am 2026-12-16 auf einem Intel Core Ultra 7 255H mit 3 Displays. Der Lauf hat bestanden.
+Gemessen am 2026-12-22 auf einem Intel Core Ultra 7 255H mit 3 Displays. Der Lauf hat bestanden.
 
 #table(
   columns: 4,
   table.header([Kennzahl], [Ergebnis], [Grenze], [Bedeutung]),
-  [Arbeitsspeicher], [274 MiB], [375 MiB], [Median der PSS von Leiste und Kindprozessen über fünf Leerlaufminuten.],
-  [CPU], [5,6 % eines Kerns], [16 %], [Mittlere CPU von `top.remya.bar.service` im selben Zeitfenster.],
+  [Arbeitsspeicher], [259 MiB], [375 MiB], [Median der PSS von Leiste und Kindprozessen über fünf Leerlaufminuten.],
+  [CPU], [9,1 % eines Kerns], [16 %], [Mittlere CPU von `top.remya.bar.service` im selben Zeitfenster.],
 )
 
-Die residente Leiste nutzt im Leerlauf 274 MiB und 5,6 % eines CPU-Kerns.
+Die residente Leiste nutzt im Leerlauf 259 MiB und 9,1 % eines CPU-Kerns.
 
-Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`]. Er enthält die SHA-256 des gemessenen Bundles, sodass die Zahl an dieses Archiv gebunden bleibt.
+Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`]. Er enthält die SHA-256 des gemessenen Bundles, sodass die Zahl an dieses Archiv gebunden bleibt.
 
 Einrichtung und die übrigen Prüfungen stehen auf der Seite #link("/docs/bar/development")[Entwicklung].

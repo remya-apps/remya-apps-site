@@ -43,8 +43,8 @@ Pages registered for `remya_launcher --settings <page>` (also shown under *Setti
 
 - *Files*: content search uses `ripgrep`; the *Copy file* action uses `wl-copy` from `wl-clipboard`.
 - *Web*: local index of Firefox and Chromium history and bookmarks (with persistent favicons), built only for opted-in profiles.
-- *Calculator*: `fend-core` with chemistry molar mass and concentration conversions, date arithmetic, and exchange rates from the ECB (opt-in). A pinned calculation type and pinned history entries are stored with the history.
-- *Characters*: offline Emoji 18.0 data in 7 languages. The symbols catalog is generated in the same schema and uses the same search.
+- *Calculator*: `fend-core` with chemistry molar mass and concentration conversions, grouped and natural-language dates, and ECB rates that refresh once per session when missing or stale. A pinned calculation type and pinned history entries are stored with the history.
+- *Characters*: offline Emoji 18.0 data in 7 languages. The symbols catalog is generated in the same schema and uses the same search. Symbols also index Unicode NamesList aliases, Typst and Julia/LaTeX names, and curated everyday synonyms. An exact symbol keyword ranks above partial emoji matches.
 
 = Search ranking
 
@@ -93,7 +93,7 @@ Each source keeps its own choices under the same user: Apps and Files up to 365 
 
 = Dependencies
 
-- *Required*: Remy'a Core `v0.5.0`, `gtk-layer-shell`, `inter-font`.
+- *Required*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
 - *Optional*: `ripgrep`, `wl-clipboard`.
 
 = Tech stack

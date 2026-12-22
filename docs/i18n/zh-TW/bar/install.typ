@@ -5,7 +5,7 @@
 #app-meta("bar")
 
 #note[
-  Bar `v0.5.0` 需要 #link("/docs/core")[Remy'a Core] `v0.5.0`。請先安裝或更新 Core，再安裝 Bar。NixOS 模組已內含 Core。
+  Bar `v0.6.0` 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。請先安裝或更新 Core，再安裝 Bar。NixOS 模組已內含 Core。
 ]
 
 = 安裝
@@ -24,7 +24,7 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_bar-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[GitHub Releases] 下載 `remya_bar-0.6.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
     #archive-install("bar")
   ]),
 )

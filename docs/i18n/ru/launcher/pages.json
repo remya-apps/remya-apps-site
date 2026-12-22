@@ -7,27 +7,27 @@
     "index": {
       "title": "Обзор",
       "description": "Что умеет Launcher и на какой стадии разработки он находится сейчас.",
-      "sourceHash": "c06c28fd962fd20a"
+      "sourceHash": "b3332eefc28c9892"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Launcher, включите фоновые службы и настройте горячие клавиши Hyprland.",
-      "sourceHash": "cff0644ffcc89f6f"
+      "sourceHash": "9af3c1564682c3ec"
     },
     "search": {
       "title": "Поиск и запуск",
       "description": "Находите и открывайте приложения, файлы, сайты и окна из одной строки поиска.",
-      "sourceHash": "5989eb993d6ec196"
+      "sourceHash": "0e52563b54aa0768"
     },
     "calculator": {
       "title": "Калькулятор",
       "description": "Вычисления, конвертация единиц измерения и валют прямо в лаунчере.",
-      "sourceHash": "c164bb56f3ff4004"
+      "sourceHash": "40b4a0124c0a5db8"
     },
     "emoji": {
       "title": "Эмодзи и символы",
       "description": "Ищите эмодзи и символы офлайн, копируйте или сразу вставляйте их.",
-      "sourceHash": "137de9f82ac265da"
+      "sourceHash": "f54a0c1f56f70285"
     },
     "clipboard": {
       "title": "История буфера обмена",
@@ -42,17 +42,17 @@
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Launcher.",
-      "sourceHash": "3ce24f57b9ec842e"
+      "sourceHash": "564c9b6cb8209fdc"
     },
     "benchmark": {
       "title": "Замер",
-      "description": "Зачем нужен замер релиза, как измеряются время запуска, память и CPU, и результат v0.3.0.",
-      "sourceHash": "0e06c568e0914907"
+      "description": "Зачем нужен замер релиза, как измеряются время запуска, память и CPU, и результат v0.4.0.",
+      "sourceHash": "036b58cda4a387aa"
     },
     "whats-next": {
       "title": "Что дальше",
-      "description": "Отложенные функции и предстоящая работа после v0.3.0.",
-      "sourceHash": "837141bda218c086"
+      "description": "Отложенные функции и предстоящая работа после v0.4.0.",
+      "sourceHash": "72d75ba53441fa57"
     },
     "cli": {
       "title": "Командная строка",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Фоновые сервисы, хранение буфера обмена, зависимости и стек технологий.",
-      "sourceHash": "885a61396722714b"
+      "sourceHash": "c9e57606c22e7c05"
     },
     "development": {
       "title": "Разработка",

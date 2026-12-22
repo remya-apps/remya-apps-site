@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher には #link("/docs/core")[Remy'a Core] `v0.5.0` が必要です。先に Core をインストールまたは更新してから、Launcher を導入してください。NixOS モジュールには Core が含まれています。
+Launcher には #link("/docs/core")[Remy'a Core] `v0.6.0` が必要です。先に Core をインストールまたは更新してから、Launcher を導入してください。NixOS モジュールには Core が含まれています。
 
 = インストール
 
@@ -25,7 +25,7 @@ Launcher には #link("/docs/core")[Remy'a Core] `v0.5.0` が必要です。先�
     `ripgrep`、`wl-clipboard`、その他のヘルパーはパッケージに含まれます。
   ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    先に Core `v0.5.0` をインストールし、#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.3.0")[GitHub Releases] から `remya_launcher-0.3.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
+    先に Core `v0.6.0` をインストールし、#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] から `remya_launcher-0.4.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
     #archive-install("launcher")
     システムに `gtk-layer-shell` と `inter-font` がインストールされていること、またファイル内容検索と *Copy file* を使う場合は `ripgrep` と `wl-clipboard` もあることを確認してください。
   ]),

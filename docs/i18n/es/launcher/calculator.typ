@@ -13,8 +13,8 @@ Pulsa #kbd("Ctrl") + #kbd("5") o escribe `=` para abrir la calculadora. Los resu
 - Enteros en diferentes bases, anchos de bits y signo.
 - Inspeccionar cómo se almacena un número en FP32, FP16 o BF16.
 - Conversiones de zonas horarias.
-- Aritmética de fechas: suma o resta una duración (`today + 2 weeks 3 days`) o compara dos fechas (`today - 2025-01-01`).
-- Tipos de cambio de divisas del Banco Central Europeo (se obtienen solo al actualizar explícitamente).
+- Aritmética de fechas: suma o resta una duración (`today + 2 weeks 3 days`), agrupa con paréntesis (`today - (2 weeks + 3 days)`), compara dos fechas (`today - 2025-01-01` o `days until 2027-01-01`) y usa frases como `3 days ago`, `in 2 weeks`, `3 weeks after Mar 20 2026` o formas chinas como `3天后`.
+- Tipos de cambio de divisas del Banco Central Europeo. Si los tipos faltan o están desfasados, Launcher los obtiene una vez en esa sesión y muestra el resultado cuando llegan. Una actualización fallida conserva los últimos tipos utilizables; aún puedes actualizar con *Actualizar* o #kbd("Ctrl") + #kbd("R"). Los resultados de divisas muestran banderas junto a los códigos. Un importe redondeado se marca con `approx.` después del número. El tipo y la fecha del BCE van en dos líneas bajo el resultado.
 
 Launcher elige el tipo de cálculo a partir de lo que escribes. Fija Matemáticas, Unidades, Divisas, Fecha o Bits cuando quieres que la siguiente entrada permanezca en ese tipo. Fija una entrada del historial y sigue fijada después de cerrar Launcher y volver a abrirlo.
 

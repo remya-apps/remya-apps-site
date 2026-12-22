@@ -2,6 +2,15 @@
 
 #title[Registro de cambios]
 
+= v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- La calculadora acepta fechas agrupadas y en lenguaje natural, incluidos paréntesis, nombres de meses, frases como `3 days ago` e `in 2 weeks`, y formas chinas. Las mismas lecturas aparecen en Todo cuando la consulta es claramente un cálculo de fecha.
+- Los tipos de cambio que faltan o están desfasados se actualizan una vez por sesión. Los resultados de divisas muestran banderas, ponen `approx.` después de un importe redondeado y listan el tipo y la fecha del BCE en dos líneas. Actualizar sigue disponible si una actualización falla.
+- Cambiar de ámbito con #kbd("Ctrl") + un número conserva la consulta actual.
+- Los símbolos se pueden encontrar por nombres cotidianos y comandos de LaTeX, como `in`, `belong to` o `\in` para ∈. Un nombre de símbolo exacto queda por encima de los emojis que solo contienen esa palabra.
+- Requiere Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Notas de lanzamiento en GitHub]
+
 = v0.3.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - Aritmética de fechas: suma o resta una duración, compara dos fechas y convierte una hora entre zonas.

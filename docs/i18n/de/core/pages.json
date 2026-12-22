@@ -7,37 +7,42 @@
     "index": {
       "title": "Übersicht",
       "description": "Der Hintergrunddienst, den jede Remy'a-App benötigt: einmal installieren, und es muss nichts geöffnet werden.",
-      "sourceHash": "2b528ac934d53125"
+      "sourceHash": "262a56c8308010bc"
     },
     "install": {
       "title": "Installation & Updates",
       "description": "Installiere Core aus dem AUR oder einem Release-Archiv vor jeder anderen Remy'a-App.",
-      "sourceHash": "a6cdc66656ff1f1e"
+      "sourceHash": "6e3641a78b4801f8"
+    },
+    "automatic-brightness": {
+      "title": "Automatische Helligkeit",
+      "description": "Wie Core dem Licht um dich herum folgen kann, welche Quellen es nutzt und was aus bleibt, bis du es einschaltest.",
+      "sourceHash": "4091c42f71f8e9c8"
     },
     "changelog": {
       "title": "Änderungsprotokoll",
       "description": "Was sich in jedem Core-Release geändert hat.",
-      "sourceHash": "7d9027c4691ae5e9"
+      "sourceHash": "1692da91f347b00c"
     },
     "architecture": {
       "title": "Architektur",
       "description": "Der Daemon, das Befehlszeilenwerkzeug, der System-Updater und die Client-Pakete, aus denen Core besteht.",
-      "sourceHash": "cb9c41f563fae60a"
+      "sourceHash": "6c86ca02bfe6d467"
     },
     "settings-model": {
       "title": "Einstellungsmodell",
       "description": "Wie Core Einstellungen in Ebenen aufteilt, wann es eine Systemfunktion übernimmt und wie Apps Einstellungen speichern.",
-      "sourceHash": "bc9d8abd0fd1c5f4"
+      "sourceHash": "aa95897de91820bc"
     },
     "cli": {
       "title": "CLI-Referenz",
       "description": "Jeder remya-Befehl und was er bewirkt.",
-      "sourceHash": "d6b89b1deba21c13"
+      "sourceHash": "cdde611ce8337106"
     },
     "dbus-and-files": {
       "title": "D-Bus & Dateien",
       "description": "Wo Core Dateien installiert, welche Dienste es registriert und welche Hyprland-Dateien es schreibt.",
-      "sourceHash": "58e128895bda8d87"
+      "sourceHash": "40fa2269498c4eea"
     },
     "benchmark": {
       "title": "Benchmark",
@@ -47,7 +52,7 @@
     "development": {
       "title": "Entwicklung",
       "description": "Wie du den Daemon und die CLI baust, die NixOS-Shell und die auszuführenden Prüfungen.",
-      "sourceHash": "3653edb5ced73fc1"
+      "sourceHash": "e1b30c4c086a7bf5"
     }
   }
 }

@@ -2,6 +2,13 @@
 
 #title[Änderungsprotokoll]
 
+= v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Die automatische Helligkeit kann dem Licht auf jedem unterstützten Display folgen. Sie ist aus, bis du sie einschaltest. Core nutzt einen Umgebungslichtsensor oder eine Tageslichtschätzung und eine Kamera nur, wenn du eine auswählst.
+- Eine manuelle Helligkeitsänderung bleibt, bis sich das Licht ändert. Du kannst die gelernte Helligkeit zurücksetzen und ein Display auslassen.
+- Das Ändern des gemeinsamen Designs oder der Darstellung bleibt seltener nach einer anderen Aktualisierung blockiert.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Versionshinweise]
+
 = v0.5.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - Ändert sich eine verwaltete Systemeinstellung außerhalb von Remy'a, aktualisiert Core beim Aktualisieren seinen gespeicherten Snapshot, sofern es den neuen Wert überprüfen kann. Diese Aktualisierung schreibt nicht auf den Desktop zurück. Ausstehende Bestätigungen und fehlgeschlagene Schreibvorgänge bleiben unverändert.

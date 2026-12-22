@@ -7,17 +7,17 @@
     "index": {
       "title": "概览",
       "description": "面向 Hyprland 的流畅状态栏，集成工作区、媒体控制、系统状态、天气、日历、任务、通知与快捷设置。",
-      "sourceHash": "92a86e31f80c3a37"
+      "sourceHash": "9a5b970b6c347ba2"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Bar、配置开机自启以及设置 Hyprland 快捷键绑定。",
-      "sourceHash": "35c1d065d2af0808"
+      "sourceHash": "adb4811872250006"
     },
     "using-bar": {
       "title": "使用 Bar",
       "description": "状态栏各模块显示的内容，以及面板、快捷设置和弹出浮层的功能介绍。",
-      "sourceHash": "09efdecc88dcd6ae"
+      "sourceHash": "71ee9d6340fdbe0d"
     },
     "settings": {
       "title": "设置",
@@ -27,27 +27,27 @@
     "changelog": {
       "title": "更新日志",
       "description": "Bar 各版本的更新内容。",
-      "sourceHash": "7f07b7838167a3e9"
+      "sourceHash": "89d4cf2e1d084fd1"
     },
     "benchmark": {
       "title": "性能测试",
-      "description": "发布性能测试的目的、空闲内存与 CPU 的测量方式，以及 v0.5.0 的结果。",
-      "sourceHash": "1328c533da28b3a3"
+      "description": "发布性能测试的目的、空闲内存与 CPU 的测量方式，以及 v0.6.0 的结果。",
+      "sourceHash": "09e3082677e54a23"
     },
     "cli": {
       "title": "命令行",
       "description": "Bar 支持的命令行参数、设置页面 ID 以及 D-Bus 快捷键信号。",
-      "sourceHash": "2cd126e0670378f0"
+      "sourceHash": "f76d60f59500b855"
     },
     "internals": {
       "title": "配置与内部机制",
       "description": "Bar 使用的文件路径、系统服务、依赖项与图层命名空间。",
-      "sourceHash": "64a56707ee7bc44b"
+      "sourceHash": "82210d272c273e1f"
     },
     "development": {
       "title": "开发",
       "description": "技术栈、仓库布局、环境准备、桥接重新生成以及应运行的检查。",
-      "sourceHash": "d7f8ce4b1d8f7060"
+      "sourceHash": "010f8b5388376643"
     }
   }
 }

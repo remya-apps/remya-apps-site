@@ -43,12 +43,12 @@ Páginas registradas para `remya_launcher --settings <page>` (también mostradas
 
 - *Archivos*: la búsqueda de contenido usa `ripgrep`; la acción *Copiar archivo* usa `wl-copy` de `wl-clipboard`.
 - *Web*: índice local del historial y marcadores de Firefox y Chromium (con favicons persistentes), creado únicamente para los perfiles activados.
-- *Calculadora*: `fend-core` con masa molar química y conversiones de concentración, aritmética de fechas y tipos de cambio del BCE (opcional). Un tipo de cálculo fijado y las entradas del historial fijadas se guardan con el historial.
-- *Caracteres*: datos sin conexión de Emoji 18.0 en 7 idiomas. El catálogo de símbolos se genera con el mismo esquema y usa la misma búsqueda.
+- *Calculadora*: `fend-core` con masa molar química y conversiones de concentración, fechas agrupadas y en lenguaje natural, y tipos del BCE que se actualizan una vez por sesión cuando faltan o están desfasados. Un tipo de cálculo fijado y las entradas del historial fijadas se guardan con el historial.
+- *Caracteres*: datos sin conexión de Emoji 18.0 en 7 idiomas. El catálogo de símbolos se genera con el mismo esquema y usa la misma búsqueda. Los símbolos también indexan alias de Unicode NamesList, nombres de Typst y Julia/LaTeX, y sinónimos cotidianos seleccionados. Una palabra clave de símbolo exacta queda por encima de coincidencias parciales de emoji.
 
 = Dependencias
 
-- *Requeridas*: Remy'a Core `v0.5.0`, `gtk-layer-shell`, `inter-font`.
+- *Requeridas*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
 - *Opcionales*: `ripgrep`, `wl-clipboard`.
 
 = Pila tecnológica

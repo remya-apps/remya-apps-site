@@ -4,6 +4,31 @@
 
 全系列應用程式的發布紀錄，依最新版本排列。每個應用程式也都有各自的更新日誌：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- 捲動截圖可以手動捲動。自動捲動會讓指標不進入畫面，並在您使用指標時暫停。
+- 區域覆蓋層開啟更快，快速啟動在閒置時使用較少記憶體。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[版本說明]、#link("/docs/screen-capture")[Screen Capture 文件]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- 分組與自然語言日期、匯率在缺少或過期時重新整理、切換作用域時保留搜尋查詢，以及可用日常名稱與 LaTeX 名稱尋找符號。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[版本說明]、#link("/docs/launcher")[Launcher 文件]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- 將剪貼簿圖片貼到置物架、編輯暫存文字，以及開啟檔案所在位置。快速設定的亮度滑桿可以開啟或關閉自動亮度。
+- 隨天氣配色會跟隨狀況圖示。陰天與霧維持應用程式主題。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[版本說明]、#link("/docs/bar")[Bar 文件]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- 自動亮度可以在每台支援的顯示器上跟隨光線。在您開啟之前，這項功能維持關閉。
+- 主題與外觀更新較不容易持續卡住。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[版本說明]、#link("/docs/core")[Core 文件]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

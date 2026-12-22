@@ -7,7 +7,7 @@ Die ausführbare Datei heißt `remya_screen_capture` und wird nach `~/.local/bin
 #table(
   columns: 2,
   table.header([Befehl], [Aktion]),
-  [`remya_screen_capture` / `region`], [Öffnet das Bereichs-Overlay. Links ziehen, dann Kopieren, Bearbeiten oder Scrollen. Ein Klick kopiert den gesamten Bildschirm.],
+  [`remya_screen_capture` / `region`], [Öffnet das Bereichs-Overlay. Links ziehen, dann Kopieren, Bearbeiten oder Scrollen. Scrollen kann automatisch oder von Hand erfolgen. Ein Klick kopiert den gesamten Bildschirm.],
   [`remya_screen_capture window`], [Öffnet das Overlay im Fenstermodus.],
   [`remya_screen_capture text`], [Wählt einen Bereich und kopiert dessen Text, oder klickt ein Fenster.],
   [`remya_screen_capture qr`], [Wählt einen Bereich und scannt dessen QR-Codes, oder klickt ein Fenster.],

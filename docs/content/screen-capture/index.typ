@@ -12,7 +12,7 @@ Remy'a Screen Capture puts screenshots, scrolling capture, offline text recognit
 
 = Highlights
 
-- *Every kind of screenshot*: a custom region, a single window, the screen under the pointer, or a long page captured by scrolling automatically.
+- *Every kind of screenshot*: a custom region, a single window, the screen under the pointer, or a long page captured by scrolling automatically or by hand.
 - *Nothing slips away*: the screen freezes the moment you press the shortcut, so menus and hover effects stay in the shot.
 - *Built-in tools & editor*: annotate, crop, recognize text or scan QR codes, then copy or save without leaving the app. Text recognition runs offline.
 - *Screen recording*: record with system audio and a chosen microphone, draw on screen while recording, then trim and export to MP4, WebM, GIF or MKV.

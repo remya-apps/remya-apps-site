@@ -13,7 +13,7 @@
   [`remya_bar --settings [page]`], [開啟獨立設定視窗，並可選擇直接跳轉至下方列出的特定頁面 ID。],
   [`remya_bar timer`], [列出倒數計時，或以一段時長（計時器）或一個鐘點（鬧鐘）新增一筆。`pause`、`resume`、`cancel`、`snooze`、`pin` 與 `wait` 用來控制正在執行的狀態列。],
   [`remya_bar stopwatch`], [開始、切換、記圈或重設碼錶。不加動詞時，印出它是否正在計時。],
-  [`remya_bar shelf`], [列出暫存的檔案與文字。`add`、`copy`、`open`、`rm`、`clear`、`paste` 與 `show` 用來管理置物架。],
+  [`remya_bar shelf`], [列出暫存的檔案與文字。`add`、`copy`、`open`、`rm`、`clear`、`paste` 與 `show` 用來管理置物架。`paste` 會暫存檔案、文字或剪貼簿圖片。],
 )
 
 計時器、碼錶與置物架指令會與已經在執行的狀態列通訊，不會另外啟動它。若 Bar 未在執行，它們會以 "Remy'a Bar is not running" 結束。

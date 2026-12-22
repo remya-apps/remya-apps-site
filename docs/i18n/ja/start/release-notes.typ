@@ -4,6 +4,31 @@
 
 スイート全体のリリース履歴です（新しい順）。各アプリにも独自の変更履歴があります: #link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- スクロールキャプチャは手動でスクロールできます。自動スクロールはポインターを撮影範囲の外に保ち、ポインターを使っているあいだは一時停止します。
+- 領域オーバーレイはより速く開き、高速起動はアイドル時のメモリ使用量が減ります。
+- Core `v0.6.0` が必要です。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[リリースノート]、#link("/docs/screen-capture")[Screen Capture ドキュメント]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- グループ化した日付と自然言語の日付、不足または古いときの為替レート更新、スコープ切り替え時に残る検索クエリ、日常の名前と LaTeX 名で見つかる記号。
+- Core `v0.6.0` が必要です。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[リリースノート]、#link("/docs/launcher")[Launcher ドキュメント]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- クリップボードの画像をシェルフへ貼り付け、ステージしたテキストを編集し、ファイルの場所を開けます。クイック設定の輝度スライダーで自動輝度をオンまたはオフにできます。
+- 天候に合わせた配色は天候グリフに従います。曇りと霧はアプリのテーマを維持します。
+- Core `v0.6.0` が必要です。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[リリースノート]、#link("/docs/bar")[Bar ドキュメント]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- 自動輝度は、対応している各ディスプレイで周囲の明るさに追従できます。オンにするまでオフです。
+- テーマと外観の更新がブロックされたままになりにくくなりました。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[リリースノート]、#link("/docs/core")[Core ドキュメント]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

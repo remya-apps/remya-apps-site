@@ -8,6 +8,7 @@
 - *Aktivierung*: `$XDG_DATA_HOME/dbus-1/services/top.remya.Core1.service` startet `remyad` bei Bedarf.
 - *systemd*: `$XDG_DATA_HOME/systemd/user/top.remya.core.service` ist unter `graphical-session.target` aktiviert.
 - *Google-APIs*: `GoogleCalendar(request)` und `GoogleTasks(request)` führen begrenzte HTTPS-Anfragen für das verbundene Konto aus; OAuth-Tokens, Kalendertermine und Aufgabeninhalte werden niemals über `Changed` gesendet.
+- *Automatische Helligkeit*: `Get("auto-brightness")` und `Set` auf `auto-brightness.enabled`, `.source`, `.interval`, `.output:<output>` und `.reset`. `Changed("auto-brightness", state)` veröffentlicht Aktualisierungen. Hardware-Helligkeitsbeobachtungen enthalten `automatic`, wenn der letzte Schreibvorgang automatisch war.
 
 = Installierte Dateien
 
@@ -15,6 +16,7 @@
 - Konfiguration liegt unter `$XDG_CONFIG_HOME/remya/` (siehe #link("/docs/core/settings-model")[Einstellungsmodell]); App-Schemas unter `$XDG_DATA_HOME/remya/apps/`.
 - Optionale Google-Desktop-OAuth-Client-Zugangsdaten liegen unter `$XDG_CONFIG_HOME/remya/shared/google-oauth-client.json` (Modus `0600`). Refresh-Tokens und gewährte Metadaten werden im Secret-Service-Schlüsselbund des Benutzers (`libsecret`) gespeichert.
 - Zwischenspeicher, Daten und Zustand liegen unter `$XDG_CACHE_HOME/remya/core/` (einschließlich `google-avatar-*.png` und `google-calendar/`), `$XDG_DATA_HOME/remya/core/` (einschließlich heruntergeladener Code-Designs in `code-themes/`) und `$XDG_STATE_HOME/remya/core/`.
+- Die automatische Helligkeit speichert `auto-brightness.toml` unter `$XDG_CONFIG_HOME/remya/system/`. Eine Kameramessung kann kurz `auto-brightness-camera.json` unter `$XDG_STATE_HOME/remya/core/` schreiben und entfernt die Datei, nachdem die Kamera wiederhergestellt wurde.
 
 = Hyprland-Dateien
 
@@ -36,5 +38,5 @@ Für interne Panels, die verifiziert auch bei Rohhelligkeit `1` sichtbar bleiben
 - *Quellcode-Installationen* (`sudo python tool/install_system_updater.py`): `/usr/local/libexec/remya-core-update`, mit einer benutzerspezifischen Polkit-Regel.
 
 #note[
-  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
+  Core führt keine automatische Migration vom alten Komplettpaket von Settings vor der Aufteilung durch. Die genauen Dateipfade findest du unter #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration].
 ]

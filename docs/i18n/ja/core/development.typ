@@ -22,7 +22,7 @@ Core は、Flutter を使わないデーモンと、コンパイルされた Dar
 
 = NixOS
 
-開発シェル、プライベートな D-Bus のスモークテスト、Hyprland の仮想マシンでアプリと並べて Core を動かす方法は、#link("https://github.com/remya-apps/remya-core/blob/v0.5.0/docs/nixos-debug.md")[NixOS のデバッグ] にあります。
+開発シェル、プライベートな D-Bus のスモークテスト、Hyprland の仮想マシンでアプリと並べて Core を動かす方法は、#link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[NixOS のデバッグ] にあります。自動輝度は `python tests/auto_brightness_smoke.py` で確認できます。隔離したバス上の偽のセンサーを使います。
 
 = チェック
 

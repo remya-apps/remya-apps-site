@@ -2,6 +2,14 @@
 
 #title[Änderungsprotokoll]
 
+= v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
+
+- Scroll-Aufnahmen können von Hand scrollen. Drücke #kbd("M") oder wähle *Von Hand scrollen*, scrolle die Seite und wähle dann *Fertig*.
+- Automatisches Scrollen hält den Zeiger aus der Aufnahme, pausiert, während du den Zeiger nutzt, und lässt dich klicken, wo das Rad drehen soll.
+- Das Bereichs-Overlay öffnet sich schneller. Der Schnellstart hält im Leerlauf weniger Arbeitsspeicher.
+- Erfordert Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Versionshinweise auf GitHub]
+
 = v0.6.0 #release-date("2026-12-16") #badge("beta", "Beta")
 
 - *Bildschirmlineal*: `remya_screen_capture ruler` misst Entfernungen und Flächen. Es rastet an nahen Kanten ein, und auf einem skalierten Display kann es logische oder physische Pixel ausgeben.

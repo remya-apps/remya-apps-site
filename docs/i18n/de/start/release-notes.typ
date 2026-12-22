@@ -4,6 +4,31 @@
 
 Veröffentlichungsverlauf über die gesamte Suite, neueste Versionen zuerst. Jede App hat zudem ihr eigenes Änderungsprotokoll: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-22
+
+== Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")
+
+- Scroll-Aufnahmen können von Hand scrollen. Automatisches Scrollen hält den Zeiger aus dem Bild und pausiert, während du den Zeiger nutzt.
+- Das Bereichs-Overlay öffnet sich schneller, und der Schnellstart nutzt im Leerlauf weniger Arbeitsspeicher.
+- Erfordert Core `v0.6.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[Versionshinweise], #link("/docs/screen-capture")[Screen-Capture-Doku]
+
+== Remy'a Launcher v0.4.0 #badge("beta", "Beta")
+
+- Gruppierte und natürlichsprachliche Daten, Wechselkurse, die sich aktualisieren, wenn sie fehlen oder veraltet sind, eine Suchanfrage, die beim Wechseln der Bereiche bleibt, und Symbole, die über Alltags- und LaTeX-Namen gefunden werden.
+- Erfordert Core `v0.6.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[Versionshinweise], #link("/docs/launcher")[Launcher-Doku]
+
+== Remy'a Bar v0.6.0 #badge("beta", "Beta")
+
+- Füge ein Zwischenablagebild in die Ablage ein, bearbeite abgelegten Text und öffne den Speicherort einer Datei. Der Helligkeitsregler der Schnelleinstellungen kann die automatische Helligkeit ein- oder ausschalten.
+- Wetterabhängige Farben folgen den Bedingungssymbolen. Bewölkt und Nebel behalten das App-Design.
+- Erfordert Core `v0.6.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.6.0")[Versionshinweise], #link("/docs/bar")[Bar-Doku]
+
+== Remy'a Core v0.6.0 #badge("beta", "Beta")
+
+- Die automatische Helligkeit kann dem Licht auf jedem unterstützten Display folgen. Sie ist aus, bis du sie einschaltest.
+- Design- und Darstellungsaktualisierungen bleiben seltener blockiert.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[Versionshinweise], #link("/docs/core")[Core-Doku]
+
 = 2026-12-16
 
 == Remy'a Screen Capture v0.6.0 #badge("beta", "Beta")

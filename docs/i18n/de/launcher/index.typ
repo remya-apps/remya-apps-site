@@ -15,12 +15,12 @@ Remy'a Launcher ist ein tastaturzentrierter Launcher für Hyprland. Ein einziges
 - *Apps und Fenster*: Apps starten, zu ihren offenen Fenstern springen oder zwischen Hyprland-Fenstern wechseln.
 - *Dateien*: Nach Dateinamen oder innerhalb von Dateien suchen, mit gemeinsamen Dateisymbolen, einer Live-Vorschau (einschließlich SVG- und Rasterbildern) und Schnellaktionen.
 - *Web*: Lesezeichen und Verlauf aus Firefox und Chromium öffnen (Opt-in) oder mit Schlüsselwörtern im Web suchen.
-- *Taschenrechner*: Mathematik, Einheiten, Chemie, Datum, Zeitzonen und Wechselkurse — alles lokal auf deinem Gerät. Hefte einen Berechnungstyp an, und hefte Verlaufseinträge an, damit sie nach dem erneuten Öffnen von Launcher bleiben.
-- *Zeichen (Emojis & Symbole)*: der vollständige Emoji-18.0-Satz in 7 Sprachen plus Symbole, offline durchsuchbar.
+- *Taschenrechner*: Mathematik, Einheiten, Chemie, gruppierte und gesprochene Daten, Zeitzonen und Wechselkurse — alles lokal auf deinem Gerät. Fehlende oder veraltete Kurse werden einmal pro Sitzung aktualisiert. Hefte einen Berechnungstyp an, und hefte Verlaufseinträge an, damit sie nach dem erneuten Öffnen von Launcher bleiben.
+- *Zeichen (Emojis & Symbole)*: der vollständige Emoji-18.0-Satz in 7 Sprachen plus Symbole, offline nach Namen durchsuchbar, einschließlich Alltags- und LaTeX-Namen.
 - *Zwischenablageverlauf*: alles, was du kopierst, einschließlich Bildern, mit Anheft-Funktion.
 - *Optionaler Schnellstart*: Launcher im Hintergrund resident halten, sodass er sich sofort öffnet.
 
-Alles ist über die Tastatur erreichbar: Wechsle Bereiche mit #kbd("Ctrl") + #kbd("1")–#kbd("8") oder einem einstelligen Präfix.
+Alles ist über die Tastatur erreichbar: Wechsle Bereiche mit #kbd("Ctrl") + #kbd("1")–#kbd("8") oder einem einstelligen Präfix. Der Wechsel mit diesen Tastenkürzeln behält die aktuelle Anfrage.
 
 = Erste Schritte
 

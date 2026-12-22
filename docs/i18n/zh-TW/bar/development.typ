@@ -6,7 +6,7 @@ Bar 儲存庫如何組成、建置需要什麼，以及要執行哪些檢查。�
 
 = 技術堆疊
 
-- *Flutter* 透過 FVM 釘選在 3.47.9，UI 為 Material Design 3 Expressive（`material_ui`）。Flutter 3.50.2 以 Mesa EGL 呈現 Wayland 畫面時可能當機。在真實 Hyprland 工作階段上執行過 #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] 之前，不要調高這個釘選版本。
+- *Flutter* 透過 FVM 釘選在 3.47.9，UI 為 Material Design 3 Expressive（`material_ui`）。Flutter 3.50.2 以 Mesa EGL 呈現 Wayland 畫面時可能當機。在真實 Hyprland 工作階段上執行過 #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] 之前，不要調高這個釘選版本。
 - *Rust* 為 2024 版，位於儲存庫根目錄的 Cargo 工作區，通道見 `rust-toolchain.toml`。
 - *`flutter_rust_bridge` 2.13.0* 把兩個手寫 crate 接到 Flutter：`remya_bar_hyprland`（Hyprland IPC）與 `remya_bar_system`（快取的 `/proc`、sysfs、GPU 與 MPRIS）。產生的橋接程式碼不手動編輯。
 - *GTK 與 `gtk-layer-shell`* 負責每台顯示器的狀態列視窗、浮動的 `BarPopup` 宿主，以及獨立的 `--settings` 視窗。layer-shell 函式庫為 LGPL，並保持動態連結。
@@ -39,7 +39,7 @@ Bar 儲存庫如何組成、建置需要什麼，以及要執行哪些檢查。�
   table.header([套件], [用途]),
   [`gtk-layer-shell`, `wayland`, `libxkbcommon`, `wayland-protocols`], [Layer-shell 表面、輸入，以及 `wayland-scanner`。],
   [`sqlite`], [通知歷史記錄。],
-  [`wl-clipboard`], [選用。置物架上的複製與貼上。],
+  [`wl-clipboard`], [選用。置物架上的複製與貼上，包含剪貼簿圖片。],
   [`inter-font`, `noto-fonts-cjk`], [UI 字型與 CJK 後備字型。建置時 CJK 為選用。],
   [`networkmanager`, `bluez`], [快速設定的網路與藍牙切換。],
   [`nvidia-utils`], [選用。NVIDIA GPU 指標所用的 `libnvidia-ml.so.1`。],

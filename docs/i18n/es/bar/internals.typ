@@ -17,14 +17,14 @@ Al instalar:
 - registra el esquema de preferencias de Bar en Core en `$XDG_DATA_HOME/remya/apps/remya-bar.json` (las preferencias se leen a través de Core como `AppPreferences('remya-bar')`);
 - activa la unidad de usuario `top.remya.bar.service` bajo `graphical-session.target`.
 
-El historial de notificaciones se almacena en SQLite.
+El historial de notificaciones se almacena en SQLite. El estado del estante es `$XDG_STATE_HOME/remya/bar/shelf.json`. Las imágenes pegadas viven en `shelf-images/` junto a él y se eliminan después de salir del estante y cuando deshacer ya no puede restaurarlas.
 
 = Dependencias
 
 - *Requeridas*: `gtk-layer-shell` (enlazado dinámicamente, LGPL), `wayland`, `libxkbcommon`, `sqlite`, `inter-font`, `noto-fonts-cjk`, `networkmanager`, `bluez` y Remy'a Core.
 - *Opcionales*: `nvidia-utils` (`libnvidia-ml.so.1`, usado mediante NVML para métricas de GPU NVIDIA) y `codexbar-cli` (el binario `codexbar`, para los anillos de cuota de IA).
 
-Otras integraciones: multimedia usa MPRIS; la bandeja es un host nativo StatusNotifierItem (SNI) y cliente DBusMenu; la atenuación por software usa `hyprsunset`; Google Calendar, Google Tasks y la sincronización de foto de perfil de Google usan la integración Google OAuth de Core.
+Otras integraciones: multimedia usa MPRIS; la bandeja es un host nativo StatusNotifierItem (SNI) y cliente DBusMenu; la atenuación por software usa `hyprsunset`; Google Calendar, Google Tasks y la sincronización de foto de perfil de Google usan la integración Google OAuth de Core; Configuración rápida puede alternar el brillo automático de Core desde el deslizador de brillo.
 
 = Espacios de nombres de capa y CLI
 

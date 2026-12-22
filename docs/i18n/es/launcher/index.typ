@@ -15,12 +15,12 @@ Remy'a Launcher es un lanzador centrado en el teclado para Hyprland. Un único c
 - *Aplicaciones y ventanas*: abre aplicaciones, salta a sus ventanas abiertas o cambia entre ventanas de Hyprland.
 - *Archivos*: busca por nombre o dentro de los archivos, con iconos de archivo compartidos, una vista previa en vivo (incluidas imágenes SVG y de mapa de bits) y acciones rápidas.
 - *Web*: abre marcadores e historial de Firefox y Chromium (opcional), o busca en la web con palabras clave.
-- *Calculadora*: matemáticas, unidades, química, fechas, zonas horarias y tipos de cambio, todo en tu equipo. Fija un tipo de cálculo y fija entradas del historial para que sigan fijadas después de cerrar y volver a abrir Launcher.
-- *Caracteres (Emoji y símbolos)*: el conjunto completo de Emoji 18.0 en 7 idiomas además de símbolos, buscables sin conexión.
+- *Calculadora*: matemáticas, unidades, química, fechas agrupadas y en lenguaje natural, zonas horarias y tipos de cambio, todo en tu equipo. Los tipos que faltan o están desfasados se actualizan una vez por sesión. Fija un tipo de cálculo y fija entradas del historial para que sigan fijadas después de cerrar y volver a abrir Launcher.
+- *Caracteres (Emoji y símbolos)*: el conjunto completo de Emoji 18.0 en 7 idiomas además de símbolos, buscables sin conexión por nombre, incluidos nombres cotidianos y de LaTeX.
 - *Historial del portapapeles*: todo lo que copias, incluidas imágenes, con fijado.
 - *Inicio rápido opcional*: mantén Launcher residente en segundo plano para que se abra al instante.
 
-Todo es accesible desde el teclado: cambia de ámbito con #kbd("Ctrl") + #kbd("1")–#kbd("8") o un prefijo de un solo carácter.
+Todo es accesible desde el teclado: cambia de ámbito con #kbd("Ctrl") + #kbd("1")–#kbd("8") o un prefijo de un solo carácter. Cambiar de ámbito con esos atajos conserva la consulta actual.
 
 = Primeros pasos
 

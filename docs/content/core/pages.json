@@ -17,6 +17,12 @@
           "description": "Install Core from the AUR or a release archive before any other Remy'a app."
         },
         {
+          "slug": "automatic-brightness",
+          "file": "automatic-brightness.typ",
+          "title": "Automatic brightness",
+          "description": "How Core can follow the light around you, which sources it uses, and what stays off until you turn it on."
+        },
+        {
           "slug": "changelog",
           "file": "changelog.typ",
           "title": "Changelog",

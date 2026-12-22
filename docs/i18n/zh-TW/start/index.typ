@@ -7,8 +7,8 @@ Remy'a Apps 是一套專為 Hyprland 打造、採用 Material Design 3 Expressiv
 = 應用程式一覽
 
 - #link("/docs/bar")[*Bar*] — 整合工作區、媒體播放、系統監控、計時器、置物架、AI 用量、通知中心、螢幕音量與亮度 OSD 提示，以及快速設定面板的狀態列。
-- #link("/docs/screen-capture")[*Screen Capture*] — 提供螢幕截圖（含捲動截圖與目前螢幕）、離線文字辨識、QR 掃描、標註編輯器、附帶剪輯功能的螢幕錄影、螢幕取色器，以及螢幕尺規。
-- #link("/docs/launcher")[*Launcher*] — 以鍵盤操作為核心的啟動器，可搜尋應用程式、檔案、網頁與已開啟視窗，並內建計算機（包含日期）、Emoji 與剪貼簿歷史記錄。
+- #link("/docs/screen-capture")[*Screen Capture*] — 提供螢幕截圖（含自動或手動捲動截圖與目前螢幕）、離線文字辨識、QR 掃描、標註編輯器、附帶剪輯功能的螢幕錄影、螢幕取色器，以及螢幕尺規。
+- #link("/docs/launcher")[*Launcher*] — 以鍵盤操作為核心的啟動器，可搜尋應用程式、檔案、網頁與已開啟視窗，並內建計算機（包含日期與貨幣）、Emoji 與符號，以及剪貼簿歷史記錄。
 - #link("/docs/settings")[*Settings*] — 統整桌面系統設定的應用程式，同時提供一鍵前往已安裝的各款 Remy'a 應用程式專屬設定的入口。
 
 每個應用程式同時都需要 *Remy'a Core*。您不需要像上方應用程式那樣另外挑選它：它是一個輕量級背景服務，在安裝任一款應用程式時便會一併安裝，負責在各應用程式之間同步您的主題、帳號與設定。詳情請參閱 #link("/docs/core")[Core]。

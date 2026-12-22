@@ -25,21 +25,21 @@ Ejecútala enchufada a la corriente, en la sesión habitual de Hyprland, con las
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.6.0
+= v0.7.0
 
-Medido el 2026-12-16 en un Intel Core Ultra 7 255H con 3 pantallas. La ejecución superó la prueba. Cada cifra de arranque es la mediana de 10 aperturas.
+Medido el 2026-12-22 en un Intel Core Ultra 7 255H con 3 pantallas. Cada cifra de arranque es la mediana de 10 aperturas. Los límites de este lanzamiento son 500 ms, 100 MiB y 1% de CPU.
 
 #table(
   columns: 4,
   table.header([Métrica], [Resultado], [Límite], [Qué es]),
-  [Bajo demanda], [1352 ms], [1500 ms], [Un proceso nuevo en cada apertura, con el inicio rápido desactivado.],
-  [Residente], [966 ms], [1050 ms], [Responde el proceso preparado, en cada pantalla.],
-  [Memoria], [101 MiB], [130 MiB], [Mediana del PSS de la aplicación preparada durante 60 segundos en reposo.],
-  [CPU], [0.0% de un núcleo], [1%], [CPU media de la unidad preparada en esa ventana.],
+  [Bajo demanda], [591 ms], [500 ms], [Un proceso nuevo en cada apertura, con el inicio rápido desactivado.],
+  [Residente], [528 ms], [500 ms], [Responde el proceso preparado, en cada pantalla.],
+  [Memoria], [64 MiB], [100 MiB], [Mediana del PSS de la aplicación preparada durante 60 segundos en reposo.],
+  [CPU], [0.1% de un núcleo], [1%], [CPU media de la unidad preparada en esa ventana.],
 )
 
-La superposición de región se abre en 966 ms con el inicio rápido, que mantiene 101 MiB residentes al 0.0% de un núcleo de CPU mientras está en reposo, o en 1352 ms bajo demanda.
+La superposición de región se abre en 528 ms con el inicio rápido, que mantiene 64 MiB residentes al 0.1% de un núcleo de CPU mientras está en reposo, o en 591 ms bajo demanda.
 
-El registro guardado es #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`], con cada muestra y el SHA-256 del paquete.
+El registro guardado es #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`], con cada muestra y el SHA-256 del paquete.
 
 La preparación y las demás comprobaciones están en la página #link("/docs/screen-capture/development")[Desarrollo].

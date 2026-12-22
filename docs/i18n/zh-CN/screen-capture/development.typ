@@ -28,7 +28,7 @@ Screen Capture 仓库如何组织、构建需要什么，以及应运行哪些�
 
 - FVM，Flutter SDK 固定在 `.fvmrc`。
 - 来自 `rustup` 的 Rust。
-- 开发期间需要固定在 Core `v0.5.0` 的同级 `../remya-core` 检出，以提供 `remya_client` 与 `remya_ui`。发布程序包不需要它。
+- 开发期间需要固定在 Core `v0.6.0` 的同级 `../remya-core` 检出，以提供 `remya_client` 与 `remya_ui`。发布程序包不需要它。
 - 真实会话需要已安装并正在运行的 Remy'a Core。
 
 #table(

@@ -2,13 +2,13 @@
   { "title": "Guide", "audience": "user", "pages": [
     { "slug": "index", "file": "index.typ", "title": "Overview", "description": "What Screen Capture does and where it stands today." },
     { "slug": "install", "file": "install.typ", "title": "Install & update", "description": "Install Screen Capture and bind screenshots, recording and the color picker to keys in Hyprland." },
-    { "slug": "screenshots", "file": "screenshots.typ", "title": "Screenshots & editing", "description": "Capture a region, window, screen or scrolling page, recognize text or scan a QR code, then annotate and crop." },
+    { "slug": "screenshots", "file": "screenshots.typ", "title": "Screenshots & editing", "description": "Capture a region, window, screen or scrolling page (automatic or by hand), recognize text or scan a QR code, then annotate and crop." },
     { "slug": "recording", "file": "recording.typ", "title": "Record your screen", "description": "Record with audio, draw live on screen, then trim and export the video." },
     { "slug": "color-picker", "file": "color-picker.typ", "title": "Pick colors", "description": "Sample any pixel on screen and copy it in the format you need." },
     { "slug": "ruler", "file": "ruler.typ", "title": "Screen ruler", "description": "Measure distances and areas on screen, in logical or physical pixels." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Choose recording, color picker and text recognition behavior, plus the app theme." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Screen Capture release." },
-    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how overlay startup, memory and CPU are measured, and the v0.6.0 result." },
+    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how overlay startup, memory and CPU are measured, and the v0.7.0 result." },
     { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Recent updates and where to find upcoming plans." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [

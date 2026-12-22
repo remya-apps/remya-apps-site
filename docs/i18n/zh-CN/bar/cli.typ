@@ -13,7 +13,7 @@
   [`remya_bar --settings [page]`], [打开独立的设置窗口，可选择直接跳转到下方列出的指定页面 ID。],
   [`remya_bar timer`], [列出倒计时，或用一段时长添加计时器、用一个钟点添加闹钟。`pause`、`resume`、`cancel`、`snooze`、`pin` 与 `wait` 控制正在运行的状态栏。],
   [`remya_bar stopwatch`], [启动、切换、记圈或重置秒表。不带动词时，打印它是否正在运行。],
-  [`remya_bar shelf`], [列出已暂存的文件与文本。`add`、`copy`、`open`、`rm`、`clear`、`paste` 与 `show` 管理暂存架。],
+  [`remya_bar shelf`], [列出已暂存的文件与文本。`add`、`copy`、`open`、`rm`、`clear`、`paste` 与 `show` 管理暂存架。`paste` 会暂存文件、文本或剪贴板图片。],
 )
 
 计时器、秒表与暂存架命令与已经在运行的状态栏通信。它们不会启动状态栏。如果 Bar 未在运行，它们会以 “Remy'a Bar is not running” 退出。

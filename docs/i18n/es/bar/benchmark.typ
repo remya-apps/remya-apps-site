@@ -24,19 +24,19 @@ Ejecútala enchufada a la corriente, en la sesión de Hyprland que usas de verda
 
 `python benchmark/run.py --output result.json` escribe el mismo registro que el lanzamiento guarda en el repositorio.
 
-= v0.5.0
+= v0.6.0
 
-Medido el 2026-12-16 en un Intel Core Ultra 7 255H con 3 pantallas. La ejecución superó la prueba.
+Medido el 2026-12-22 en un Intel Core Ultra 7 255H con 3 pantallas. La ejecución superó la prueba.
 
 #table(
   columns: 4,
   table.header([Métrica], [Resultado], [Límite], [Qué es]),
-  [Memoria], [274 MiB], [375 MiB], [Mediana del PSS de la barra y de sus hijos durante cinco minutos en reposo.],
-  [CPU], [5.6% de un núcleo], [16%], [CPU media de `top.remya.bar.service` en la misma ventana.],
+  [Memoria], [259 MiB], [375 MiB], [Mediana del PSS de la barra y de sus hijos durante cinco minutos en reposo.],
+  [CPU], [9.1% de un núcleo], [16%], [CPU media de `top.remya.bar.service` en la misma ventana.],
 )
 
-La barra residente usa 274 MiB y el 5.6% de un núcleo de CPU mientras está en reposo.
+La barra residente usa 259 MiB y el 9.1% de un núcleo de CPU mientras está en reposo.
 
-El registro guardado es #link("https://github.com/remya-apps/remya-bar/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`]. Incluye el SHA-256 del paquete medido, así que la cifra queda ligada a ese archivo.
+El registro guardado es #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`]. Incluye el SHA-256 del paquete medido, así que la cifra queda ligada a ese archivo.
 
 La preparación y las demás comprobaciones están en la página #link("/docs/bar/development")[Desarrollo].

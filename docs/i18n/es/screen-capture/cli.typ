@@ -7,7 +7,7 @@ El ejecutable es `remya_screen_capture`, instalado en `~/.local/bin`. Las accion
 #table(
   columns: 2,
   table.header([Comando], [Acción]),
-  [`remya_screen_capture` / `region`], [Abre la superposición de región. Arrastra con el botón izquierdo y luego Copiar, Editar o Desplazamiento. Un clic copia la pantalla completa.],
+  [`remya_screen_capture` / `region`], [Abre la superposición de región. Arrastra con el botón izquierdo y luego Copiar, Editar o Desplazamiento. El desplazamiento puede ser automático o a mano. Un clic copia la pantalla completa.],
   [`remya_screen_capture window`], [Abre la superposición en modo ventana.],
   [`remya_screen_capture text`], [Selecciona una región y copia su texto, o haz clic en una ventana.],
   [`remya_screen_capture qr`], [Selecciona una región y escanea sus códigos QR, o haz clic en una ventana.],

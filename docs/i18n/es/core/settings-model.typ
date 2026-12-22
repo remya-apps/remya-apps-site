@@ -22,6 +22,10 @@ Cuando una preferencia gestionada cambia fuera de Remy'a y Core puede verificar 
 
 Los valores que cambian de forma natural siguen siempre el estado en vivo: volumen, silencio, dispositivos de audio predeterminados, radio Wi-Fi, estado de VPN/punto de acceso, colas CUPS y entradas de inicio automático.
 
+= Brillo automático
+
+El brillo automático es un ajuste del sistema, pero no usa `manage` ni `resolve`. Empieza desactivado y no escribe nada hasta el primer `set` correcto, que crea `auto-brightness.toml`. Las curvas aprendidas viven en ese archivo. Abrir Pantalla en Settings no lo activa.
+
 = Preferencias propias de las aplicaciones
 
 Las aplicaciones registran esquemas JSON estrictos Draft 2020-12 en `$XDG_DATA_HOME/remya/apps/<id>.json`. Un registro modificado se lee en la siguiente solicitud, de modo que una actualización no necesita reiniciar Core. Core:
