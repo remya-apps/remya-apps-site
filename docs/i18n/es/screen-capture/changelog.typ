@@ -2,6 +2,13 @@
 
 #title[Registro de cambios]
 
+= v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
+
+- Las superposiciones de captura en varias pantallas se abren mucho más rápido.
+- El inicio rápido ignora los cambios de disposición de pantallas mientras está en reposo, así que la siguiente captura sigue empezando.
+- Requiere Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[Notas de lanzamiento en GitHub]
+
 = v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - La captura con desplazamiento puede desplazarse a mano. Pulsa #kbd("M") o elige *Desplazar a mano*, desplaza la página y luego *Listo*.

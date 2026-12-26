@@ -4,6 +4,14 @@
 
 Release history across the whole suite, newest first. Each app also has its own changelog: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-26
+
+== Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")
+
+- Capture overlays on multiple displays open much faster.
+- Fast startup ignores display layout changes while idle, so the next capture still starts.
+- Requires Core `v0.6.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[Release notes], #link("/docs/screen-capture")[Screen Capture docs]
+
 = 2026-12-22
 
 == Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")

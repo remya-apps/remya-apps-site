@@ -2,6 +2,13 @@
 
 #title[更新日誌]
 
+= v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
+
+- 多顯示器上的擷取覆蓋層開啟得更快。
+- 快速啟動會忽略閒置時發生的顯示器配置變更，因此下一次擷取仍能開始。
+- 需要 Remy'a Core `v0.6.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub 版本說明]
+
 = v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - 捲動截圖可以手動捲動。按 #kbd("M") 或選擇 *手動捲動*，捲動頁面，再選擇 *完成*。

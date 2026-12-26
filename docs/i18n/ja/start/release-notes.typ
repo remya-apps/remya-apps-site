@@ -4,6 +4,14 @@
 
 スイート全体のリリース履歴です（新しい順）。各アプリにも独自の変更履歴があります: #link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-26
+
+== Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")
+
+- 複数ディスプレイでのキャプチャオーバーレイが大幅に速く開きます。
+- 高速起動はアイドル中のディスプレイ配置の変化を無視するため、次のキャプチャも開始できます。
+- Core `v0.6.0` が必要です。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[リリースノート]、#link("/docs/screen-capture")[Screen Capture ドキュメント]
+
 = 2026-12-22
 
 == Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")

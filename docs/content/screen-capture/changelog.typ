@@ -2,6 +2,13 @@
 
 #title[Changelog]
 
+= v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
+
+- Capture overlays on multiple displays open much faster.
+- Fast startup ignores display layout changes that happen while idle, so the next capture still starts.
+- Requires Remy'a Core `v0.6.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[Release notes on GitHub]
+
 = v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - Scrolling capture can scroll by hand. Press #kbd("M") or choose *Scroll by hand*, scroll the page, then *Done*.

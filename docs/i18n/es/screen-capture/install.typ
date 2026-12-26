@@ -25,7 +25,7 @@ Screen Capture requiere #link("/docs/core")[Remy'a Core] `v0.6.0`. Instala o act
     Las herramientas de capturas, grabación y recorte de vídeo vienen con el paquete.
   ]),
   tab("Otros Linux (Archivo de lanzamiento)", [
-    Instala Core primero, luego descarga `remya_screen_capture-0.7.0-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub Releases] y ejecuta:
+    Instala Core primero, luego descarga `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` y `SHA256SUMS` desde #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] y ejecuta:
     #archive-install("screen-capture")
     Asegúrate de que tu distribución proporcione `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` y `fontconfig`, además de `gpu-screen-recorder`, `ffmpeg`, `mpv` y `libepoxy` si usas grabación de pantalla y recorte de vídeo.
   ]),

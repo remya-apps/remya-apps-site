@@ -4,6 +4,14 @@
 
 全系列應用程式的發布紀錄，依最新版本排列。每個應用程式也都有各自的更新日誌：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-26
+
+== Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")
+
+- 多顯示器上的擷取覆蓋層開啟得更快。
+- 快速啟動會忽略閒置時的顯示器配置變更，因此下一次擷取仍能開始。
+- 需要 Core `v0.6.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[版本說明]、#link("/docs/screen-capture")[Screen Capture 文件]
+
 = 2026-12-22
 
 == Remy'a Screen Capture v0.7.0 #badge("beta", "Beta")

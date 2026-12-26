@@ -25,21 +25,21 @@ Run it on AC power, in the usual Hyprland session, with the usual displays, and 
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.7.0
+= v0.7.1
 
-Measured on 2026-12-22 on an Intel Core Ultra 7 255H with 3 displays. Each startup figure is the median of 10 opens. Limits for this release are 500 ms, 100 MiB and 1% CPU.
+Measured on 2026-12-26 on an Intel Core Ultra 7 255H with 3 displays. Each startup figure is the median of 10 opens. Limits for this release are 500 ms, 100 MiB and 1% CPU.
 
 #table(
   columns: 4,
   table.header([Metric], [Result], [Limit], [What it is]),
-  [On demand], [591 ms], [500 ms], [A new process each open, fast startup off.],
-  [Resident], [528 ms], [500 ms], [The prewarmed process answers, on every display.],
-  [Memory], [64 MiB], [100 MiB], [Median PSS of the prewarmed app over 60 idle seconds.],
+  [On demand], [391 ms], [500 ms], [A new process each open, fast startup off.],
+  [Resident], [194 ms], [500 ms], [The prewarmed process answers, on every display.],
+  [Memory], [65 MiB], [100 MiB], [Median PSS of the prewarmed app over 60 idle seconds.],
   [CPU], [0.1% of one core], [1%], [Mean CPU of the prewarm unit in that window.],
 )
 
-The region overlay opens in 528 ms with fast startup, which keeps 64 MiB resident at 0.1% of one CPU core while idle, or in 591 ms on demand.
+The region overlay opens in 194 ms with fast startup, which keeps 65 MiB resident at 0.1% of one CPU core while idle, or in 391 ms on demand.
 
-The committed record is #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`], including each sample and the bundle SHA-256.
+The committed record is #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.1/benchmark/results/0.7.1.json")[`benchmark/results/0.7.1.json`], including each sample and the bundle SHA-256.
 
 Setup and the other checks are on the #link("/docs/screen-capture/development")[development] page.

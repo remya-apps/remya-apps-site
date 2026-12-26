@@ -25,7 +25,7 @@
     Инструменты для скриншотов, записи и обрезки видео поставляются вместе с пакетом.
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core, затем скачайте `remya_screen_capture-0.7.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub Releases] и выполните:
+    Сначала установите Core, затем скачайте `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] и выполните:
     #archive-install("screen-capture")
     Убедитесь, что в вашем дистрибутиве установлены `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` и `fontconfig`, а также `gpu-screen-recorder`, `ffmpeg`, `mpv` и `libepoxy`, если вы используете запись экрана и обрезку видео.
   ]),

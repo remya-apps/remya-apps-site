@@ -12,7 +12,7 @@
     "install": {
       "title": "安裝與更新",
       "description": "安裝 Screen Capture，並在 Hyprland 中為截圖、錄影與取色器設定快捷鍵。",
-      "sourceHash": "0eeb62906fd5e103"
+      "sourceHash": "b6c525fd15ae17e0"
     },
     "screenshots": {
       "title": "截圖與編輯",
@@ -42,17 +42,17 @@
     "changelog": {
       "title": "更新日誌",
       "description": "Screen Capture 各個版本的變更紀錄。",
-      "sourceHash": "34e8eb09538f7410"
+      "sourceHash": "1e46a0cc83ecc312"
     },
     "benchmark": {
       "title": "效能測試",
-      "description": "發布效能測試的用途、覆蓋層啟動時間、記憶體與 CPU 的測量方式，以及 v0.7.0 的結果。",
-      "sourceHash": "678b26c89fb250ab"
+      "description": "發布效能測試的用途、覆蓋層啟動時間、記憶體與 CPU 的測量方式，以及 v0.7.1 的結果。",
+      "sourceHash": "941b781275f5d8b6"
     },
     "whats-next": {
       "title": "後續規劃",
       "description": "近期更新內容與未來開發計畫一覽。",
-      "sourceHash": "98e75508b61dcfd0"
+      "sourceHash": "18dc4befa797ee66"
     },
     "cli": {
       "title": "命令列",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "設定與內部架構",
       "description": "偏好設定儲存方式、相依套件、背景服務與技術架構。",
-      "sourceHash": "fd4b215bf1a74aa0"
+      "sourceHash": "182da0ec5eb893d5"
     },
     "development": {
       "title": "開發",

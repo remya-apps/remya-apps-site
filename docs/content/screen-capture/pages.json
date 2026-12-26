@@ -8,7 +8,7 @@
     { "slug": "ruler", "file": "ruler.typ", "title": "Screen ruler", "description": "Measure distances and areas on screen, in logical or physical pixels." },
     { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Choose recording, color picker and text recognition behavior, plus the app theme." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Screen Capture release." },
-    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how overlay startup, memory and CPU are measured, and the v0.7.0 result." },
+    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how overlay startup, memory and CPU are measured, and the v0.7.1 result." },
     { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Recent updates and where to find upcoming plans." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [

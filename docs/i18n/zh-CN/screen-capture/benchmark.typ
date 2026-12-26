@@ -25,21 +25,21 @@ Screen Capture 仓库中的 `benchmark/run.py` 负责各项上限。计时与采
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.7.0
+= v0.7.1
 
-于 2026-12-22 在配备 3 台显示器的 Intel Core Ultra 7 255H 上测得。每项启动数字都是 10 次打开的中位数。本版本的上限为 500 ms、100 MiB 与 1% CPU。
+于 2026-12-26 在配备 3 台显示器的 Intel Core Ultra 7 255H 上测得。每项启动数字都是 10 次打开的中位数。本版本的上限为 500 ms、100 MiB 与 1% CPU。
 
 #table(
   columns: 4,
   table.header([指标], [结果], [上限], [含义]),
-  [按需启动], [591 ms], [500 ms], [每次打开都是新进程，快速启动关闭。],
-  [常驻], [528 ms], [500 ms], [由预热进程响应，覆盖每一台显示器。],
-  [内存], [64 MiB], [100 MiB], [预热应用在 60 秒空闲期间的 PSS 中位数。],
+  [按需启动], [391 ms], [500 ms], [每次打开都是新进程，快速启动关闭。],
+  [常驻], [194 ms], [500 ms], [由预热进程响应，覆盖每一台显示器。],
+  [内存], [65 MiB], [100 MiB], [预热应用在 60 秒空闲期间的 PSS 中位数。],
   [CPU], [单核的 0.1%], [1%], [该窗口内预热单元的 CPU 均值。],
 )
 
-开启快速启动时，区域遮罩层在 528 ms 内打开，空闲时保持 64 MiB 常驻，占用单个 CPU 核心的 0.1%；按需启动则为 591 ms。
+开启快速启动时，区域遮罩层在 194 ms 内打开，空闲时保持 65 MiB 常驻，占用单个 CPU 核心的 0.1%；按需启动则为 391 ms。
 
-已提交的记录是 #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`]，包含每一次样本以及程序包的 SHA-256。
+已提交的记录是 #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.1/benchmark/results/0.7.1.json")[`benchmark/results/0.7.1.json`]，包含每一次样本以及程序包的 SHA-256。
 
 环境准备与其他检查见 #link("/docs/screen-capture/development")[开发] 页面。

@@ -19,7 +19,7 @@ Seit `v0.2.0` liegen Aufnahme- und Farbwähler-Einstellungen in Remy'a Core unte
 
 = Aufnahme-Pipeline
 
-- *Einfrieren beim Start*: jeder Ausgang wird parallel in gemeinsamen Speicher aufgenommen und ohne PNG-Umweg angezeigt, sodass flüchtige UI mit scharfen Multi-Output-Vorschauen erfasst wird.
+- *Einfrieren beim Start*: jeder Ausgang wird mit Wayland-Screencopy in gemeinsamen Speicher aufgenommen, bei einem Fehlschlag der ganzen Charge mit `grim` als Fallback, und ohne PNG-Umweg angezeigt, sodass flüchtige UI mit scharfen Multi-Output-Vorschauen erfasst wird.
 - *Scroll-Aufnahme*: automatisches Scrollen über `zwlr_virtual_pointer_v1` oder Beobachtung, während der Nutzer scrollt. PNG-Zusammenfügung erfolgt in Rust. Nur-Hover-Änderungen und Rückwärtsscrolls werden nicht doppelt angehängt.
 - *QR-Scan*: QR-Code-Dekodierung in Rust mittels `rqrr`.
 - *Texterkennung*: Offline-PP-OCRv6 in der Rust-Crate `ocr`. Fast deckt 49 Sprachen ab und lässt Japanisch aus. Balanced und Accurate decken 50 Sprachen ab. Modelldateien liegen in `$XDG_DATA_HOME/remya-screen-capture/ocr`.

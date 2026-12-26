@@ -2,6 +2,13 @@
 
 #title[更新日志]
 
+= v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
+
+- 多显示器上的捕获遮罩层打开得更快。
+- 快速启动会忽略空闲时发生的显示器布局变化，因此下一次捕获仍能开始。
+- 需要 Remy'a Core `v0.6.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub 发布说明]
+
 = v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - 滚动截图可以手动滚动。按 #kbd("M") 或选择 *手动滚动*，滚动页面，然后选择 *完成*。

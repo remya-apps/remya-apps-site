@@ -25,7 +25,7 @@ Screen Capture 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。請先安裝�
     截圖、錄影與影片剪輯所需的工具已隨套件提供。
   ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.0")[GitHub Releases] 下載 `remya_screen_capture-0.7.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
+    請先安裝 Core，再從 #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] 下載 `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
     #archive-install("screen-capture")
     請確認您的發行版已安裝 `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font` 與 `fontconfig`；若要使用螢幕錄影與影片剪輯功能，還需安裝 `gpu-screen-recorder`、`ffmpeg`、`mpv` 與 `libepoxy`。
   ]),

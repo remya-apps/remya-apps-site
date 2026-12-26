@@ -2,6 +2,13 @@
 
 #title[変更履歴]
 
+= v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
+
+- 複数ディスプレイでのキャプチャオーバーレイが大幅に速く開きます。
+- 高速起動はアイドル中のディスプレイ配置の変化を無視するため、次のキャプチャも開始できます。
+- Remy'a Core `v0.6.0` が必要です。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub のリリースノート]
+
 = v0.7.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - スクロールキャプチャは手動でスクロールできます。#kbd("M") を押すか *Scroll by hand* を選び、ページをスクロールしてから *Done* を選びます。

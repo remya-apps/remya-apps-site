@@ -12,7 +12,7 @@
     "install": {
       "title": "インストールと更新",
       "description": "Screen Capture をインストールし、スクリーンショット、録画、カラーピッカーを Hyprland のキーに割り当てる方法。",
-      "sourceHash": "0eeb62906fd5e103"
+      "sourceHash": "b6c525fd15ae17e0"
     },
     "screenshots": {
       "title": "スクリーンショットと編集",
@@ -42,17 +42,17 @@
     "changelog": {
       "title": "変更履歴",
       "description": "Screen Capture の各リリースにおける変更点。",
-      "sourceHash": "34e8eb09538f7410"
+      "sourceHash": "1e46a0cc83ecc312"
     },
     "benchmark": {
       "title": "ベンチマーク",
-      "description": "リリースベンチマークの目的、オーバーレイの起動時間、メモリ、CPU の測定方法、v0.7.0 の結果。",
-      "sourceHash": "678b26c89fb250ab"
+      "description": "リリースベンチマークの目的、オーバーレイの起動時間、メモリ、CPU の測定方法、v0.7.1 の結果。",
+      "sourceHash": "941b781275f5d8b6"
     },
     "whats-next": {
       "title": "今後の予定",
       "description": "最近のアップデートと今後の計画の確認先。",
-      "sourceHash": "98e75508b61dcfd0"
+      "sourceHash": "18dc4befa797ee66"
     },
     "cli": {
       "title": "コマンドライン",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "設定と内部構造",
       "description": "設定の保存場所、依存関係、バックグラウンドサービス、技術スタック。",
-      "sourceHash": "fd4b215bf1a74aa0"
+      "sourceHash": "182da0ec5eb893d5"
     },
     "development": {
       "title": "開発",
