@@ -6,10 +6,10 @@
     { "slug": "calculator", "file": "calculator.typ", "title": "Calculator", "description": "Do math, unit and currency conversions right in the launcher." },
     { "slug": "emoji", "file": "emoji.typ", "title": "Emoji & symbols", "description": "Search emoji and symbols offline and copy or paste them." },
     { "slug": "clipboard", "file": "clipboard.typ", "title": "Clipboard history", "description": "Browse, pin and reuse everything you copied." },
-    { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Adjust clipboard, emoji, file search, web and theme options." },
+    { "slug": "settings", "file": "settings.typ", "title": "Settings", "description": "Adjust shortcuts, language, clipboard, emoji, file search, web and theme options." },
     { "slug": "changelog", "file": "changelog.typ", "title": "Changelog", "description": "What changed in each Launcher release." },
-    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how startup, memory and CPU are measured, and the v0.4.0 result." },
-    { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Deferred features and upcoming work after v0.4.0." }
+    { "slug": "benchmark", "file": "benchmark.typ", "title": "Benchmark", "description": "Why the release benchmark exists, how startup, memory and CPU are measured, and the v0.5.0 result." },
+    { "slug": "whats-next", "file": "whats-next.typ", "title": "What's next", "description": "Deferred features and upcoming work after v0.5.0." }
   ] },
   { "title": "For developers", "audience": "developer", "pages": [
     { "slug": "cli", "file": "cli.typ", "title": "Command line", "description": "Every command-line option Launcher accepts." },

@@ -25,21 +25,21 @@ Ejecútala enchufada a la corriente, en la sesión habitual de Hyprland, con las
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.4.0
+= v0.5.0
 
-Medido el 2026-12-22 en un Intel Core Ultra 7 255H con 3 pantallas. La ejecución superó la prueba. Cada cifra de arranque es la mediana de 10 aperturas.
+Medido el 2026-12-28 en un Intel Core Ultra 7 255H con 3 pantallas. La ejecución superó la prueba. Cada cifra de arranque es la mediana de 10 aperturas.
 
 #table(
   columns: 4,
   table.header([Métrica], [Resultado], [Límite], [Qué es]),
-  [Bajo demanda], [527 ms], [600 ms], [Un proceso nuevo en cada apertura, con el inicio rápido desactivado.],
-  [Residente], [182 ms], [200 ms], [Responde el proceso precalentado.],
-  [Memoria], [144 MiB], [170 MiB], [Mediana del PSS de la aplicación precalentada durante 60 segundos en reposo.],
+  [Bajo demanda], [423 ms], [600 ms], [Un proceso nuevo en cada apertura, con el inicio rápido desactivado.],
+  [Residente], [84 ms], [200 ms], [Responde el proceso precalentado.],
+  [Memoria], [150 MiB], [170 MiB], [Mediana del PSS de la aplicación precalentada durante 60 segundos en reposo.],
   [CPU], [0.1% de un núcleo], [1%], [CPU media de la unidad de precalentamiento en esa ventana.],
 )
 
-Launcher se abre en 182 ms con el inicio rápido, que mantiene 144 MiB residentes al 0.1% de un núcleo de CPU mientras está en reposo, o en 527 ms bajo demanda.
+Launcher se abre en 84 ms con el inicio rápido, que mantiene 150 MiB residentes al 0.1% de un núcleo de CPU mientras está en reposo, o en 423 ms bajo demanda.
 
-El registro guardado es #link("https://github.com/remya-apps/remya-launcher/blob/v0.4.0/benchmark/results/0.4.0.json")[`benchmark/results/0.4.0.json`], con cada muestra y el SHA-256 del paquete.
+El registro guardado es #link("https://github.com/remya-apps/remya-launcher/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`], con cada muestra y el SHA-256 del paquete.
 
 La preparación y las demás comprobaciones están en la página #link("/docs/launcher/development")[Desarrollo].

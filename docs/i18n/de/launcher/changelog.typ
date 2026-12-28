@@ -2,6 +2,15 @@
 
 #title[Änderungsprotokoll]
 
+= v0.5.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Globale Tastenkürzel zum Öffnen von Launcher, Zwischenablageverlauf und Zeichen lassen sich in den Einstellungen ändern. Ein Tippen auf Super allein wird als Loslassen-Kürzel aufgezeichnet. Launcher installiert diese Bindungen nicht selbst.
+- Tastenkürzel innerhalb von Launcher lassen sich ändern, löschen oder zurücksetzen. Die bisherigen Kombinationen bleiben die Standards. #kbd("Alt") + #kbd("1")–#kbd("9"), Bereichspräfixe, Vervollständigung mit #kbd("Right") und #kbd("Tab") für Web-Suchmaschinen bleiben fest.
+- Die Oberfläche folgt der gemeinsamen Sprache von Remy'a. Die Seite Sprache schreibt diese gemeinsame Wahl, sodass sie für jede Remy'a-App gilt.
+- Hinweise zum Zwischenablage-Limit auf Russisch und Ukrainisch verwenden die korrekte Pluralform für Anzahlen wie 1 und 21.
+- Erfordert Remy'a Core `v0.7.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Versionshinweise auf GitHub]
+
 = v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - Der Taschenrechner akzeptiert gruppierte und natürlichsprachliche Daten, einschließlich Klammern, Monatsnamen, Formulierungen wie `3 days ago` und `in 2 weeks` sowie chinesischen Formen. Dieselben Lesarten erscheinen in Alle, wenn die Anfrage eindeutig eine Datumsberechnung ist.

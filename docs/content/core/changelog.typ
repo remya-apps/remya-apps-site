@@ -2,6 +2,15 @@
 
 #title[Changelog]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Remy'a apps share one interface language. The default follows the system language. Choosing a language does not change the system locale. Missing translations stay English.
+- Keyboard shortcuts can run when you press a key or when you release it. Left or right Super on its own is allowed only as a release shortcut. Existing shortcuts without a release flag stay press shortcuts.
+- Camera readings for automatic brightness can run every whole number of minutes from 1 to 120. The default is 5. The old choices 1, 5, 15 and 30 still work.
+- A dark room dims right away: the first camera reading under 1 lux uses the default curve instead of keeping the current brightness.
+- A covered camera stops scheduled readings and leaves brightness unchanged. Readings resume when the pause ends (screens on, lid open, or wake), or when automatic brightness is turned on again. A privacy switch that is already closed is not started.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Release notes]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - Automatic brightness can follow the light on each supported display. It is off until you turn it on. Core uses an ambient light sensor or a daylight estimate, and uses a camera only if you select one.

@@ -14,6 +14,7 @@ Seit `v0.2.0` liegen Aufnahme- und Farbwähler-Einstellungen in Remy'a Core unte
   [`color-picker`], [Auswahlaktion (`copyAndOpen`, `copyOnly`, `openOnly`), Standardformat, Liste aktivierter Formate, Großschreibung, Verlaufsgröße (0–128).],
   [`text-recognition`], [Aktion (`copyAndShow`, `copyOnly`, `openOnly`), Layout (`auto`, `lines`, `paragraph`, `code`), Symbolwiederherstellung, Modell (`tiny`, `small`, `medium`) und Downloadquelle.],
   [`startup`], [Startmodus (`resident-startup`-Boolean, Standard `true`), steuert, ob `top.remya.screen_capture.gui.service` im Hintergrund vorgewärmt bleibt.],
+  [`language`], [Gemeinsame Oberflächensprache (20 Sprachen, Standard Systemsprache). Die Wahl gilt über #link("/docs/core")[Remy'a Core] für jede Remy'a-App.],
   [`material-theme`], [Gemeinsames Material-Design, synchronisiert über #link("/docs/core")[Remy'a Core].],
 )
 

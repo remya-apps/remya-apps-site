@@ -31,6 +31,7 @@
   [`notifications`], [通知],
   [`ai-ring`], [AI 用量圓環],
   [`tasks`], [Tasks],
+  [`language`], [共用的介面語言],
   [`material-theme`], [共用 Material 主題（透過 Core 同步）],
   [`account`], [Google 帳號與共用個人頭像],
   [`formats`], [與其他 Remy'a 應用程式共用的時間與日期格式],

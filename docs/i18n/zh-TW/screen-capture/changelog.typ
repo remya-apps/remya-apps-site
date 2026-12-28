@@ -2,6 +2,13 @@
 
 #title[更新日誌]
 
+= v0.8.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- 介面遵循共用的 Remy'a 語言。可從 20 種語言中選擇，或維持系統語言。語言設定頁會把這項選擇套用到每一款 Remy'a 應用程式。
+- 擷取、錄影、編輯、OCR、尺規、命令列與已儲存的偏好設定行為與 `v0.7.1` 相同。
+- 需要 Remy'a Core `v0.7.0`。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub 版本說明]
+
 = v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
 
 - 多顯示器上的擷取覆蓋層開啟得更快。

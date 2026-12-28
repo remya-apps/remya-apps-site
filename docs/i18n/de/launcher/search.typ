@@ -2,7 +2,7 @@
 
 #title[Suchen & Starten]
 
-Launcher ist in *Bereiche* unterteilt. Wechsle zwischen ihnen mit #kbd("Ctrl") + einer Ziffer oder beginne deine Eingabe mit einem Präfixzeichen, sodass deine Hände die Grundreihe der Tastatur nie verlassen müssen.
+Launcher ist in *Bereiche* unterteilt. Wechsle zwischen ihnen mit #kbd("Ctrl") + einer Ziffer oder beginne deine Eingabe mit einem Präfixzeichen, sodass deine Hände die Grundreihe der Tastatur nie verlassen müssen. Die Tastenkombinationen auf dieser Seite sind die Standards. Du kannst sie unter #link("/docs/launcher/settings")[Tastenkürzel] ändern, außer #kbd("Alt") + #kbd("1")–#kbd("9"), die Präfixzeichen, die Vervollständigung mit #kbd("Right") und #kbd("Tab") für Web-Suchmaschinen.
 
 #table(
   columns: 3,

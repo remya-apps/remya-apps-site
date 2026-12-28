@@ -32,6 +32,10 @@
 
 選擇 *快速啟動*（預設）或 *隨需啟動*。快速啟動會在背景保持 Screen Capture 待命，使截圖與擷取覆蓋層能立即開啟。
 
+= 語言
+
+介面語言會透過 #link("/docs/core")[Remy'a Core] 與您的其他 Remy'a 應用程式共用。可從 20 種語言中選擇，或維持系統語言。這項選擇會套用到每一款 Remy'a 應用程式。
+
 = 主題
 
 Material 主題會透過 #link("/docs/core")[Remy'a Core] 與您的其他 Remy'a 應用程式保持同步。

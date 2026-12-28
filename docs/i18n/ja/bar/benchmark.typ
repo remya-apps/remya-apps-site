@@ -24,19 +24,19 @@ AC 電源につなぎ、普段使っている Hyprland セッションと普段�
 
 `python benchmark/run.py --output result.json` は、リリースがコミットする記録と同じものを書き出します。
 
-= v0.6.0
+= v0.7.0
 
-2026-12-22 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。実行は合格しました。
+2026-12-28 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。実行は合格しました。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [内容]),
-  [メモリ], [259 MiB], [375 MiB], [アイドル 5 分間における、バーとその子プロセスの PSS の中央値。],
-  [CPU], [1 コアの 9.1%], [16%], [同じ区間における `top.remya.bar.service` の平均 CPU。],
+  [メモリ], [233 MiB], [375 MiB], [アイドル 5 分間における、バーとその子プロセスの PSS の中央値。],
+  [CPU], [1 コアの 6.4%], [16%], [同じ区間における `top.remya.bar.service` の平均 CPU。],
 )
 
-常駐しているバーは、アイドル時に 259 MiB と、CPU 1 コアの 9.1% を使います。
+常駐しているバーは、アイドル時に 233 MiB と、CPU 1 コアの 6.4% を使います。
 
-コミット済みの記録は #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`] です。測ったバンドルの SHA-256 が入っているので、数値はそのアーカイブに結びついたままです。
+コミット済みの記録は #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`] です。測ったバンドルの SHA-256 が入っているので、数値はそのアーカイブに結びついたままです。
 
 セットアップとその他の確認は #link("/docs/bar/development")[開発] ページにあります。

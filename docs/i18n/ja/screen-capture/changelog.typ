@@ -2,6 +2,13 @@
 
 #title[変更履歴]
 
+= v0.8.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- インターフェースは共有の Remy'a の言語に従います。20 言語から選ぶか、システムの言語のままにします。Language の設定ページは、その選択をすべての Remy'a アプリに適用します。
+- キャプチャ、録画、編集、OCR、ルーラー、コマンドライン、保存した設定は `v0.7.1` と同じように動作します。
+- Remy'a Core `v0.7.0` が必要です。
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub のリリースノート]
+
 = v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
 
 - 複数ディスプレイでのキャプチャオーバーレイが大幅に速く開きます。

@@ -31,6 +31,7 @@
   [`notifications`], [Notifications],
   [`ai-ring`], [AI quota rings],
   [`tasks`], [Tasks],
+  [`language`], [共有のインターフェース言語],
   [`material-theme`], [共有 Material テーマ（Core 経由で同期）],
   [`account`], [Google アカウントと共有プロフィール画像],
   [`formats`], [他の Remy'a アプリと共有する時刻と日付の形式],

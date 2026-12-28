@@ -25,21 +25,21 @@ Run it on AC power, in the usual Hyprland session, with the usual displays, and 
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.4.0
+= v0.5.0
 
-Measured on 2026-12-22 on an Intel Core Ultra 7 255H with 3 displays. The run passed. Each startup figure is the median of 10 opens.
+Measured on 2026-12-28 on an Intel Core Ultra 7 255H with 3 displays. The run passed. Each startup figure is the median of 10 opens.
 
 #table(
   columns: 4,
   table.header([Metric], [Result], [Limit], [What it is]),
-  [On demand], [527 ms], [600 ms], [A new process each open, fast startup off.],
-  [Resident], [182 ms], [200 ms], [The prewarmed process answers.],
-  [Memory], [144 MiB], [170 MiB], [Median PSS of the prewarmed app over 60 idle seconds.],
+  [On demand], [423 ms], [600 ms], [A new process each open, fast startup off.],
+  [Resident], [84 ms], [200 ms], [The prewarmed process answers.],
+  [Memory], [150 MiB], [170 MiB], [Median PSS of the prewarmed app over 60 idle seconds.],
   [CPU], [0.1% of one core], [1%], [Mean CPU of the prewarm unit in that window.],
 )
 
-Launcher opens in 182 ms with fast startup, which keeps 144 MiB resident at 0.1% of one CPU core while idle, or in 527 ms on demand.
+Launcher opens in 84 ms with fast startup, which keeps 150 MiB resident at 0.1% of one CPU core while idle, or in 423 ms on demand.
 
-The committed record is #link("https://github.com/remya-apps/remya-launcher/blob/v0.4.0/benchmark/results/0.4.0.json")[`benchmark/results/0.4.0.json`], including each sample and the bundle SHA-256.
+The committed record is #link("https://github.com/remya-apps/remya-launcher/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`], including each sample and the bundle SHA-256.
 
 Setup and the other checks are on the #link("/docs/launcher/development")[development] page.

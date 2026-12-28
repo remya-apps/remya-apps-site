@@ -2,6 +2,15 @@
 
 #title[Registro de cambios]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Las aplicaciones Remy'a comparten un idioma de interfaz. El valor predeterminado sigue el idioma del sistema. Elegir un idioma no cambia el locale del sistema. Las traducciones que faltan siguen en inglés.
+- Los atajos de teclado pueden ejecutarse al pulsar una tecla o al soltarla. Super izquierda o derecha por sí sola solo se permite como atajo al soltar. Los atajos existentes sin marca de soltar siguen siendo atajos al pulsar.
+- Las lecturas de la cámara para el brillo automático pueden ejecutarse cada número entero de minutos de 1 a 120. El valor predeterminado es 5. Las opciones anteriores 1, 5, 15 y 30 siguen funcionando.
+- Una habitación oscura se atenúa de inmediato: la primera lectura de la cámara por debajo de 1 lux usa la curva predeterminada en lugar de conservar el brillo actual.
+- Una cámara cubierta detiene las lecturas programadas y deja el brillo sin cambios. Las lecturas se reanudan cuando termina la pausa (pantallas encendidas, tapa abierta o al despertar), o cuando el brillo automático se vuelve a activar. Un interruptor de privacidad que ya está cerrado no se inicia.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Notas de lanzamiento]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - El brillo automático puede seguir la luz en cada pantalla compatible. Está desactivado hasta que lo actives. Core usa un sensor de luz ambiental o una estimación de luz diurna, y usa una cámara solo si seleccionas una.

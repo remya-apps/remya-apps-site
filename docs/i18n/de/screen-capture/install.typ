@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture erfordert #link("/docs/core")[Remy'a Core] `v0.6.0`. Installiere oder aktualisiere zuerst Core und danach Screen Capture. Das NixOS-Modul enthält es bereits.
+Screen Capture erfordert #link("/docs/core")[Remy'a Core] `v0.7.0`. Installiere oder aktualisiere zuerst Core und danach Screen Capture. Das NixOS-Modul enthält es bereits.
 
 = Installation
 
@@ -25,7 +25,7 @@ Screen Capture erfordert #link("/docs/core")[Remy'a Core] `v0.6.0`. Installiere 
     Die Werkzeuge für Screenshots, Aufnahme und Videoschnitt gehören zum Paket.
   ]),
   tab("Anderes Linux (Release-Archiv)", [
-    Installiere zuerst Core, lade dann `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] herunter und führe aus:
+    Installiere zuerst Core, lade dann `remya_screen_capture-0.8.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub Releases] herunter und führe aus:
     #archive-install("screen-capture")
     Stelle sicher, dass deine Distribution `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` und `fontconfig` bereitstellt — sowie `gpu-screen-recorder`, `ffmpeg`, `mpv` und `libepoxy`, falls du Bildschirmaufnahmen und Videoschnitt nutzt.
   ]),
@@ -74,7 +74,7 @@ Tastenkürzel innerhalb der App sind auf den Seiten #link("/docs/screen-capture/
 
 = Aktualisierung
 
-Bevor du aktualisierst, beende jede Aufnahme und schließe Screen Capture. Läuft der Schnellstart, stoppe ihn mit `systemctl --user stop top.remya.screen_capture.gui.service`. Das Installationsskript startet den Dienst in einer aktiven grafischen Sitzung wieder. Installiere oder aktualisiere zuerst Core `v0.6.0`.
+Bevor du aktualisierst, beende jede Aufnahme und schließe Screen Capture. Läuft der Schnellstart, stoppe ihn mit `systemctl --user stop top.remya.screen_capture.gui.service`. Das Installationsskript startet den Dienst in einer aktiven grafischen Sitzung wieder. Installiere oder aktualisiere zuerst Core `v0.7.0`.
 
 Aktualisiere mit deinem AUR-Helper (zum Beispiel `paru -Syu`) oder wiederhole die Archiv-Schritte mit einem neueren Release.
 

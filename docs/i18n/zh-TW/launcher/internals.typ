@@ -10,6 +10,8 @@
   columns: 2,
   table.header([頁面 ID], [選項]),
   [`startup`], [啟動模式：*隨需啟動*（關閉即結束）或 *快速啟動*（常駐背景視窗）。],
+  [`shortcuts`], [切換、剪貼簿與字元的桌面快捷鍵，以及應用程式內的快捷鍵覆寫。],
+  [`language`], [共用的介面語言。同一項選擇會套用到每一款 Remy'a 應用程式。],
   [`clipboard`], [啟用歷史記錄、未釘選項目上限（1–5000）、保留天數（1–365）。],
   [`emoji`], [`Ctrl+Enter` 直接貼上至上一個 Hyprland 視窗；最近使用的 Emoji 清單。],
   [`files-search`], [搜尋根目錄與排除路徑。],
@@ -48,7 +50,7 @@
 
 = 相依套件
 
-- *必要*：Remy'a Core `v0.6.0`、`gtk-layer-shell`、`inter-font`。
+- *必要*：Remy'a Core `v0.7.0`、`gtk-layer-shell`、`inter-font`。
 - *選用*：`ripgrep`、`wl-clipboard`。
 
 = 技術架構

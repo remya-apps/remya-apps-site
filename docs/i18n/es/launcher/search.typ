@@ -2,7 +2,7 @@
 
 #title[Buscar y abrir]
 
-Launcher se divide en *ámbitos*. Cambia entre ellos con #kbd("Ctrl") + un número, o empieza escribiendo con un carácter prefijo, para que tus manos nunca salgan de la fila principal del teclado.
+Launcher se divide en *ámbitos*. Cambia entre ellos con #kbd("Ctrl") + un número, o empieza escribiendo con un carácter prefijo, para que tus manos nunca salgan de la fila principal del teclado. Las combinaciones de teclas de esta página son los valores predeterminados. Puedes cambiarlas en #link("/docs/launcher/settings")[Atajos], excepto #kbd("Alt") + #kbd("1")–#kbd("9"), los caracteres de prefijo, la completación con #kbd("Right") y #kbd("Tab") para motores web.
 
 #table(
   columns: 3,

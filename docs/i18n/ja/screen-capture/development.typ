@@ -11,9 +11,9 @@ Screen Capture リポジトリの構成、ビルドに必要なもの、実行�
 - *`flutter_rust_bridge` 2.13.0* は、`capture` と `ocr` クレートを公開します。`capture` は Wayland のフレームキャプチャ、PNG エンコード、QR のデコード、スクロールのつなぎ合わせを行います。`ocr` はオフラインの PP-OCRv6 を実行します。生成されたブリッジのコードは手で編集しません。
 - *GTK と `gtk-layer-shell`* は、モニターごとのオーバーレイ、フローティングツールバー、装飾のないエディターと設定ウィンドウを担います。
 - 録画は GPU Screen Recorder を使います。動画エディターは、プレビューに `media_kit` 経由の `libmpv` を、サムネイルと書き出しに FFmpeg を使います。
-- *Remy'a Core* には、共有テーマ、フォント、Screen Capture の環境設定のため、`remya_client` と `remya_ui` 経由で `top.remya.Core1` として到達します。
+- *Remy'a Core* には、共有テーマ、フォント、インターフェース言語、Screen Capture の環境設定のため、`remya_client` と `remya_ui` 経由で `top.remya.Core1` として到達します。
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = リポジトリ
 
@@ -28,7 +28,7 @@ Screen Capture リポジトリの構成、ビルドに必要なもの、実行�
 
 - FVM。Flutter SDK は `.fvmrc` でピンされています。
 - `rustup` の Rust。
-- 開発中は、Core `v0.6.0` の兄弟チェックアウト `../remya-core`。`remya_client` と `remya_ui` 用です。リリースバンドルには不要です。
+- 開発中は、Core `v0.7.0` の兄弟チェックアウト `../remya-core`。`remya_client` と `remya_ui` 用です。リリースバンドルには不要です。
 - 実際のセッションでは、インストールされ動作している Remy'a Core。
 
 #table(

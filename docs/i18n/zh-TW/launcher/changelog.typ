@@ -2,6 +2,15 @@
 
 #title[更新日誌]
 
+= v0.5.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- 開啟 Launcher、剪貼簿歷史記錄與字元的全域快捷鍵可在設定中變更。單獨輕點 Super 會記錄為放開快捷鍵。Launcher 本身不會安裝這些綁定。
+- Launcher 內部使用的快捷鍵可以變更、清除或重設。先前的組合鍵仍是預設值。#kbd("Alt") + #kbd("1")–#kbd("9")、作用域前綴、#kbd("Right") 補全與用於網頁搜尋引擎的 #kbd("Tab") 維持固定。
+- 介面遵循共用的 Remy'a 語言。語言頁會寫入該共用選擇，因此會套用到每一款 Remy'a 應用程式。
+- 俄文與烏克蘭文的剪貼簿上限提示，會對 1 與 21 這類數量使用正確的複數形式。
+- 需要 Remy'a Core `v0.7.0`。
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub 版本說明]
+
 = v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - 計算機接受分組與自然語言日期，包含括號、月份名稱、如 `3 days ago` 與 `in 2 weeks` 的片語，以及中文寫法。當查詢明顯是日期運算時，*全部* 也會顯示相同的解讀。

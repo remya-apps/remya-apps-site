@@ -2,7 +2,7 @@
 
 #title[剪贴板历史]
 
-按下 #kbd("Super") + #kbd("V")（见 #link("/docs/launcher/install#set-up-keyboard-bindings")[配置快捷键绑定]）、#kbd("Ctrl") + #kbd("6") 或输入 `;`，即可浏览您复制过的所有内容。只要后台辅助服务处于启用状态（见 #link("/docs/launcher/install")[安装]），剪贴板历史就会持续在后台记录。
+按下 #kbd("Super") + #kbd("V")（见 #link("/docs/launcher/install#set-up-keyboard-bindings")[配置快捷键绑定]）、#kbd("Ctrl") + #kbd("6") 或输入 `;`，即可浏览您复制过的所有内容。#kbd("Ctrl") + #kbd("6") 是默认值，可以在 #link("/docs/launcher/settings")[快捷键] 中更改。只要后台辅助服务处于启用状态（见 #link("/docs/launcher/install")[安装]），剪贴板历史就会持续在后台记录。
 
 = 保留内容与上限
 

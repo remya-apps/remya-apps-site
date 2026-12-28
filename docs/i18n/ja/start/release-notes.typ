@@ -4,6 +4,32 @@
 
 スイート全体のリリース履歴です（新しい順）。各アプリにも独自の変更履歴があります: #link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- インターフェースは共有の Remy'a の言語に従います。キャプチャ、録画、カラーピッカーは v0.7.1 と同じように動作します。
+- Core `v0.7.0` が必要です。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[リリースノート]、#link("/docs/screen-capture")[Screen Capture ドキュメント]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- Launcher、クリップボード履歴、文字を開くデスクトップショートカットと、Launcher 内で使うショートカットをカスタマイズできます。
+- インターフェースは共有の Remy'a の言語に従います。
+- Core `v0.7.0` が必要です。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[リリースノート]、#link("/docs/launcher")[Launcher ドキュメント]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- ピルを長押しすると、バーとクイック設定をまとめて編集できます。ピルとグループをドラッグし、中央に置くグループを選び、それらの編集を元に戻したりやり直したりできます。
+- インターフェースは共有の Remy'a の言語に従います。予定範囲より後に期限が来るタスクは *Later* セクションに残ります。
+- Core `v0.7.0` が必要です。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[リリースノート]、#link("/docs/bar")[Bar ドキュメント]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Remy'a アプリは 1 つのインターフェース言語を共有します。別の言語を選ぶまで、システムの言語に従います。
+- ショートカットは、キーを離したときに実行できます。左または右の Super 単体も含みます。
+- カメラによる自動輝度は、1 分から 120 分ごとに測定できます。覆われたカメラはそれらの測定を一時停止し、暗い部屋ではすぐに暗くなります。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[リリースノート]、#link("/docs/core")[Core ドキュメント]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

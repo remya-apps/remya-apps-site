@@ -7,37 +7,37 @@
     "index": {
       "title": "概要",
       "description": "ワークスペース、メディア、システム統計、天気、カレンダー、タスク、通知、クイック設定を備えた Hyprland 向けの滑らかなステータスバー。",
-      "sourceHash": "9a5b970b6c347ba2"
+      "sourceHash": "6a06bab255ac40ed"
     },
     "install": {
       "title": "インストールと更新",
       "description": "Bar をインストールし、自動起動と Hyprland のキーバインドを設定する方法。",
-      "sourceHash": "adb4811872250006"
+      "sourceHash": "d9cfdf59de48c525"
     },
     "using-bar": {
       "title": "Bar の使い方",
       "description": "バーの各部分の表示内容と、パネル・クイック設定・ポップアップでできること。",
-      "sourceHash": "71ee9d6340fdbe0d"
+      "sourceHash": "6e6ad38e55b33a24"
     },
     "settings": {
       "title": "設定",
       "description": "設定ウィンドウを開き、各ページで変更できる項目を確認します。",
-      "sourceHash": "4026db5370cfebe1"
+      "sourceHash": "475eca2217088bcd"
     },
     "changelog": {
       "title": "変更履歴",
       "description": "Bar の各リリースにおける変更点。",
-      "sourceHash": "89d4cf2e1d084fd1"
+      "sourceHash": "1e46d3e1a080a39c"
     },
     "benchmark": {
       "title": "ベンチマーク",
-      "description": "リリースベンチマークの目的、アイドル時のメモリと CPU の測定方法、v0.6.0 の結果。",
-      "sourceHash": "09e3082677e54a23"
+      "description": "リリースベンチマークの目的、アイドル時のメモリと CPU の測定方法、v0.7.0 の結果。",
+      "sourceHash": "f2204053f9ec88e3"
     },
     "cli": {
       "title": "コマンドライン",
       "description": "Bar が受け付けるコマンドラインフラグ、設定ページ ID、D-Bus ショートカットシグナル。",
-      "sourceHash": "f76d60f59500b855"
+      "sourceHash": "801ccacf249cc210"
     },
     "internals": {
       "title": "設定と内部構造",
@@ -47,7 +47,7 @@
     "development": {
       "title": "開発",
       "description": "技術スタック、リポジトリ構成、セットアップ、ブリッジの再生成、実行するチェック。",
-      "sourceHash": "010f8b5388376643"
+      "sourceHash": "843ea0e9e1247f26"
     }
   }
 }

@@ -31,6 +31,7 @@ Timer, stopwatch and shelf commands talk to the bar that is already running. The
   [`notifications`], [Notifications],
   [`ai-ring`], [AI quota rings],
   [`tasks`], [Tasks],
+  [`language`], [Shared interface language],
   [`material-theme`], [Shared Material theme (synced via Core)],
   [`account`], [Google account and shared profile picture],
   [`formats`], [Time and date formats, shared with other Remy'a apps],

@@ -25,21 +25,21 @@ AC 電源につなぎ、普段の Hyprland セッションと普段のディス�
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.7.1
+= v0.8.0
 
-2026-12-26 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。各起動時間は、10 回開いたときの中央値です。このリリースの上限は 500 ms、100 MiB、CPU 1% です。
+2026-12-28 に、ディスプレイ 3 台の Intel Core Ultra 7 255H で測定しました。各起動時間は、10 回開いたときの中央値です。このリリースの上限は 500 ms、100 MiB、CPU 1% です。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [内容]),
-  [オンデマンド], [391 ms], [500 ms], [開くたびに新しいプロセス。高速起動はオフ。],
-  [常駐], [194 ms], [500 ms], [事前に温めたプロセスが、すべてのディスプレイで応答します。],
-  [メモリ], [65 MiB], [100 MiB], [アイドル 60 秒間における、事前に温めたアプリの PSS の中央値。],
+  [オンデマンド], [371 ms], [500 ms], [開くたびに新しいプロセス。高速起動はオフ。],
+  [常駐], [201 ms], [500 ms], [事前に温めたプロセスが、すべてのディスプレイで応答します。],
+  [メモリ], [74 MiB], [100 MiB], [アイドル 60 秒間における、事前に温めたアプリの PSS の中央値。],
   [CPU], [1 コアの 0.1%], [1%], [その区間におけるプリウォームユニットの平均 CPU。],
 )
 
-高速起動では領域オーバーレイは 194 ms で開きます。アイドル時は 65 MiB を常駐させ、CPU 1 コアの 0.1% を使います。オンデマンドでは 391 ms です。
+高速起動では領域オーバーレイは 201 ms で開きます。アイドル時は 74 MiB を常駐させ、CPU 1 コアの 0.1% を使います。オンデマンドでは 371 ms です。
 
-コミット済みの記録は #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.1/benchmark/results/0.7.1.json")[`benchmark/results/0.7.1.json`] で、各サンプルとバンドルの SHA-256 を含みます。
+コミット済みの記録は #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.8.0/benchmark/results/0.8.0.json")[`benchmark/results/0.8.0.json`] で、各サンプルとバンドルの SHA-256 を含みます。
 
 セットアップとその他の確認は #link("/docs/screen-capture/development")[開発] ページにあります。

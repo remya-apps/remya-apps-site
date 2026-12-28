@@ -20,7 +20,7 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("Anderes Linux (Release-Archiv)", [
-    Lade `remya_core-0.6.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[GitHub Releases] herunter. Prüfe den Download, entpacke das Archiv und führe das Installationsskript aus:
+    Lade `remya_core-0.7.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[GitHub Releases] herunter. Prüfe den Download, entpacke das Archiv und führe das Installationsskript aus:
     #archive-install("core")
     Um auch den optionalen System-Updater zu installieren:
     #raw("sudo python tool/install_system_updater.py", block: true, lang: "fish")
@@ -36,5 +36,5 @@ Wenn du über das AUR installiert hast, aktualisiere wie gewohnt mit deinem AUR-
 Unter NixOS änderst du die Version in der Release-URL in deiner `flake.nix` und baust neu. Wenn du mehrere Remy'a-Apps nutzt, aktualisiere sie gemeinsam, damit sie dasselbe Core teilen. Der optionale System-Updater gilt nur für Arch Linux.
 
 #note[
-  *Wechselst du vom alten Komplettpaket von Settings?* Deine vorhandene Konfiguration wird nicht automatisch übernommen. Folge #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration], um die Dateien von Hand zu verschieben.
+  *Wechselst du vom alten Komplettpaket von Settings?* Deine vorhandene Konfiguration wird nicht automatisch übernommen. Folge #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration], um die Dateien von Hand zu verschieben.
 ]

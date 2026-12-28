@@ -32,6 +32,10 @@ Ob Systemton, Mikrofon und Mauszeiger standardmäßig mit aufgenommen werden. Da
 
 Wähle zwischen *Schnellstart* (Standard) und *Bei Bedarf*. Schnellstart hält Screen Capture im Hintergrund bereit, sodass Aufnahme-Overlays sofort erscheinen.
 
+= Sprache
+
+Die Oberflächensprache wird über #link("/docs/core")[Remy'a Core] mit deinen anderen Remy'a-Apps geteilt. Wähle aus 20 Sprachen oder behalte die Systemsprache. Die Wahl gilt für jede Remy'a-App.
+
 = Design
 
 Das Material-Design wird über #link("/docs/core")[Remy'a Core] mit deinen anderen Remy'a-Apps geteilt.

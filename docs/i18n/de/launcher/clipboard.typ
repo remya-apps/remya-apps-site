@@ -2,7 +2,7 @@
 
 #title[Zwischenablageverlauf]
 
-Drücke #kbd("Super") + #kbd("V") (siehe #link("/docs/launcher/install#set-up-keyboard-bindings")[Tastenkombinationen einrichten]), #kbd("Ctrl") + #kbd("6") oder tippe `;`, um alles zu durchsuchen, was du kopiert hast. Der Verlauf zeichnet im Hintergrund weiter auf, solange sein Helfer aktiviert ist (siehe #link("/docs/launcher/install")[Installation]).
+Drücke #kbd("Super") + #kbd("V") (siehe #link("/docs/launcher/install#set-up-keyboard-bindings")[Tastenkombinationen einrichten]), #kbd("Ctrl") + #kbd("6") oder tippe `;`, um alles zu durchsuchen, was du kopiert hast. #kbd("Ctrl") + #kbd("6") ist der Standard und lässt sich unter #link("/docs/launcher/settings")[Tastenkürzel] ändern. Der Verlauf zeichnet im Hintergrund weiter auf, solange sein Helfer aktiviert ist (siehe #link("/docs/launcher/install")[Installation]).
 
 = Was gespeichert wird
 

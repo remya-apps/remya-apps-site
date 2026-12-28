@@ -11,9 +11,9 @@ Screen Capture 仓库如何组织、构建需要什么，以及应运行哪些�
 - *`flutter_rust_bridge` 2.13.0* 导出 `capture` 与 `ocr` 这两个 crate。`capture` 负责 Wayland 帧捕获、PNG 编码、二维码解码与滚动拼接。`ocr` 运行离线的 PP-OCRv6。生成的桥接代码不手工修改。
 - *GTK 与 `gtk-layer-shell`* 负责每台显示器上的遮罩层、悬浮工具栏，以及无装饰的编辑器与设置窗口。
 - 录屏使用 GPU Screen Recorder。视频编辑器通过 `media_kit` 使用 `libmpv` 做预览，并用 FFmpeg 生成缩略图与导出。
-- *Remy'a Core* 通过 `remya_client` 与 `remya_ui` 以 `top.remya.Core1` 访问，用于共享主题、字体以及 Screen Capture 的偏好设置。
+- *Remy'a Core* 通过 `remya_client` 与 `remya_ui` 以 `top.remya.Core1` 访问，用于共享主题、字体、界面语言以及 Screen Capture 的偏好设置。
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = 仓库
 
@@ -28,7 +28,7 @@ Screen Capture 仓库如何组织、构建需要什么，以及应运行哪些�
 
 - FVM，Flutter SDK 固定在 `.fvmrc`。
 - 来自 `rustup` 的 Rust。
-- 开发期间需要固定在 Core `v0.6.0` 的同级 `../remya-core` 检出，以提供 `remya_client` 与 `remya_ui`。发布程序包不需要它。
+- 开发期间需要固定在 Core `v0.7.0` 的同级 `../remya-core` 检出，以提供 `remya_client` 与 `remya_ui`。发布程序包不需要它。
 - 真实会话需要已安装并正在运行的 Remy'a Core。
 
 #table(

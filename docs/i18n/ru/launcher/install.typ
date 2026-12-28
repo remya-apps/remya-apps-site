@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Для Launcher требуется #link("/docs/core")[Remy'a Core] `v0.6.0`. Сначала установите или обновите Core, а затем Launcher. Модуль NixOS включает его.
+Для Launcher требуется #link("/docs/core")[Remy'a Core] `v0.7.0`. Сначала установите или обновите Core, а затем Launcher. Модуль NixOS включает его.
 
 = Установка
 
@@ -25,7 +25,7 @@
     `ripgrep`, `wl-clipboard` и остальные утилиты поставляются вместе с пакетом.
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core `v0.6.0`, затем скачайте `remya_launcher-0.4.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] и выполните:
+    Сначала установите Core `v0.7.0`, затем скачайте `remya_launcher-0.5.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases] и выполните:
     #archive-install("launcher")
     Убедитесь, что в вашей системе установлены `gtk-layer-shell` и `inter-font`, а также `ripgrep` и `wl-clipboard`, если вам нужны поиск по содержимому файлов и *Копировать файл*.
   ]),
@@ -39,7 +39,7 @@ Launcher использует фоновые пользовательские с
 
 = Настройка горячих клавиш
 
-Добавьте это в ваш конфиг Hyprland (`~/.config/hypr/hyprland.lua`). Одиночное нажатие #kbd("Super") открывает или закрывает Launcher, а #kbd("Super") + #kbd("V") открывает историю буфера обмена:
+Откройте *Сочетания клавиш* командой `remya_launcher --settings shortcuts` и запишите там сочетания рабочего стола. Одиночное нажатие Super сохраняется как сочетание по отпусканию. Те же привязки можно добавить вручную в Hyprland (`~/.config/hypr/hyprland.lua`). Одиночное нажатие #kbd("Super") открывает или закрывает Launcher, а #kbd("Super") + #kbd("V") открывает историю буфера обмена:
 
 ```lua
 local launcher = '"$HOME/.local/bin/remya_launcher"'
@@ -58,7 +58,7 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd(launcher .. " --clipboard"),
   На NixOS и в пакетах AUR Launcher находится в `PATH`. Замените первую строку на `local launcher = "remya_launcher"`.
 ]
 
-Горячие клавиши для навигации внутри Launcher описаны на странице #link("/docs/launcher/search")[Поиск и запуск].
+Горячие клавиши для навигации внутри Launcher описаны на странице #link("/docs/launcher/search")[Поиск и запуск]. Эти сочетания — значения по умолчанию, и их можно изменить на той же странице сочетаний.
 
 = Обновление
 

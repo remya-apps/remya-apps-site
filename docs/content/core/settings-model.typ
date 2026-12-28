@@ -10,7 +10,7 @@ Core splits configuration into three tiers so installing one app never silently 
   columns: 3,
   table.header([Tier], [Owner], [Persistence path]),
   [System], [Feature crates (`display`, `input`, `network`, `power`, `sound`, ...)], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared], [Material theme (`theme.toml`), time and date formats (`formats.toml`), font lists (`typography.toml`), code themes (`code-theme.toml`), wallpaper accent (`accent.toml`), AI endpoints (`ai.toml`), optional Google OAuth client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared], [Material theme (`theme.toml`), time and date formats (`formats.toml`), interface language (`interface.toml`), font lists (`typography.toml`), code themes (`code-theme.toml`), wallpaper accent (`accent.toml`), AI endpoints (`ai.toml`), optional Google OAuth client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App], [Individual app registrations in `remya/apps/<id>.json`], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

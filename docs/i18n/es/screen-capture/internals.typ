@@ -14,6 +14,7 @@ Desde la `v0.2.0`, las preferencias de grabación y del selector de color reside
   [`color-picker`], [Acción al elegir (`copyAndOpen`, `copyOnly`, `openOnly`), formato predeterminado, lista de formatos habilitados, formato en mayúsculas y tamaño del historial (0–128).],
   [`text-recognition`], [Acción (`copyAndShow`, `copyOnly`, `openOnly`), disposición (`auto`, `lines`, `paragraph`, `code`), restauración de símbolos, modelo (`tiny`, `small`, `medium`) y origen de descarga.],
   [`startup`], [Modo de inicio (booleano `resident-startup`, predeterminado `true`), que controla si `top.remya.screen_capture.gui.service` permanece preparado en segundo plano.],
+  [`language`], [Idioma de interfaz compartido (20 idiomas, idioma del sistema de forma predeterminada). La elección se aplica a todas las aplicaciones Remy'a mediante #link("/docs/core")[Remy'a Core].],
   [`material-theme`], [Tema Material compartido sincronizado mediante #link("/docs/core")[Remy'a Core].],
 )
 

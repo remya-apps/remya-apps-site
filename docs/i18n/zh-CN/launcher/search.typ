@@ -2,7 +2,7 @@
 
 #title[搜索与启动]
 
-Launcher 分为多个 *作用域（Scopes）*。您可以通过 #kbd("Ctrl") + 数字键在它们之间切换，或直接输入对应的前缀字符，双手无需离开主键盘输入区。
+Launcher 分为多个 *作用域（Scopes）*。您可以通过 #kbd("Ctrl") + 数字键在它们之间切换，或直接输入对应的前缀字符，双手无需离开主键盘输入区。本页的按键组合是默认值。除 #kbd("Alt") + #kbd("1")–#kbd("9")、前缀字符、#kbd("Right") 补全以及网页引擎的 #kbd("Tab") 外，您可以在 #link("/docs/launcher/settings")[快捷键] 中更改它们。
 
 #table(
   columns: 3,

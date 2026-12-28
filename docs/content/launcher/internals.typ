@@ -10,6 +10,8 @@ Pages registered for `remya_launcher --settings <page>` (also shown under *Setti
   columns: 2,
   table.header([Page ID], [Options]),
   [`startup`], [Startup mode: *On demand* (exit on close) or *Fast startup* (resident background window).],
+  [`shortcuts`], [Desktop shortcuts for toggle, clipboard and characters, plus in-app shortcut overrides.],
+  [`language`], [Shared interface language. The same choice applies to every Remy'a app.],
   [`clipboard`], [Enable history, max unpinned items (1–5000), retention days (1–365).],
   [`emoji`], [`Ctrl+Enter` paste into the previous Hyprland window; recent emoji list.],
   [`files-search`], [Search roots and exclusions.],
@@ -93,7 +95,7 @@ Each source keeps its own choices under the same user: Apps and Files up to 365 
 
 = Dependencies
 
-- *Required*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
+- *Required*: Remy'a Core `v0.7.0`, `gtk-layer-shell`, `inter-font`.
 - *Optional*: `ripgrep`, `wl-clipboard`.
 
 = Tech stack

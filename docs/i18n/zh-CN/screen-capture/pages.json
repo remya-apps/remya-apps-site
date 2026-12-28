@@ -12,7 +12,7 @@
     "install": {
       "title": "安装与更新",
       "description": "安装 Screen Capture，并在 Hyprland 中为截图、录屏与取色器绑定快捷键。",
-      "sourceHash": "b6c525fd15ae17e0"
+      "sourceHash": "a37307d82afe0854"
     },
     "screenshots": {
       "title": "截图与编辑",
@@ -36,38 +36,38 @@
     },
     "settings": {
       "title": "设置",
-      "description": "配置录屏、取色器与文字识别行为，以及应用主题。",
-      "sourceHash": "2824d38bb0dcb4cd"
+      "description": "配置录屏、取色器与文字识别行为、共享界面语言，以及应用主题。",
+      "sourceHash": "4d36b8871f0462da"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Screen Capture 各版本的更新内容。",
-      "sourceHash": "1e46a0cc83ecc312"
+      "sourceHash": "59941d5179881e75"
     },
     "benchmark": {
       "title": "性能测试",
-      "description": "发布性能测试的目的、遮罩层启动、内存与 CPU 的测量方式，以及 v0.7.1 的结果。",
-      "sourceHash": "941b781275f5d8b6"
+      "description": "发布性能测试的目的、遮罩层启动、内存与 CPU 的测量方式，以及 v0.8.0 的结果。",
+      "sourceHash": "18d6884cdeddc5d5"
     },
     "whats-next": {
       "title": "后续计划",
       "description": "近期更新内容以及后续规划的查阅入口。",
-      "sourceHash": "18dc4befa797ee66"
+      "sourceHash": "bc6fd3f259d07ed2"
     },
     "cli": {
       "title": "命令行",
       "description": "截图子命令，以及设置与后台标志。",
-      "sourceHash": "ce8a3f6cd70e66f3"
+      "sourceHash": "3b43e15974dd777d"
     },
     "internals": {
       "title": "配置与内部机制",
       "description": "偏好设置存储、系统依赖、后台服务以及技术栈。",
-      "sourceHash": "182da0ec5eb893d5"
+      "sourceHash": "aad3f06f7aa16294"
     },
     "development": {
       "title": "开发",
       "description": "技术栈、仓库布局、桥接重新生成、环境准备以及应运行的检查。",
-      "sourceHash": "b9124a1d954c75b7"
+      "sourceHash": "260be8ccf7d2eb00"
     }
   }
 }

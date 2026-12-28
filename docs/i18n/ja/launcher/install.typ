@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher には #link("/docs/core")[Remy'a Core] `v0.6.0` が必要です。先に Core をインストールまたは更新してから、Launcher を導入してください。NixOS モジュールには Core が含まれています。
+Launcher には #link("/docs/core")[Remy'a Core] `v0.7.0` が必要です。先に Core をインストールまたは更新してから、Launcher を導入してください。NixOS モジュールには Core が含まれています。
 
 = インストール
 
@@ -25,7 +25,7 @@ Launcher には #link("/docs/core")[Remy'a Core] `v0.6.0` が必要です。先�
     `ripgrep`、`wl-clipboard`、その他のヘルパーはパッケージに含まれます。
   ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    先に Core `v0.6.0` をインストールし、#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] から `remya_launcher-0.4.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
+    先に Core `v0.7.0` をインストールし、#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases] から `remya_launcher-0.5.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
     #archive-install("launcher")
     システムに `gtk-layer-shell` と `inter-font` がインストールされていること、またファイル内容検索と *Copy file* を使う場合は `ripgrep` と `wl-clipboard` もあることを確認してください。
   ]),
@@ -39,7 +39,7 @@ Launcher はバックグラウンドのユーザーサービスを使用して�
 
 = キーボードバインドの設定
 
-これを Hyprland の設定（`~/.config/hypr/hyprland.lua`）に追加します。#kbd("Super") 単押で Launcher を開閉し、#kbd("Super") + #kbd("V") でクリップボード履歴を開きます:
+*ショートカット* を `remya_launcher --settings shortcuts` で開き、そこでデスクトップショートカットを記録します。Super 単体のタップは、離したときに実行するショートカットとして保存されます。同じバインドを Hyprland（`~/.config/hypr/hyprland.lua`）に手で追加することもできます。#kbd("Super") 単押で Launcher を開閉し、#kbd("Super") + #kbd("V") でクリップボード履歴を開きます:
 
 ```lua
 local launcher = '"$HOME/.local/bin/remya_launcher"'
@@ -58,7 +58,7 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd(launcher .. " --clipboard"),
   NixOS と AUR パッケージでは、Launcher は `PATH` 上にあります。最初の行を `local launcher = "remya_launcher"` に変更してください。
 ]
 
-Launcher 内での移動ショートカットについては #link("/docs/launcher/search")[検索と起動] ページを参照してください。
+Launcher 内での移動ショートカットについては #link("/docs/launcher/search")[検索と起動] ページを参照してください。それらの組み合わせは既定で、同じショートカットのページで変更できます。
 
 = 更新
 

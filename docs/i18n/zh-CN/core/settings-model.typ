@@ -10,7 +10,7 @@ Core 将配置划分为三个层级，确保安装一款应用永远不会静默
   columns: 3,
   table.header([层级], [归属], [持久化路径]),
   [System（系统）], [功能 crate（`display`、`input`、`network`、`power`、`sound` 等）], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared（共享）], [Material 主题（`theme.toml`）、时间与日期格式（`formats.toml`）、字体列表（`typography.toml`）、代码主题（`code-theme.toml`）、壁纸强调色（`accent.toml`）、AI 端点（`ai.toml`）、可选 Google OAuth 客户端（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared（共享）], [Material 主题（`theme.toml`）、时间与日期格式（`formats.toml`）、界面语言（`interface.toml`）、字体列表（`typography.toml`）、代码主题（`code-theme.toml`）、壁纸强调色（`accent.toml`）、AI 端点（`ai.toml`）、可选 Google OAuth 客户端（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App（应用）], [各应用在 `remya/apps/<id>.json` 中的注册文件], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

@@ -2,7 +2,7 @@
 
 #title[クリップボード履歴]
 
-#kbd("Super") + #kbd("V")（#link("/docs/launcher/install#set-up-keyboard-bindings")[キーボードバインドの設定] を参照）、#kbd("Ctrl") + #kbd("6") を押すか、`;` を入力すると、コピーしたすべての履歴を閲覧できます。ヘルパーが有効である限り（#link("/docs/launcher/install")[インストール] を参照）、履歴はバックグラウンドで記録され続けます。
+#kbd("Super") + #kbd("V")（#link("/docs/launcher/install#set-up-keyboard-bindings")[キーボードバインドの設定] を参照）、#kbd("Ctrl") + #kbd("6") を押すか、`;` を入力すると、コピーしたすべての履歴を閲覧できます。#kbd("Ctrl") + #kbd("6") は既定で、#link("/docs/launcher/settings")[ショートカット] で変更できます。ヘルパーが有効である限り（#link("/docs/launcher/install")[インストール] を参照）、履歴はバックグラウンドで記録され続けます。
 
 = 保存される内容
 

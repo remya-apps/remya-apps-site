@@ -2,7 +2,7 @@
 
 #title[Historial del portapapeles]
 
-Pulsa #kbd("Super") + #kbd("V") (consulta #link("/docs/launcher/install#set-up-keyboard-bindings")[Configurar atajos de teclado]), #kbd("Ctrl") + #kbd("6") o escribe `;` para explorar todo lo que has copiado. El historial sigue registrándose en segundo plano mientras su asistente esté activado (consulta #link("/docs/launcher/install")[Instalar]).
+Pulsa #kbd("Super") + #kbd("V") (consulta #link("/docs/launcher/install#set-up-keyboard-bindings")[Configurar atajos de teclado]), #kbd("Ctrl") + #kbd("6") o escribe `;` para explorar todo lo que has copiado. #kbd("Ctrl") + #kbd("6") es el valor predeterminado y se puede cambiar en #link("/docs/launcher/settings")[Atajos]. El historial sigue registrándose en segundo plano mientras su asistente esté activado (consulta #link("/docs/launcher/install")[Instalar]).
 
 = Qué se conserva
 

@@ -19,6 +19,7 @@ Remy'a Launcher es un lanzador centrado en el teclado para Hyprland. Un único c
 - *Caracteres (Emoji y símbolos)*: el conjunto completo de Emoji 18.0 en 7 idiomas además de símbolos, buscables sin conexión por nombre, incluidos nombres cotidianos y de LaTeX.
 - *Historial del portapapeles*: todo lo que copias, incluidas imágenes, con fijado.
 - *Inicio rápido opcional*: mantén Launcher residente en segundo plano para que se abra al instante.
+- *Tu idioma y tus atajos*: la interfaz sigue el idioma compartido de Remy'a. Los atajos de escritorio y los de dentro de la aplicación se pueden cambiar en Configuración. Las combinaciones de abajo son los valores predeterminados.
 
 Todo es accesible desde el teclado: cambia de ámbito con #kbd("Ctrl") + #kbd("1")–#kbd("8") o un prefijo de un solo carácter. Cambiar de ámbito con esos atajos conserva la consulta actual.
 

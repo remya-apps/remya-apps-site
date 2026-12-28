@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture には #link("/docs/core")[Remy'a Core] `v0.6.0` が必要です。先に Core をインストールまたは更新してから、Screen Capture を導入してください。NixOS モジュールには Core が含まれています。
+Screen Capture には #link("/docs/core")[Remy'a Core] `v0.7.0` が必要です。先に Core をインストールまたは更新してから、Screen Capture を導入してください。NixOS モジュールには Core が含まれています。
 
 = インストール
 
@@ -25,7 +25,7 @@ Screen Capture には #link("/docs/core")[Remy'a Core] `v0.6.0` が必要です�
     スクリーンショット、録画、動画トリミング用のツールはパッケージに含まれます。
   ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    先に Core をインストールし、#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] から `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
+    先に Core をインストールし、#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub Releases] から `remya_screen_capture-0.8.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードして次を実行します:
     #archive-install("screen-capture")
     ディストリビューションに `grim`、`wl-clipboard`、`gtk-layer-shell`、`wayland`、`inter-font`、`fontconfig` が用意されていることを確認してください。画面録画と動画トリミングを使う場合は、`gpu-screen-recorder`、`ffmpeg`、`mpv`、`libepoxy` も必要です。
   ]),
@@ -74,7 +74,7 @@ hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 
 = 更新
 
-アップグレードの前に、録画を終えて Screen Capture を閉じてください。高速起動が動作している場合は、`systemctl --user stop top.remya.screen_capture.gui.service` で停止します。インストーラーは、アクティブなグラフィカルセッションでサービスを再び起動します。先に Core `v0.6.0` をインストールまたは更新してください。
+アップグレードの前に、録画を終えて Screen Capture を閉じてください。高速起動が動作している場合は、`systemctl --user stop top.remya.screen_capture.gui.service` で停止します。インストーラーは、アクティブなグラフィカルセッションでサービスを再び起動します。先に Core `v0.7.0` をインストールまたは更新してください。
 
 AUR ヘルパー（例: `paru -Syu`）で更新するか、新しいリリースでアーカイブ手順を繰り返してください。
 

@@ -10,9 +10,13 @@ If you leave the source unset, Core uses an ambient light sensor when one is ava
 
 - *Sensor*: needs `iio-sensor-proxy`.
 - *Daylight*: uses the clock and the location of your time zone. Weather, indoor lights and your exact place are unknown.
-- *Camera*: a short measurement. Frames stay in memory and become one number. The camera light turns on while it measures. Choose how often: 1, 5, 15 or 30 minutes (5 by default).
+- *Camera*: a short measurement. Frames stay in memory and become one number. The camera light turns on while it measures. Choose how often: any whole number of minutes from 1 to 120 (5 by default). The old choices 1, 5, 15 and 30 still work.
 
 A source you selected that later becomes unavailable reports the error. Core does not switch to another source on its own.
+
+The first camera reading under 1 lux uses the default curve instead of keeping the current brightness, so a dark room dims at once.
+
+A covered camera stops scheduled readings and leaves brightness unchanged. Readings resume when the pause ends (screens on, lid open, or wake) or when automatic brightness is turned on again. A privacy switch that is already closed is not started.
 
 = Manual changes
 

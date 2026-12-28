@@ -2,6 +2,15 @@
 
 #title[Registro de cambios]
 
+= v0.5.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Los atajos globales para abrir Launcher, el historial del portapapeles y caracteres se pueden cambiar en Configuración. Un toque en Super por sí solo se registra como atajo al soltar. Launcher no instala esas asignaciones por sí mismo.
+- Los atajos usados dentro de Launcher se pueden cambiar, borrar o restablecer. Las combinaciones anteriores siguen siendo los valores predeterminados. #kbd("Alt") + #kbd("1")–#kbd("9"), los prefijos de ámbito, la completación con #kbd("Right") y #kbd("Tab") para motores web permanecen fijos.
+- La interfaz sigue el idioma compartido de Remy'a. La página Idioma escribe esa elección compartida, así que se aplica a todas las aplicaciones Remy'a.
+- Las indicaciones del límite del portapapeles en ruso y ucraniano usan el plural correcto para cantidades como 1 y 21.
+- Requiere Remy'a Core `v0.7.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Notas de lanzamiento en GitHub]
+
 = v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - La calculadora acepta fechas agrupadas y en lenguaje natural, incluidos paréntesis, nombres de meses, frases como `3 days ago` e `in 2 weeks`, y formas chinas. Las mismas lecturas aparecen en Todo cuando la consulta es claramente un cálculo de fecha.

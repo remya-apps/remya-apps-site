@@ -11,9 +11,9 @@ Wie das Screen-Capture-Repository aufgebaut ist, was du zum Bauen brauchst und w
 - *`flutter_rust_bridge` 2.13.0* stellt die Crates `capture` und `ocr` bereit. `capture` übernimmt Wayland-Frame-Aufnahme, PNG-Kodierung, QR-Dekodierung und Scroll-Zusammenfügungen. `ocr` führt PP-OCRv6 offline aus. Generierten Bridge-Code bearbeitest du nicht von Hand.
 - *GTK und `gtk-layer-shell`* übernehmen die Overlays je Monitor, schwebende Werkzeugleisten sowie die dekorationslosen Editor- und Einstellungsfenster.
 - Die Aufnahme nutzt GPU Screen Recorder. Der Videoeditor nutzt `libmpv` über `media_kit` für die Vorschau und FFmpeg für Vorschaubilder und den Export.
-- *Remy'a Core* wird als `top.remya.Core1` über `remya_client` und `remya_ui` erreicht, für das gemeinsame Design, die Schriftarten und die Einstellungen von Screen Capture.
+- *Remy'a Core* wird als `top.remya.Core1` über `remya_client` und `remya_ui` erreicht, für das gemeinsame Design, die Schriftarten, die Oberflächensprache und die Einstellungen von Screen Capture.
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = Repository
 
@@ -28,7 +28,7 @@ Wie das Screen-Capture-Repository aufgebaut ist, was du zum Bauen brauchst und w
 
 - FVM, mit dem Flutter-SDK, das in `.fvmrc` festgelegt ist.
 - Rust über `rustup`.
-- Ein benachbartes Checkout `../remya-core` auf Core `v0.6.0` während der Entwicklung, für `remya_client` und `remya_ui`. Ein Release-Bundle braucht es nicht.
+- Ein benachbartes Checkout `../remya-core` auf Core `v0.7.0` während der Entwicklung, für `remya_client` und `remya_ui`. Ein Release-Bundle braucht es nicht.
 - Remy'a Core installiert und für eine echte Sitzung laufend.
 
 #table(

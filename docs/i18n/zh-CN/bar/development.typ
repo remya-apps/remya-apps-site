@@ -6,7 +6,7 @@ Bar 仓库如何组织、构建需要什么，以及应运行哪些检查。运�
 
 = 技术栈
 
-- *Flutter* 通过 FVM 固定在 3.47.9，界面为 Material Design 3 Expressive（`material_ui`）。Flutter 3.50.2 在使用 Mesa EGL 呈现 Wayland 帧时可能崩溃。在 #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] 于真实 Hyprland 会话中跑过之前，不要上调这一固定版本。
+- *Flutter* 通过 FVM 固定在 3.47.9，界面为 Material Design 3 Expressive（`material_ui`）。Flutter 3.50.2 在使用 Mesa EGL 呈现 Wayland 帧时可能崩溃。在 #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] 于真实 Hyprland 会话中跑过之前，不要上调这一固定版本。
 - *Rust* 为 2024 edition，Cargo 工作区位于仓库根目录，工具链通道见 `rust-toolchain.toml`。
 - *`flutter_rust_bridge` 2.13.0* 将两个手写 crate 连接到 Flutter：`remya_bar_hyprland`（Hyprland IPC）与 `remya_bar_system`（缓存的 `/proc`、sysfs、GPU 与 MPRIS）。生成的桥接代码不手工修改。
 - *GTK 与 `gtk-layer-shell`* 负责每台显示器上的状态栏窗口、悬浮的 `BarPopup` 宿主，以及独立的 `--settings` 窗口。layer-shell 库为 LGPL，并保持动态链接。

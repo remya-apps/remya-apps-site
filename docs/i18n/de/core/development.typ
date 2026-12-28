@@ -22,7 +22,7 @@ Debug-Läufe, die mit `--debug-root <repo>` gestartet werden, lesen `<repo>/conf
 
 = NixOS
 
-Die Entwicklungsshell, ein privater D-Bus-Smoke-Test und das Ausführen von Core neben den Apps in einer Hyprland-VM sind in #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[NixOS-Debugging] beschrieben. Die automatische Helligkeit lässt sich mit `python tests/auto_brightness_smoke.py` prüfen, das einen gefälschten Sensor auf isolierten Bussen nutzt.
+Die Entwicklungsshell, ein privater D-Bus-Smoke-Test und das Ausführen von Core neben den Apps in einer Hyprland-VM sind in #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/nixos-debug.md")[NixOS-Debugging] beschrieben. Die automatische Helligkeit lässt sich mit `python tests/auto_brightness_smoke.py` prüfen, das einen gefälschten Sensor auf isolierten Bussen nutzt.
 
 = Prüfungen
 

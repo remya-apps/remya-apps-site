@@ -2,6 +2,15 @@
 
 #title[更新日志]
 
+= v0.5.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- 打开 Launcher、剪贴板历史和字符的全局快捷键可以在设置中更改。单独轻按 Super 会记录为松开时触发的快捷键。Launcher 不会自行安装这些绑定。
+- Launcher 内部使用的快捷键可以更改、清除或重置。原先的组合仍是默认值。#kbd("Alt") + #kbd("1")–#kbd("9")、作用域前缀、#kbd("Right") 补全以及网页引擎的 #kbd("Tab") 保持固定。
+- 界面跟随共享的 Remy'a 语言。语言页面会写入这一共享选择，因此它会应用到每一款 Remy'a 应用。
+- 俄语与乌克兰语的剪贴板上限提示会对 1 和 21 这类数量使用正确的复数形式。
+- 需要 Remy'a Core `v0.7.0`。
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub 发布说明]
+
 = v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - 计算器接受分组与自然语言日期，包括括号、月份名称、`3 days ago` 与 `in 2 weeks` 等短语，以及中文写法。当查询明确是日期运算时，同样的读法也会出现在 *全部* 中。

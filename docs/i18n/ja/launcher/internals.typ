@@ -10,6 +10,8 @@
   columns: 2,
   table.header([ページ ID], [オプション]),
   [`startup`], [起動モード: *On demand*（閉じると終了）または *Fast startup*（バックグラウンドにウィンドウを常駐）。],
+  [`shortcuts`], [Launcher の開閉、クリップボード、文字のデスクトップショートカットと、アプリ内ショートカットの上書き。],
+  [`language`], [共有のインターフェース言語。同じ選択がすべての Remy'a アプリに適用されます。],
   [`clipboard`], [履歴の有効化、ピン留めなしの最大件数（1–5000）、保持日数（1–365）。],
   [`emoji`], [直前の Hyprland ウィンドウへの `Ctrl+Enter` 貼り付け、最近使った絵文字一覧。],
   [`files-search`], [検索ルートと除外設定。],
@@ -93,7 +95,7 @@ GUI はすべてのソースが応答した時点、または Apps の準備が�
 
 = 依存関係
 
-- *必須*: Remy'a Core `v0.6.0`、`gtk-layer-shell`、`inter-font`。
+- *必須*: Remy'a Core `v0.7.0`、`gtk-layer-shell`、`inter-font`。
 - *任意*: `ripgrep`、`wl-clipboard`。
 
 = 技術スタック

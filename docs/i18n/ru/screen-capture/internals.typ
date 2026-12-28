@@ -14,6 +14,7 @@
   [`color-picker`], [Действие при выборе (`copyAndOpen`, `copyOnly`, `openOnly`), формат по умолчанию, список включённых форматов, форматирование в верхнем регистре, размер истории (0–128).],
   [`text-recognition`], [Действие (`copyAndShow`, `copyOnly`, `openOnly`), компоновка (`auto`, `lines`, `paragraph`, `code`), восстановление символов, модель (`tiny`, `small`, `medium`) и источник загрузки.],
   [`startup`], [Режим запуска (булев параметр `resident-startup`, по умолчанию `true`), определяющий, остаётся ли `top.remya.screen_capture.gui.service` прогретым в фоне.],
+  [`language`], [Общий язык интерфейса (20 языков, по умолчанию язык системы). Выбор действует для каждого приложения Remy'a через #link("/docs/core")[Remy'a Core].],
   [`material-theme`], [Общая тема Material, синхронизируемая через #link("/docs/core")[Remy'a Core].],
 )
 

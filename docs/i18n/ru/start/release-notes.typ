@@ -4,6 +4,32 @@
 
 История релизов всего набора, от самых новых к старым. У каждого приложения также есть собственный список изменений: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- Интерфейс следует общему языку Remy'a. Захват, запись и пипетка цвета работают как в v0.7.1.
+- Требуется Core `v0.7.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Примечания к релизу], #link("/docs/screen-capture")[Документация Screen Capture]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- Можно настроить сочетания рабочего стола, которые открывают Launcher, историю буфера обмена и символы, и сочетания внутри Launcher.
+- Интерфейс следует общему языку Remy'a.
+- Требуется Core `v0.7.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Примечания к релизу], #link("/docs/launcher")[Документация Launcher]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- Удерживайте плашку, чтобы редактировать панель и Быстрые настройки вместе. Перетаскивайте плашки и группы, выбирайте центральную группу и отменяйте или повторяйте эти правки.
+- Интерфейс следует общему языку Remy'a. Задачи со сроком после диапазона предстоящих остаются в разделе *Позже*.
+- Требуется Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Примечания к релизу], #link("/docs/bar")[Документация Bar]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Приложения Remy'a используют один язык интерфейса. Они следуют языку системы, пока вы не выберете другой.
+- Сочетание может срабатывать при отпускании клавиши, включая левую или правую Super саму по себе.
+- Автоматическая яркость по камере может измерять каждые 1–120 минут. Закрытая камера ставит эти показания на паузу, а тёмная комната сразу приглушает яркость.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Примечания к релизу], #link("/docs/core")[Документация Core]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

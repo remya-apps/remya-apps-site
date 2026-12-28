@@ -4,6 +4,32 @@
 
 整个套件的发布历史，按时间由新到旧排列。每款应用也都有各自的更新日志：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- 界面跟随共享的 Remy'a 语言。截图、录屏与取色器的行为与 v0.7.1 相同。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[发布说明]，#link("/docs/screen-capture")[Screen Capture 文档]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- 可以自定义打开 Launcher、剪贴板历史和字符的桌面快捷键，以及 Launcher 内部使用的快捷键。
+- 界面跟随共享的 Remy'a 语言。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[发布说明]，#link("/docs/launcher")[Launcher 文档]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- 按住胶囊即可同时编辑状态栏与快捷设置。拖动胶囊与分组、选择居中的分组，并撤销或重做这些编辑。
+- 界面跟随共享的 Remy'a 语言。到期日晚于即将到来范围的任务留在稍后分组中。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[发布说明]，#link("/docs/bar")[Bar 文档]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Remy'a 应用共享一种界面语言。在您另行选择之前，它们跟随系统语言。
+- 快捷键可以在松开按键时运行，包括单独的左或右 Super 键。
+- 摄像头自动亮度可以每 1 到 120 分钟测量一次。被遮挡的摄像头会暂停这些读数，暗室会立刻变暗。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[发布说明]，#link("/docs/core")[Core 文档]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

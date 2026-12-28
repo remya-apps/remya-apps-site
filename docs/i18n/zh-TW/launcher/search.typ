@@ -2,7 +2,7 @@
 
 #title[搜尋與啟動]
 
-Launcher 的搜尋範圍劃分為多個 *作用域（Scope）*。您可以使用 #kbd("Ctrl") 搭配數字鍵切換，或在輸入框開頭鍵入特定前綴字元，讓雙手無需離開主輸入鍵區。
+Launcher 的搜尋範圍劃分為多個 *作用域（Scope）*。您可以使用 #kbd("Ctrl") 搭配數字鍵切換，或在輸入框開頭鍵入特定前綴字元，讓雙手無需離開主輸入鍵區。本頁的按鍵組合是預設值。除了 #kbd("Alt") + #kbd("1")–#kbd("9")、前綴字元、#kbd("Right") 補全與用於網頁搜尋引擎的 #kbd("Tab") 之外，您可以在 #link("/docs/launcher/settings")[快捷鍵] 中變更它們。
 
 #table(
   columns: 3,

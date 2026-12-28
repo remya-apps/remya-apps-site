@@ -10,9 +10,13 @@ Lässt du die Quelle ungesetzt, nutzt Core einen Umgebungslichtsensor, wenn eine
 
 - *Sensor*: benötigt `iio-sensor-proxy`.
 - *Tageslicht*: nutzt die Uhr und den Ort deiner Zeitzone. Wetter, Innenbeleuchtung und dein genauer Ort sind unbekannt.
-- *Kamera*: eine kurze Messung. Frames bleiben im Speicher und werden zu einer Zahl. Die Kameraleuchte schaltet sich während der Messung ein. Wähle, wie oft: 1, 5, 15 oder 30 Minuten (standardmäßig 5).
+- *Kamera*: eine kurze Messung. Frames bleiben im Speicher und werden zu einer Zahl. Die Kameraleuchte schaltet sich während der Messung ein. Wähle, wie oft: jede ganze Zahl von Minuten von 1 bis 120 (standardmäßig 5). Die bisherigen Optionen 1, 5, 15 und 30 funktionieren weiterhin.
 
 Eine Quelle, die du gewählt hast und die später nicht mehr verfügbar ist, meldet den Fehler. Core wechselt nicht von selbst zu einer anderen Quelle.
+
+Die erste Kameramessung unter 1 Lux nutzt die Standardkurve, statt die aktuelle Helligkeit zu behalten, sodass ein dunkler Raum sofort abgedunkelt wird.
+
+Eine verdeckte Kamera stoppt geplante Messungen und lässt die Helligkeit unverändert. Die Messungen werden fortgesetzt, wenn die Pause endet (Bildschirme an, Deckel offen oder Aufwachen) oder wenn die automatische Helligkeit wieder eingeschaltet wird. Ein bereits geschlossener Datenschutzschalter wird nicht gestartet.
 
 = Manuelle Änderungen
 

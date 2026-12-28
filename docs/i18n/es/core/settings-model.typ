@@ -10,7 +10,7 @@ Core divide la configuración en tres niveles para que instalar una aplicación 
   columns: 3,
   table.header([Nivel], [Propietario], [Ruta de persistencia]),
   [Sistema], [Crates de funciones (`display`, `input`, `network`, `power`, `sound`, ...)], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Compartido], [Tema Material (`theme.toml`), formatos de hora y fecha (`formats.toml`), listas de fuentes (`typography.toml`), temas de código (`code-theme.toml`), acento del fondo (`accent.toml`), puntos finales de IA (`ai.toml`), cliente Google OAuth opcional (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Compartido], [Tema Material (`theme.toml`), formatos de hora y fecha (`formats.toml`), idioma de la interfaz (`interface.toml`), listas de fuentes (`typography.toml`), temas de código (`code-theme.toml`), acento del fondo (`accent.toml`), puntos finales de IA (`ai.toml`), cliente Google OAuth opcional (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
   [Aplicación], [Registros individuales de aplicaciones en `remya/apps/<id>.json`], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

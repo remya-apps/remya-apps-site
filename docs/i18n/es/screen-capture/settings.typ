@@ -32,6 +32,10 @@ Si el audio del sistema, el micrófono y el cursor del ratón se graban de forma
 
 Elige entre *Inicio rápido* (predeterminado) y *Bajo demanda*. Inicio rápido mantiene Screen Capture listo en segundo plano para que las superposiciones de captura se abran al instante.
 
+= Idioma
+
+El idioma de la interfaz se comparte con tus otras aplicaciones Remy'a mediante #link("/docs/core")[Remy'a Core]. Elige entre 20 idiomas o conserva el idioma del sistema. La elección se aplica a todas las aplicaciones Remy'a.
+
 = Tema
 
 El tema Material se comparte con tus otras aplicaciones Remy'a mediante #link("/docs/core")[Remy'a Core].

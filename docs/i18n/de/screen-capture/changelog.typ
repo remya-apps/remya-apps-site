@@ -2,6 +2,13 @@
 
 #title[Änderungsprotokoll]
 
+= v0.8.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Die Oberfläche folgt der gemeinsamen Sprache von Remy'a. Wähle aus 20 Sprachen oder behalte die Systemsprache. Die Einstellungsseite Sprache wendet die Wahl auf jede Remy'a-App an.
+- Aufnahme, Bildschirmaufnahme, Bearbeitung, OCR, das Lineal, die Befehlszeile und gespeicherte Einstellungen verhalten sich wie in `v0.7.1`.
+- Erfordert Remy'a Core `v0.7.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Versionshinweise auf GitHub]
+
 = v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
 
 - Aufnahme-Overlays auf mehreren Displays öffnen sich deutlich schneller.

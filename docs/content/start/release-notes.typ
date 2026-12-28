@@ -4,6 +4,32 @@
 
 Release history across the whole suite, newest first. Each app also has its own changelog: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- The interface follows the shared Remy'a language. Capture, recording and the color picker work as in v0.7.1.
+- Requires Core `v0.7.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Release notes], #link("/docs/screen-capture")[Screen Capture docs]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- Customize the desktop shortcuts that open Launcher, clipboard history and characters, and the shortcuts used inside Launcher.
+- The interface follows the shared Remy'a language.
+- Requires Core `v0.7.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Release notes], #link("/docs/launcher")[Launcher docs]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- Hold a pill to edit the bar and Quick Settings together. Drag pills and groups, choose the centered group, and undo or redo those edits.
+- The interface follows the shared Remy'a language. Tasks due after the upcoming range stay in a Later section.
+- Requires Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Release notes], #link("/docs/bar")[Bar docs]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Remy'a apps share one interface language. They follow the system language until you choose another.
+- A shortcut can run when you release the key, including the left or right Super key on its own.
+- Camera automatic brightness can measure every 1 to 120 minutes. A covered camera pauses those readings, and a dark room dims right away.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Release notes], #link("/docs/core")[Core docs]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

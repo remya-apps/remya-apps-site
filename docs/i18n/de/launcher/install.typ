@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher erfordert #link("/docs/core")[Remy'a Core] `v0.6.0`. Installiere oder aktualisiere zuerst Core und danach Launcher. Das NixOS-Modul enthält es bereits.
+Launcher erfordert #link("/docs/core")[Remy'a Core] `v0.7.0`. Installiere oder aktualisiere zuerst Core und danach Launcher. Das NixOS-Modul enthält es bereits.
 
 = Installation
 
@@ -25,7 +25,7 @@ Launcher erfordert #link("/docs/core")[Remy'a Core] `v0.6.0`. Installiere oder a
     `ripgrep`, `wl-clipboard` und die übrigen Helfer gehören zum Paket.
   ]),
   tab("Anderes Linux (Release-Archiv)", [
-    Installiere zuerst Core `v0.6.0`, lade dann `remya_launcher-0.4.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] herunter und führe aus:
+    Installiere zuerst Core `v0.7.0`, lade dann `remya_launcher-0.5.0-linux-x86_64.tar.zst` und `SHA256SUMS` von #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases] herunter und führe aus:
     #archive-install("launcher")
     Stelle sicher, dass `gtk-layer-shell` und `inter-font` auf deinem System installiert sind — sowie `ripgrep` und `wl-clipboard`, wenn du die Dateiinhalts-Suche und *Datei kopieren* nutzen möchtest.
   ]),
@@ -39,7 +39,7 @@ Launcher nutzt Hintergrund-Benutzerdienste, um deine Liste installierter Apps ak
 
 = Tastenkombinationen einrichten
 
-Füge dies zu deiner Hyprland-Konfiguration (`~/.config/hypr/hyprland.lua`) hinzu. Ein kurzes Antippen von #kbd("Super") öffnet oder schließt Launcher, und #kbd("Super") + #kbd("V") öffnet den Zwischenablageverlauf:
+Öffne *Tastenkürzel* mit `remya_launcher --settings shortcuts` und zeichne die Desktop-Tastenkürzel dort auf. Ein Tippen auf Super allein wird als Loslassen-Kürzel gespeichert. Du kannst dieselben Bindungen auch von Hand in Hyprland (`~/.config/hypr/hyprland.lua`) hinzufügen. Ein kurzes Antippen von #kbd("Super") öffnet oder schließt Launcher, und #kbd("Super") + #kbd("V") öffnet den Zwischenablageverlauf:
 
 ```lua
 local launcher = '"$HOME/.local/bin/remya_launcher"'
@@ -58,7 +58,7 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd(launcher .. " --clipboard"),
   Unter NixOS und mit den AUR-Paketen liegt Launcher auf deinem `PATH`. Ändere die erste Zeile zu `local launcher = "remya_launcher"`.
 ]
 
-Tastenkürzel zur Navigation innerhalb von Launcher findest du auf der Seite #link("/docs/launcher/search")[Suchen & Starten].
+Tastenkürzel zur Navigation innerhalb von Launcher findest du auf der Seite #link("/docs/launcher/search")[Suchen & Starten]. Diese Kombinationen sind die Standards, und du kannst sie auf derselben Seite Tastenkürzel ändern.
 
 = Aktualisierung
 

@@ -2,7 +2,7 @@
 
 #title[Search & launch]
 
-Launcher is split into *scopes*. Switch between them with #kbd("Ctrl") + a number, or start typing with a prefix character, so your hands never leave the main typing row.
+Launcher is split into *scopes*. Switch between them with #kbd("Ctrl") + a number, or start typing with a prefix character, so your hands never leave the main typing row. The key combinations on this page are the defaults. You can change them in #link("/docs/launcher/settings")[Shortcuts], except #kbd("Alt") + #kbd("1")–#kbd("9"), the prefix characters, #kbd("Right") completion and #kbd("Tab") for web engines.
 
 #table(
   columns: 3,

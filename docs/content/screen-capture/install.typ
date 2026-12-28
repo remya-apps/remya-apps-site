@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.6.0`. Install or update Core first, then Screen Capture. The NixOS module includes it.
+Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.7.0`. Install or update Core first, then Screen Capture. The NixOS module includes it.
 
 = Install
 
@@ -25,7 +25,7 @@ Screen Capture requires #link("/docs/core")[Remy'a Core] `v0.6.0`. Install or up
     The tools for screenshots, recording and video trimming come with the package.
   ]),
   tab("Other Linux (Release archive)", [
-    Install Core first, then download `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases], and run:
+    Install Core first, then download `remya_screen_capture-0.8.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub Releases], and run:
     #archive-install("screen-capture")
     Make sure your distribution provides `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font`, and `fontconfig`, plus `gpu-screen-recorder`, `ffmpeg`, `mpv`, and `libepoxy` if you use screen recording and video trimming.
   ]),
@@ -74,7 +74,7 @@ Shortcuts inside the app are listed on the #link("/docs/screen-capture/screensho
 
 = Update
 
-Before upgrading, finish any recording and close Screen Capture. If Fast startup is running, stop it with `systemctl --user stop top.remya.screen_capture.gui.service`. The installer starts the service again in an active graphical session. Install or update Core `v0.6.0` first.
+Before upgrading, finish any recording and close Screen Capture. If Fast startup is running, stop it with `systemctl --user stop top.remya.screen_capture.gui.service`. The installer starts the service again in an active graphical session. Install or update Core `v0.7.0` first.
 
 Update with your AUR helper (for example `paru -Syu`), or repeat the archive steps with a newer release.
 

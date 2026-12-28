@@ -22,7 +22,7 @@ Debug runs started with `--debug-root <repo>` read `<repo>/config/…`. A normal
 
 = NixOS
 
-The development shell, a private D-Bus smoke test, and running Core next to the apps in a Hyprland virtual machine are described in #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[NixOS debugging]. Automatic brightness can be checked with `python tests/auto_brightness_smoke.py`, which uses a fake sensor on isolated buses.
+The development shell, a private D-Bus smoke test, and running Core next to the apps in a Hyprland virtual machine are described in #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/nixos-debug.md")[NixOS debugging]. Automatic brightness can be checked with `python tests/auto_brightness_smoke.py`, which uses a fake sensor on isolated buses.
 
 = Checks
 

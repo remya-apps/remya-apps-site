@@ -24,19 +24,19 @@ Bar 儲存庫中的 `benchmark/run.py` 負責上限。取樣程式碼與其他 R
 
 `python benchmark/run.py --output result.json` 會寫出與發布時提交相同的紀錄。
 
-= v0.6.0
+= v0.7.0
 
-2026-12-22 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。這次執行通過。
+2026-12-28 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。這次執行通過。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [說明]),
-  [記憶體], [259 MiB], [375 MiB], [五分鐘閒置期間，狀態列及其子處理程序的 PSS 中位數。],
-  [CPU], [單一核心的 9.1%], [16%], [同一時間窗內 `top.remya.bar.service` 的平均 CPU。],
+  [記憶體], [233 MiB], [375 MiB], [五分鐘閒置期間，狀態列及其子處理程序的 PSS 中位數。],
+  [CPU], [單一核心的 6.4%], [16%], [同一時間窗內 `top.remya.bar.service` 的平均 CPU。],
 )
 
-常駐的狀態列在閒置時使用 259 MiB，以及單一 CPU 核心的 9.1%。
+常駐的狀態列在閒置時使用 233 MiB，以及單一 CPU 核心的 6.4%。
 
-已提交的紀錄是 #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/benchmark/results/0.6.0.json")[`benchmark/results/0.6.0.json`]。其中包含所測量套件的 SHA-256，因此這個數字會與該封存檔綁在一起。
+已提交的紀錄是 #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/benchmark/results/0.7.0.json")[`benchmark/results/0.7.0.json`]。其中包含所測量套件的 SHA-256，因此這個數字會與該封存檔綁在一起。
 
 環境設定與其他檢查在 #link("/docs/bar/development")[開發] 頁面。

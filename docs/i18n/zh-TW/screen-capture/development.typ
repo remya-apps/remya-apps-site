@@ -11,9 +11,9 @@ Screen Capture 儲存庫如何組成、建置需要什麼，以及要執行哪�
 - *`flutter_rust_bridge` 2.13.0* 公開 `capture` 與 `ocr` crate。`capture` 負責 Wayland 畫面擷取、PNG 編碼、QR 解碼與捲動拼接。`ocr` 執行離線的 PP-OCRv6。產生的橋接程式碼不手動編輯。
 - *GTK 與 `gtk-layer-shell`* 負責每台顯示器的覆蓋層、浮動工具列，以及無裝飾的編輯器與設定視窗。
 - 錄影使用 GPU Screen Recorder。影片編輯器透過 `media_kit` 使用 `libmpv` 做預覽，並使用 FFmpeg 產生縮圖與匯出。
-- *Remy'a Core* 透過 `remya_client` 與 `remya_ui` 以 `top.remya.Core1` 存取，用於共用主題、字型與 Screen Capture 的偏好設定。
+- *Remy'a Core* 透過 `remya_client` 與 `remya_ui` 以 `top.remya.Core1` 存取，用於共用主題、字型、介面語言與 Screen Capture 的偏好設定。
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = 儲存庫
 
@@ -28,7 +28,7 @@ Screen Capture 儲存庫如何組成、建置需要什麼，以及要執行哪�
 
 - FVM，Flutter SDK 釘選於 `.fvmrc`。
 - 來自 `rustup` 的 Rust。
-- 開發時需要同層、版本為 Core `v0.6.0` 的 `../remya-core` 檢出，供 `remya_client` 與 `remya_ui` 使用。發布套件不需要它。
+- 開發時需要同層、版本為 Core `v0.7.0` 的 `../remya-core` 檢出，供 `remya_client` 與 `remya_ui` 使用。發布套件不需要它。
 - 真實工作階段需要已安裝並正在執行的 Remy'a Core。
 
 #table(

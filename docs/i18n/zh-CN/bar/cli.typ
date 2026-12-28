@@ -31,6 +31,7 @@
   [`notifications`], [通知],
   [`ai-ring`], [AI 额度圆环],
   [`tasks`], [任务（Tasks）],
+  [`language`], [共享界面语言],
   [`material-theme`], [共享 Material 主题（通过 Core 同步）],
   [`account`], [Google 账号与共享个人头像],
   [`formats`], [时间与日期格式，与其他 Remy'a 应用共享],

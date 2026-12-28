@@ -6,7 +6,7 @@ Bar リポジトリの構成、ビルドに必要なもの、実行する確認�
 
 = 技術スタック
 
-- *Flutter* は FVM で 3.47.9 にピンされ、UI は Material Design 3 Expressive（`material_ui`）です。Flutter 3.50.2 は、Mesa EGL で Wayland フレームを出すときにクラッシュすることがあります。ライブの Hyprland セッションで #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] を実行するまで、ピンを上げないでください。
+- *Flutter* は FVM で 3.47.9 にピンされ、UI は Material Design 3 Expressive（`material_ui`）です。Flutter 3.50.2 は、Mesa EGL で Wayland フレームを出すときにクラッシュすることがあります。ライブの Hyprland セッションで #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] を実行するまで、ピンを上げないでください。
 - *Rust* は 2024 edition で、リポジトリ直下の Cargo ワークスペースにあり、チャンネルは `rust-toolchain.toml` に従います。
 - *`flutter_rust_bridge` 2.13.0* は、手書きの 2 つのクレートを Flutter につなぎます。`remya_bar_hyprland`（Hyprland IPC）と `remya_bar_system`（キャッシュした `/proc`、sysfs、GPU、MPRIS）です。生成されたブリッジのコードは手で編集しません。
 - *GTK と `gtk-layer-shell`* は、モニターごとのバーウィンドウ、フローティングの `BarPopup` ホスト、スタンドアロンの `--settings` ウィンドウを担います。layer-shell ライブラリは LGPL で、動的リンクのままです。

@@ -2,7 +2,7 @@
 
 #title[剪貼簿歷史記錄]
 
-按下 #kbd("Super") + #kbd("V")（見 #link("/docs/launcher/install#set-up-keyboard-bindings")[設定鍵盤快捷鍵]）、#kbd("Ctrl") + #kbd("6")，或輸入 `;` 即可瀏覽您複製過的所有內容。只要背景輔助服務處於啟用狀態（見 #link("/docs/launcher/install")[安裝]），歷史記錄就會持續在背景運作。
+按下 #kbd("Super") + #kbd("V")（見 #link("/docs/launcher/install#set-up-keyboard-bindings")[設定鍵盤快捷鍵]）、#kbd("Ctrl") + #kbd("6")，或輸入 `;` 即可瀏覽您複製過的所有內容。#kbd("Ctrl") + #kbd("6") 是預設值，可在 #link("/docs/launcher/settings")[快捷鍵] 中變更。只要背景輔助服務處於啟用狀態（見 #link("/docs/launcher/install")[安裝]），歷史記錄就會持續在背景運作。
 
 = 保存內容與上限
 

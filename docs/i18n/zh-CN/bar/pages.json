@@ -7,37 +7,37 @@
     "index": {
       "title": "概览",
       "description": "面向 Hyprland 的流畅状态栏，集成工作区、媒体控制、系统状态、天气、日历、任务、通知与快捷设置。",
-      "sourceHash": "9a5b970b6c347ba2"
+      "sourceHash": "6a06bab255ac40ed"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Bar、配置开机自启以及设置 Hyprland 快捷键绑定。",
-      "sourceHash": "adb4811872250006"
+      "sourceHash": "d9cfdf59de48c525"
     },
     "using-bar": {
       "title": "使用 Bar",
       "description": "状态栏各模块显示的内容，以及面板、快捷设置和弹出浮层的功能介绍。",
-      "sourceHash": "71ee9d6340fdbe0d"
+      "sourceHash": "6e6ad38e55b33a24"
     },
     "settings": {
       "title": "设置",
       "description": "打开设置窗口并了解每个设置页面可自定义的项目。",
-      "sourceHash": "4026db5370cfebe1"
+      "sourceHash": "475eca2217088bcd"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Bar 各版本的更新内容。",
-      "sourceHash": "89d4cf2e1d084fd1"
+      "sourceHash": "1e46d3e1a080a39c"
     },
     "benchmark": {
       "title": "性能测试",
-      "description": "发布性能测试的目的、空闲内存与 CPU 的测量方式，以及 v0.6.0 的结果。",
-      "sourceHash": "09e3082677e54a23"
+      "description": "发布性能测试的目的、空闲内存与 CPU 的测量方式，以及 v0.7.0 的结果。",
+      "sourceHash": "f2204053f9ec88e3"
     },
     "cli": {
       "title": "命令行",
       "description": "Bar 支持的命令行参数、设置页面 ID 以及 D-Bus 快捷键信号。",
-      "sourceHash": "f76d60f59500b855"
+      "sourceHash": "801ccacf249cc210"
     },
     "internals": {
       "title": "配置与内部机制",
@@ -47,7 +47,7 @@
     "development": {
       "title": "开发",
       "description": "技术栈、仓库布局、环境准备、桥接重新生成以及应运行的检查。",
-      "sourceHash": "010f8b5388376643"
+      "sourceHash": "843ea0e9e1247f26"
     }
   }
 }

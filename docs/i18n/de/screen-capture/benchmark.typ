@@ -25,21 +25,21 @@ Führe es am Netz aus, in der üblichen Hyprland-Sitzung, mit den üblichen Disp
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.7.1
+= v0.8.0
 
-Gemessen am 2026-12-26 auf einem Intel Core Ultra 7 255H mit 3 Displays. Jede Startzahl ist der Median von 10 Öffnungen. Die Grenzen für dieses Release sind 500 ms, 100 MiB und 1 % CPU.
+Gemessen am 2026-12-28 auf einem Intel Core Ultra 7 255H mit 3 Displays. Jede Startzahl ist der Median von 10 Öffnungen. Die Grenzen für dieses Release sind 500 ms, 100 MiB und 1 % CPU.
 
 #table(
   columns: 4,
   table.header([Kennzahl], [Ergebnis], [Grenze], [Bedeutung]),
-  [Bei Bedarf], [391 ms], [500 ms], [Bei jedem Öffnen ein neuer Prozess, Schnellstart aus.],
-  [Resident], [194 ms], [500 ms], [Der vorgewärmte Prozess antwortet, auf jedem Display.],
-  [Arbeitsspeicher], [65 MiB], [100 MiB], [Median der PSS der vorgewärmten App über 60 Leerlaufsekunden.],
+  [Bei Bedarf], [371 ms], [500 ms], [Bei jedem Öffnen ein neuer Prozess, Schnellstart aus.],
+  [Resident], [201 ms], [500 ms], [Der vorgewärmte Prozess antwortet, auf jedem Display.],
+  [Arbeitsspeicher], [74 MiB], [100 MiB], [Median der PSS der vorgewärmten App über 60 Leerlaufsekunden.],
   [CPU], [0,1 % eines Kerns], [1 %], [Mittlere CPU der Vorwärm-Unit in diesem Zeitfenster.],
 )
 
-Das Bereichs-Overlay öffnet mit Schnellstart in 194 ms und hält dabei im Leerlauf 65 MiB resident bei 0,1 % eines CPU-Kerns, oder in 391 ms bei Bedarf.
+Das Bereichs-Overlay öffnet mit Schnellstart in 201 ms und hält dabei im Leerlauf 74 MiB resident bei 0,1 % eines CPU-Kerns, oder in 371 ms bei Bedarf.
 
-Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.7.1/benchmark/results/0.7.1.json")[`benchmark/results/0.7.1.json`], einschließlich jeder Probe und der SHA-256 des Bundles.
+Der festgeschriebene Datensatz ist #link("https://github.com/remya-apps/remya-screen-capture/blob/v0.8.0/benchmark/results/0.8.0.json")[`benchmark/results/0.8.0.json`], einschließlich jeder Probe und der SHA-256 des Bundles.
 
 Einrichtung und die übrigen Prüfungen stehen auf der Seite #link("/docs/screen-capture/development")[Entwicklung].

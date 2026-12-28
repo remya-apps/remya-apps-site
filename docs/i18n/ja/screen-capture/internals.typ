@@ -14,6 +14,7 @@
   [`color-picker`], [取得時の動作（`copyAndOpen`、`copyOnly`、`openOnly`）、デフォルト形式、有効な形式リスト、大文字フォーマット、履歴サイズ（0–128）。],
   [`text-recognition`], [動作（`copyAndShow`、`copyOnly`、`openOnly`）、レイアウト（`auto`、`lines`、`paragraph`、`code`）、記号の復元、モデル（`tiny`、`small`、`medium`）、ダウンロード元。],
   [`startup`], [起動モード（`resident-startup` ブール値、デフォルト `true`）。`top.remya.screen_capture.gui.service` がバックグラウンドで待機し続けるかを制御します。],
+  [`language`], [共有のインターフェース言語（20 言語、既定はシステムの言語）。この選択は #link("/docs/core")[Remy'a Core] を通じてすべての Remy'a アプリに適用されます。],
   [`material-theme`], [#link("/docs/core")[Remy'a Core] を通じて同期される共有 Material テーマ。],
 )
 

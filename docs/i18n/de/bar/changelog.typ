@@ -2,6 +2,16 @@
 
 #title[Änderungsprotokoll]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- *Bearbeitungsmodus*: Halte eine beliebige Pill 250 ms gedrückt oder drücke *Kacheln bearbeiten* in den Schnelleinstellungen. Ziehe Pills zwischen Gruppen, ziehe eine ganze Gruppe, wähle, welche Gruppe zentriert bleibt, oder blende eine Pill aus. Die Schnelleinstellungen-Pill kann nicht ausgeblendet werden. Im selben Modus kannst du Schnelleinstellungen-Kacheln in der Größe ändern, neu anordnen, hinzufügen oder entfernen. #kbd("Ctrl") + #kbd("Z") macht rückgängig und #kbd("Ctrl") + #kbd("Y") stellt wieder her, solange die Schnelleinstellungen den Fokus haben. Kachelbearbeitungen bleiben ein Entwurf, bis *Fertig* oder #kbd("Escape"). Das Schließen der Seitenleiste verwirft ungespeicherte Kachelbearbeitungen.
+- *Sprache*: Die Oberfläche folgt der gemeinsamen Sprache von Core (20 Sprachen). *Einstellungen → Sprache* (`remya_bar --settings language`) gilt für jede Remy'a-App.
+- *Aufgaben*: *In Arbeit*, *Heute*, *Demnächst* und *Später*. Aufgaben, die nach dem Zeitraum für „Demnächst“ (3, 7 oder 14 Tage) fällig sind, erscheinen unter *Später*.
+- *Akku*: Energiemodi zeigen Symbole. Die Leistungsbezeichnung lautet *Perf*. Die Farbe folgt Ladestand, Energiesparmodus oder niedrigem Akku und nutzt dieselben Farbrollen wie die Wetterkarte.
+- *Tray*: Menüs bleiben kompakt und scrollen, wenn sie lang sind.
+- *KI-Kontingent*: `codexbar` wird außerhalb des Sitzungs-PATH gefunden, einschließlich Homebrew und `~/.local/bin`.
+- Erfordert Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Versionshinweise]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - *Ablage*: Füge ein Zwischenablagebild mit #kbd("Ctrl") + #kbd("V") ein. Bearbeite abgelegten Text in der Vorschau und öffne den Speicherort einer Datei. Zeilenschaltflächen warten nicht mehr auf einen Doppelklick.

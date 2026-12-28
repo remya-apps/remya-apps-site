@@ -32,6 +32,10 @@ Whether system audio, the microphone, and the mouse cursor are recorded by defau
 
 Choose between *Fast startup* (default) and *On demand*. Fast startup keeps Screen Capture ready in the background so capture overlays open immediately.
 
+= Language
+
+The interface language is shared with your other Remy'a apps through #link("/docs/core")[Remy'a Core]. Choose from 20 languages, or keep the system language. The choice applies to every Remy'a app.
+
 = Theme
 
 The Material theme is shared with your other Remy'a apps through #link("/docs/core")[Remy'a Core].

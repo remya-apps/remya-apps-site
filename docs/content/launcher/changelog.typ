@@ -2,6 +2,15 @@
 
 #title[Changelog]
 
+= v0.5.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Global shortcuts for opening Launcher, clipboard history and characters can be changed in Settings. A tap of Super on its own is recorded as a release shortcut. Launcher does not install those bindings itself.
+- Shortcuts used inside Launcher can be changed, cleared or reset. The previous combinations stay the defaults. #kbd("Alt") + #kbd("1")–#kbd("9"), scope prefixes, #kbd("Right") completion and #kbd("Tab") for web engines stay fixed.
+- The interface follows the shared Remy'a language. The Language page writes that shared choice, so it applies to every Remy'a app.
+- Russian and Ukrainian clipboard limit hints use the correct plural for counts such as 1 and 21.
+- Requires Remy'a Core `v0.7.0`.
+- #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Release notes on GitHub]
+
 = v0.4.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - Calculator accepts grouped and natural-language dates, including parentheses, month names, phrases such as `3 days ago` and `in 2 weeks`, and Chinese forms. The same readings appear in All when the query is clearly a date calculation.

@@ -4,6 +4,32 @@
 
 全系列應用程式的發布紀錄，依最新版本排列。每個應用程式也都有各自的更新日誌：#link("/docs/core/changelog")[Core]、#link("/docs/bar/changelog")[Bar]、#link("/docs/screen-capture/changelog")[Screen Capture]、#link("/docs/launcher/changelog")[Launcher]、#link("/docs/settings/changelog")[Settings]。
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- 介面遵循共用的 Remy'a 語言。擷取、錄影與取色器的行為與 v0.7.1 相同。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[版本說明]、#link("/docs/screen-capture")[Screen Capture 文件]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- 可自訂開啟 Launcher、剪貼簿歷史記錄與字元的桌面快捷鍵，以及 Launcher 內部使用的快捷鍵。
+- 介面遵循共用的 Remy'a 語言。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[版本說明]、#link("/docs/launcher")[Launcher 文件]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- 按住膠囊即可同時編輯狀態列與快速設定。拖曳膠囊與群組、選擇置中的群組，並復原或重做這些編輯。
+- 介面遵循共用的 Remy'a 語言。即將到期範圍之後到期的工作會留在 *稍後* 區塊。
+- 需要 Core `v0.7.0`。#link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[版本說明]、#link("/docs/bar")[Bar 文件]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Remy'a 應用程式共用同一套介面語言。在您選擇其他語言之前，它們會跟隨系統語言。
+- 快捷鍵可以在您放開按鍵時執行，包含單獨的左或右 Super 鍵。
+- 攝影機自動亮度可以每 1 到 120 分鐘測量一次。被遮住的攝影機會暫停這些讀數，昏暗的房間會立刻調暗。
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[版本說明]、#link("/docs/core")[Core 文件]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

@@ -31,6 +31,7 @@ Timer-, Stoppuhr- und Ablage-Befehle sprechen mit der bereits laufenden Leiste. 
   [`notifications`], [Benachrichtigungen],
   [`ai-ring`], [KI-Kontingentringe],
   [`tasks`], [Aufgaben],
+  [`language`], [Gemeinsame Oberflächensprache],
   [`material-theme`], [Gemeinsames Material-Design (über Core synchronisiert)],
   [`account`], [Google-Konto und gemeinsames Profilbild],
   [`formats`], [Zeit- und Datumsformate, geteilt mit anderen Remy'a-Apps],

@@ -12,7 +12,7 @@
     "install": {
       "title": "Instalar y actualizar",
       "description": "Instala Screen Capture y asigna teclas en Hyprland para capturas, grabación y el selector de color.",
-      "sourceHash": "b6c525fd15ae17e0"
+      "sourceHash": "a37307d82afe0854"
     },
     "screenshots": {
       "title": "Capturas y edición",
@@ -36,38 +36,38 @@
     },
     "settings": {
       "title": "Configuración",
-      "description": "Elige el comportamiento de grabación, del selector de color y del reconocimiento de texto, además del tema de la aplicación.",
-      "sourceHash": "2824d38bb0dcb4cd"
+      "description": "Elige el comportamiento de grabación, del selector de color y del reconocimiento de texto, el idioma de interfaz compartido y el tema de la aplicación.",
+      "sourceHash": "4d36b8871f0462da"
     },
     "changelog": {
       "title": "Registro de cambios",
       "description": "Qué cambió en cada lanzamiento de Screen Capture.",
-      "sourceHash": "1e46a0cc83ecc312"
+      "sourceHash": "59941d5179881e75"
     },
     "benchmark": {
       "title": "Evaluación",
-      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque de la superposición, la memoria y la CPU, y el resultado de la v0.7.1.",
-      "sourceHash": "941b781275f5d8b6"
+      "description": "Por qué existe la evaluación del lanzamiento, cómo se miden el arranque de la superposición, la memoria y la CPU, y el resultado de la v0.8.0.",
+      "sourceHash": "18d6884cdeddc5d5"
     },
     "whats-next": {
       "title": "Próximamente",
       "description": "Actualizaciones recientes y dónde consultar los próximos planes.",
-      "sourceHash": "18dc4befa797ee66"
+      "sourceHash": "bc6fd3f259d07ed2"
     },
     "cli": {
       "title": "Línea de comandos",
       "description": "Subcomandos de captura y las opciones de configuración y de segundo plano.",
-      "sourceHash": "ce8a3f6cd70e66f3"
+      "sourceHash": "3b43e15974dd777d"
     },
     "internals": {
       "title": "Configuración y detalles internos",
       "description": "Almacenamiento de preferencias, dependencias, servicio en segundo plano y pila tecnológica.",
-      "sourceHash": "182da0ec5eb893d5"
+      "sourceHash": "aad3f06f7aa16294"
     },
     "development": {
       "title": "Desarrollo",
       "description": "Pila, organización del repositorio, regeneración del puente, preparación y las comprobaciones que hay que ejecutar.",
-      "sourceHash": "b9124a1d954c75b7"
+      "sourceHash": "260be8ccf7d2eb00"
     }
   }
 }

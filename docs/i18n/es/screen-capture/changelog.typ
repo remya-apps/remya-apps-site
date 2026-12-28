@@ -2,6 +2,13 @@
 
 #title[Registro de cambios]
 
+= v0.8.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- La interfaz sigue el idioma compartido de Remy'a. Elige entre 20 idiomas o conserva el idioma del sistema. La página de configuración Idioma aplica la elección a todas las aplicaciones Remy'a.
+- La captura, la grabación, la edición, el OCR, la regla, la línea de comandos y las preferencias guardadas se comportan como en la `v0.7.1`.
+- Requiere Remy'a Core `v0.7.0`.
+- #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Notas de lanzamiento en GitHub]
+
 = v0.7.1 #release-date("2026-12-26") #badge("beta", "Beta")
 
 - Las superposiciones de captura en varias pantallas se abren mucho más rápido.

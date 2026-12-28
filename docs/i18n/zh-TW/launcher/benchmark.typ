@@ -25,21 +25,21 @@ Launcher 儲存庫中的 `benchmark/run.py` 負責上限。計時與取樣程式
 
 #raw("python benchmark/run.py", block: true, lang: "fish")
 
-= v0.4.0
+= v0.5.0
 
-2026-12-22 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。這次執行通過。每項啟動數字都是 10 次開啟的中位數。
+2026-12-28 於配備 3 台顯示器的 Intel Core Ultra 7 255H 上測量。這次執行通過。每項啟動數字都是 10 次開啟的中位數。
 
 #table(
   columns: 4,
   table.header([指標], [結果], [上限], [說明]),
-  [隨需啟動], [527 ms], [600 ms], [每次開啟都是新的處理程序，快速啟動關閉。],
-  [常駐], [182 ms], [200 ms], [由預熱處理程序回應。],
-  [記憶體], [144 MiB], [170 MiB], [預熱應用程式在 60 秒閒置期間的 PSS 中位數。],
+  [隨需啟動], [423 ms], [600 ms], [每次開啟都是新的處理程序，快速啟動關閉。],
+  [常駐], [84 ms], [200 ms], [由預熱處理程序回應。],
+  [記憶體], [150 MiB], [170 MiB], [預熱應用程式在 60 秒閒置期間的 PSS 中位數。],
   [CPU], [單一核心的 0.1%], [1%], [該時間窗內預熱單元的平均 CPU。],
 )
 
-開啟快速啟動時，Launcher 會在 182 ms 內開啟；閒置時維持 144 MiB 常駐，CPU 為單一核心的 0.1%。隨需啟動則為 527 ms。
+開啟快速啟動時，Launcher 會在 84 ms 內開啟；閒置時維持 150 MiB 常駐，CPU 為單一核心的 0.1%。隨需啟動則為 423 ms。
 
-已提交的紀錄是 #link("https://github.com/remya-apps/remya-launcher/blob/v0.4.0/benchmark/results/0.4.0.json")[`benchmark/results/0.4.0.json`]，包含每個樣本與套件的 SHA-256。
+已提交的紀錄是 #link("https://github.com/remya-apps/remya-launcher/blob/v0.5.0/benchmark/results/0.5.0.json")[`benchmark/results/0.5.0.json`]，包含每個樣本與套件的 SHA-256。
 
 環境設定與其他檢查在 #link("/docs/launcher/development")[開發] 頁面。

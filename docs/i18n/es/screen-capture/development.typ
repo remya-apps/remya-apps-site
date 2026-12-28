@@ -11,9 +11,9 @@ Cómo está organizado el repositorio de Screen Capture, qué necesitas para com
 - *`flutter_rust_bridge` 2.13.0* expone los crates `capture` y `ocr`. `capture` hace la captura de fotogramas de Wayland, la codificación PNG, la decodificación de QR y las uniones de la captura con desplazamiento. `ocr` ejecuta PP-OCRv6 sin conexión. El código generado del puente no se edita a mano.
 - *GTK y `gtk-layer-shell`* se encargan de las superposiciones de cada monitor, de las barras de herramientas flotantes y de las ventanas de editor y de configuración sin decoración.
 - La grabación usa GPU Screen Recorder. El editor de vídeo usa `libmpv` a través de `media_kit` para la vista previa, y FFmpeg para las miniaturas y la exportación.
-- A *Remy'a Core* se llega como `top.remya.Core1` a través de `remya_client` y `remya_ui`, para el tema compartido, las fuentes y las preferencias de Screen Capture.
+- A *Remy'a Core* se llega como `top.remya.Core1` a través de `remya_client` y `remya_ui`, para el tema compartido, las fuentes, el idioma de la interfaz y las preferencias de Screen Capture.
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = Repositorio
 
@@ -28,7 +28,7 @@ Cómo está organizado el repositorio de Screen Capture, qué necesitas para com
 
 - FVM, con el SDK de Flutter fijado en `.fvmrc`.
 - Rust desde `rustup`.
-- Una copia hermana `../remya-core` en Core `v0.6.0` mientras desarrollas, para `remya_client` y `remya_ui`. Un paquete de lanzamiento no la necesita.
+- Una copia hermana `../remya-core` en Core `v0.7.0` mientras desarrollas, para `remya_client` y `remya_ui`. Un paquete de lanzamiento no la necesita.
 - Remy'a Core instalado y en ejecución para una sesión real.
 
 #table(

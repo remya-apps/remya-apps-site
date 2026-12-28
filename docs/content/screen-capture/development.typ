@@ -11,9 +11,9 @@ How the Screen Capture repository is put together, what you need to build it, an
 - *`flutter_rust_bridge` 2.13.0* exposes the `capture` and `ocr` crates. `capture` does Wayland frame capture, PNG encoding, QR decoding and scrolling stitches. `ocr` runs offline PP-OCRv6. Generated bridge code is not edited by hand.
 - *GTK and `gtk-layer-shell`* own the per-monitor overlays, floating toolbars, and the undecorated editor and settings windows.
 - Recording uses GPU Screen Recorder. The video editor uses `libmpv` through `media_kit` for preview and FFmpeg for thumbnails and export.
-- *Remya Core* is reached as `top.remya.Core1` through `remya_client` and `remya_ui`, for the shared theme, fonts and Screen Capture's preferences.
+- *Remya Core* is reached as `top.remya.Core1` through `remya_client` and `remya_ui`, for the shared theme, fonts, interface language and Screen Capture's preferences.
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = Repository
 
@@ -28,7 +28,7 @@ How the Screen Capture repository is put together, what you need to build it, an
 
 - FVM, with the Flutter SDK pinned in `.fvmrc`.
 - Rust from `rustup`.
-- A sibling `../remya-core` checkout at Core `v0.6.0` while developing, for `remya_client` and `remya_ui`. A release bundle does not need it.
+- A sibling `../remya-core` checkout at Core `v0.7.0` while developing, for `remya_client` and `remya_ui`. A release bundle does not need it.
 - Remya Core installed and running for a real session.
 
 #table(

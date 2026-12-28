@@ -4,6 +4,32 @@
 
 Historial de lanzamientos de toda la suite, del más reciente al más antiguo. Cada aplicación también tiene su propio registro de cambios: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- La interfaz sigue el idioma compartido de Remy'a. La captura, la grabación y el selector de color funcionan como en la v0.7.1.
+- Requiere Core `v0.7.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Notas de lanzamiento], #link("/docs/screen-capture")[Documentación de Screen Capture]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- Personaliza los atajos de escritorio que abren Launcher, el historial del portapapeles y caracteres, y los atajos usados dentro de Launcher.
+- La interfaz sigue el idioma compartido de Remy'a.
+- Requiere Core `v0.7.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Notas de lanzamiento], #link("/docs/launcher")[Documentación de Launcher]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- Mantén pulsada una píldora para editar la barra y Configuración rápida a la vez. Arrastra píldoras y grupos, elige el grupo centrado y deshaz o rehaz esas ediciones.
+- La interfaz sigue el idioma compartido de Remy'a. Las tareas que vencen después del rango próximo permanecen en una sección Más tarde.
+- Requiere Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Notas de lanzamiento], #link("/docs/bar")[Documentación de Bar]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Las aplicaciones Remy'a comparten un idioma de interfaz. Siguen el idioma del sistema hasta que eliges otro.
+- Un atajo puede ejecutarse al soltar la tecla, incluida la tecla Super izquierda o derecha por sí sola.
+- El brillo automático con cámara puede medir cada 1 a 120 minutos. Una cámara cubierta pausa esas lecturas, y una habitación oscura se atenúa de inmediato.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Notas de lanzamiento], #link("/docs/core")[Documentación de Core]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

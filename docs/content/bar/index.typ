@@ -22,7 +22,7 @@ Remy'a Bar is a fluid status bar for Hyprland. It sits at the top or bottom of e
 - *Quick Settings sidebar*: network, Bluetooth, audio, night light, dark mode, Do Not Disturb, airplane mode, power saver, mic mute, power actions, screenshot, recording, a screen ruler, automatic brightness, and Launcher clipboard shortcuts, and an on-screen keyboard.
 - *Volume and brightness pop-ups* with draggable sliders that stay visible even over fullscreen apps.
 - *Notification history* that survives restarts, with grouped alerts, left or right popup placement, Do Not Disturb and quiet hours.
-- *Top or bottom placement*, row-by-row layout customization, and a shared Material theme across all Remy'a apps.
+- *Top or bottom placement*, on-bar layout editing, and a shared Material theme and interface language across all Remy'a apps. Hold a pill or press *Edit tiles* in Quick Settings to rearrange pills and tiles.
 
 #showcase-row(
   showcase("/showcase/bar/group-workspaces.svg", "Workspace pills showing window previews", caption: [Workspace pills preview the windows on each workspace.]),

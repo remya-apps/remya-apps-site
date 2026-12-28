@@ -14,6 +14,7 @@
   [`color-picker`], [取色後動作（`copyAndOpen`、`copyOnly`、`openOnly`）、預設格式、啟用的格式清單、大寫格式輸出、歷史記錄數量上限（0–128）。],
   [`text-recognition`], [動作（`copyAndShow`、`copyOnly`、`openOnly`）、版面（`auto`、`lines`、`paragraph`、`code`）、符號還原、模型（`tiny`、`small`、`medium`）與下載來源。],
   [`startup`], [啟動模式（`resident-startup` 布林值，預設 `true`），控制是否在背景維持 `top.remya.screen_capture.gui.service` 常駐預熱。],
+  [`language`], [共用的介面語言（20 種語言，預設為系統語言）。這項選擇會透過 #link("/docs/core")[Remy'a Core] 套用到每一款 Remy'a 應用程式。],
   [`material-theme`], [透過 #link("/docs/core")[Remy'a Core] 同步的共用 Material 主題。],
 )
 

@@ -7,22 +7,22 @@
     "index": {
       "title": "Обзор",
       "description": "Фоновый сервис, необходимый каждому приложению Remy'a: установите один раз — открывать в нём ничего не нужно.",
-      "sourceHash": "262a56c8308010bc"
+      "sourceHash": "edad9a6565ba3e9e"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Core из AUR или архива релиза перед любым другим приложением Remy'a.",
-      "sourceHash": "6e3641a78b4801f8"
+      "sourceHash": "40b01e665467f9a6"
     },
     "automatic-brightness": {
       "title": "Автоматическая яркость",
       "description": "Как Core может следовать за освещением вокруг вас, какие источники он использует и что остаётся выключенным, пока вы это не включите.",
-      "sourceHash": "4091c42f71f8e9c8"
+      "sourceHash": "32730e90152dd2e6"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Core.",
-      "sourceHash": "1692da91f347b00c"
+      "sourceHash": "46d787808e60662b"
     },
     "architecture": {
       "title": "Архитектура",
@@ -32,17 +32,17 @@
     "settings-model": {
       "title": "Модель настроек",
       "description": "Как Core разделяет настройки на уровни, когда берёт под управление системную функцию и как приложения хранят параметры.",
-      "sourceHash": "aa95897de91820bc"
+      "sourceHash": "773569c8856e00e1"
     },
     "cli": {
       "title": "Справочник CLI",
       "description": "Каждая команда remya и что она делает.",
-      "sourceHash": "cdde611ce8337106"
+      "sourceHash": "3418871b77871855"
     },
     "dbus-and-files": {
       "title": "D-Bus и файлы",
       "description": "Куда Core устанавливает файлы, какие сервисы регистрирует и какие файлы Hyprland записывает.",
-      "sourceHash": "40fa2269498c4eea"
+      "sourceHash": "e3faba884cb46cde"
     },
     "benchmark": {
       "title": "Замер",
@@ -52,7 +52,7 @@
     "development": {
       "title": "Разработка",
       "description": "Как собрать демон и CLI, оболочка NixOS и проверки, которые нужно запустить.",
-      "sourceHash": "e1b30c4c086a7bf5"
+      "sourceHash": "05f940c9516b2a66"
     }
   }
 }

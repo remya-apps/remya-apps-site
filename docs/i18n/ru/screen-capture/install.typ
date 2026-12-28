@@ -4,7 +4,7 @@
 
 #app-meta("screen-capture")
 
-Для Screen Capture требуется #link("/docs/core")[Remy'a Core] `v0.6.0`. Сначала установите или обновите Core, а затем Screen Capture. Модуль NixOS включает его.
+Для Screen Capture требуется #link("/docs/core")[Remy'a Core] `v0.7.0`. Сначала установите или обновите Core, а затем Screen Capture. Модуль NixOS включает его.
 
 = Установка
 
@@ -25,7 +25,7 @@
     Инструменты для скриншотов, записи и обрезки видео поставляются вместе с пакетом.
   ]),
   tab("Другие дистрибутивы Linux (архив релиза)", [
-    Сначала установите Core, затем скачайте `remya_screen_capture-0.7.1-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.7.1")[GitHub Releases] и выполните:
+    Сначала установите Core, затем скачайте `remya_screen_capture-0.8.0-linux-x86_64.tar.zst` и `SHA256SUMS` со страницы #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[GitHub Releases] и выполните:
     #archive-install("screen-capture")
     Убедитесь, что в вашем дистрибутиве установлены `grim`, `wl-clipboard`, `gtk-layer-shell`, `wayland`, `inter-font` и `fontconfig`, а также `gpu-screen-recorder`, `ffmpeg`, `mpv` и `libepoxy`, если вы используете запись экрана и обрезку видео.
   ]),
@@ -74,7 +74,7 @@ hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("remya_screen_capture ruler"))
 
 = Обновление
 
-Перед обновлением завершите любую запись и закройте Screen Capture. Если работает быстрый запуск, остановите его командой `systemctl --user stop top.remya.screen_capture.gui.service`. Установщик снова запускает сервис в активной графической сессии. Сначала установите или обновите Core `v0.6.0`.
+Перед обновлением завершите любую запись и закройте Screen Capture. Если работает быстрый запуск, остановите его командой `systemctl --user stop top.remya.screen_capture.gui.service`. Установщик снова запускает сервис в активной графической сессии. Сначала установите или обновите Core `v0.7.0`.
 
 Обновляйтесь через ваш помощник AUR (например, `paru -Syu`) или повторите установку из архива для нового релиза.
 

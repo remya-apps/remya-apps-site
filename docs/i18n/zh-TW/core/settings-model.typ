@@ -10,7 +10,7 @@ Core 將設定劃分為三個層級，確保安裝單一應用程式時絕不會
   columns: 3,
   table.header([層級], [擁有者], [持久化路徑]),
   [系統（System）], [功能 crate（`display`、`input`、`network`、`power`、`sound` 等）], [`$XDG_CONFIG_HOME/remya/system/`],
-  [共用（Shared）], [Material 主題（`theme.toml`）、時間與日期格式（`formats.toml`）、字型清單（`typography.toml`）、程式碼主題（`code-theme.toml`）、桌布強調色（`accent.toml`）、AI 端點（`ai.toml`）、選用 Google OAuth 用戶端（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [共用（Shared）], [Material 主題（`theme.toml`）、時間與日期格式（`formats.toml`）、介面語言（`interface.toml`）、字型清單（`typography.toml`）、程式碼主題（`code-theme.toml`）、桌布強調色（`accent.toml`）、AI 端點（`ai.toml`）、選用 Google OAuth 用戶端（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
   [應用程式（App）], [位於 `remya/apps/<id>.json` 的個別應用程式註冊檔], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

@@ -10,6 +10,14 @@
 
 選擇 *隨需啟動*（關閉視窗即結束，預設）或 *快速啟動*（透過 `top.remya.launcher.gui.service` 讓 Launcher 常駐於背景，按下快捷鍵可瞬間開啟）。
 
+= 快捷鍵
+
+變更開啟 Launcher、剪貼簿歷史記錄與字元的桌面快捷鍵，以及 Launcher 內部使用的快捷鍵。桌面快捷鍵會透過 Remy'a Core 儲存。單獨輕點 Super 是放開快捷鍵。若儲存的桌面快捷鍵已被另一個動作使用，該動作會被關閉。應用程式內的快捷鍵可以清除或重設；指派其中一個會清除同一作用域中的另一個快捷鍵。#kbd("Alt") + #kbd("1")–#kbd("9") 維持保留。
+
+= 語言
+
+選擇每一款 Remy'a 應用程式共用的介面語言，或維持系統語言。這項選擇不會變更系統地區設定。
+
 = 剪貼簿
 
 開啟或關閉剪貼簿歷史記錄、設定未釘選項目的保留數量上限（1–5000）以及保留天數（1–365）。
@@ -31,4 +39,4 @@
 - *應用程式* 與 *隱藏的應用程式*：管理哪些應用程式會出現在搜尋結果中。
 - *主題*：透過 #link("/docs/core")[Remy'a Core] 與其他 Remy'a 應用程式共用的 Material 主題。
 
-您也可以透過 `remya_launcher --settings <page>` 直接開啟指定頁面，例如 `startup`、`clipboard`、`emoji`、`files-search`、`files-history`、`files-preview`、`files-actions`、`web`、`apps`、`hidden-apps` 或 `material-theme`。
+您也可以透過 `remya_launcher --settings <page>` 直接開啟指定頁面，例如 `startup`、`shortcuts`、`language`、`clipboard`、`emoji`、`files-search`、`files-history`、`files-preview`、`files-actions`、`web`、`apps`、`hidden-apps` 或 `material-theme`。

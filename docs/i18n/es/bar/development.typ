@@ -6,7 +6,7 @@ Cómo está organizado el repositorio de Bar, qué necesitas para compilarlo y q
 
 = Pila
 
-- *Flutter* está fijado en 3.47.9 con FVM, y la interfaz es Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 puede fallar al presentar un fotograma de Wayland con Mesa EGL. No subas la versión fijada hasta haber ejecutado #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] en una sesión de Hyprland en vivo.
+- *Flutter* está fijado en 3.47.9 con FVM, y la interfaz es Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 puede fallar al presentar un fotograma de Wayland con Mesa EGL. No subas la versión fijada hasta haber ejecutado #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] en una sesión de Hyprland en vivo.
 - *Rust* es la edición 2024, en un espacio de trabajo de Cargo en la raíz del repositorio, en el canal de `rust-toolchain.toml`.
 - *`flutter_rust_bridge` 2.13.0* conecta con Flutter dos crates escritos a mano: `remya_bar_hyprland` (IPC de Hyprland) y `remya_bar_system` (`/proc`, sysfs, GPU y MPRIS en caché). El código generado del puente no se edita a mano.
 - *GTK y `gtk-layer-shell`* se encargan de las ventanas de barra de cada monitor, de los anfitriones flotantes de `BarPopup` y de la ventana independiente `--settings`. La biblioteca layer-shell es LGPL y sigue enlazada de forma dinámica.

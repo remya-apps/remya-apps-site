@@ -6,7 +6,7 @@
 
 = Стек
 
-- *Flutter* закреплён на 3.47.9 через FVM, интерфейс — Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 может аварийно завершаться при показе кадра Wayland через Mesa EGL. Не поднимайте закрепление, пока #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] не прогнан в живой сессии Hyprland.
+- *Flutter* закреплён на 3.47.9 через FVM, интерфейс — Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 может аварийно завершаться при показе кадра Wayland через Mesa EGL. Не поднимайте закрепление, пока #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] не прогнан в живой сессии Hyprland.
 - *Rust* — редакция 2024, рабочее пространство Cargo в корне репозитория, канал из `rust-toolchain.toml`.
 - *`flutter_rust_bridge` 2.13.0* связывает с Flutter два крейта, написанных вручную: `remya_bar_hyprland` (IPC Hyprland) и `remya_bar_system` (кэш `/proc`, sysfs, GPU и MPRIS). Сгенерированный код моста вручную не правят.
 - *GTK и `gtk-layer-shell`* отвечают за окна панели на каждом мониторе, плавающие хосты `BarPopup` и отдельное окно `--settings`. Библиотека layer-shell распространяется под LGPL и остаётся динамически слинкованной.

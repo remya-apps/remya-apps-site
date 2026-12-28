@@ -22,7 +22,7 @@ Core — это демон без Flutter и скомпилированная к
 
 = NixOS
 
-Оболочка разработки, дымовой тест на приватной шине D-Bus и запуск Core рядом с приложениями в виртуальной машине Hyprland описаны в документе #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[Отладка NixOS]. Автоматическую яркость можно проверить командой `python tests/auto_brightness_smoke.py`, которая использует поддельный датчик на изолированных шинах.
+Оболочка разработки, дымовой тест на приватной шине D-Bus и запуск Core рядом с приложениями в виртуальной машине Hyprland описаны в документе #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/nixos-debug.md")[Отладка NixOS]. Автоматическую яркость можно проверить командой `python tests/auto_brightness_smoke.py`, которая использует поддельный датчик на изолированных шинах.
 
 = Проверки
 

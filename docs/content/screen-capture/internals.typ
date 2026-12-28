@@ -14,6 +14,7 @@ Since `v0.2.0`, recording and color picker preferences live in Remy'a Core under
   [`color-picker`], [Pick action (`copyAndOpen`, `copyOnly`, `openOnly`), default format, enabled formats list, uppercase formatting, history size (0–128).],
   [`text-recognition`], [Action (`copyAndShow`, `copyOnly`, `openOnly`), layout (`auto`, `lines`, `paragraph`, `code`), symbol restoration, model (`tiny`, `small`, `medium`) and download source.],
   [`startup`], [Startup mode (`resident-startup` boolean, default `true`), controlling whether `top.remya.screen_capture.gui.service` stays warm in the background.],
+  [`language`], [Shared interface language (20 languages, default system language). The choice applies to every Remy'a app through #link("/docs/core")[Remy'a Core].],
   [`material-theme`], [Shared Material theme synced through #link("/docs/core")[Remy'a Core].],
 )
 

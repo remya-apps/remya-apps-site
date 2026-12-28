@@ -10,6 +10,8 @@ Für `remya_launcher --settings <page>` registrierte Seiten (auch unter *Setting
   columns: 2,
   table.header([Seiten-ID], [Optionen]),
   [`startup`], [Startmodus: *Bei Bedarf* (Beim Schließen beenden) oder *Schnellstart* (residentes Hintergrundfenster).],
+  [`shortcuts`], [Desktop-Tastenkürzel für Umschalten, Zwischenablage und Zeichen sowie Überschreibungen der Tastenkürzel innerhalb der App.],
+  [`language`], [Gemeinsame Oberflächensprache. Dieselbe Wahl gilt für jede Remy'a-App.],
   [`clipboard`], [Verlauf aktivieren, maximale nicht angeheftete Einträge (1–5000), Aufbewahrungstage (1–365).],
   [`emoji`], [`Ctrl+Enter`-Einfügen in das vorherige Hyprland-Fenster; Liste zuletzt verwendeter Emojis.],
   [`files-search`], [Such-Wurzelverzeichnisse und Ausschlüsse.],
@@ -93,7 +95,7 @@ Jede Quelle behält ihre eigenen Wahlen unter demselben Benutzer: Apps und Datei
 
 = Abhängigkeiten
 
-- *Erforderlich*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
+- *Erforderlich*: Remy'a Core `v0.7.0`, `gtk-layer-shell`, `inter-font`.
 - *Optional*: `ripgrep`, `wl-clipboard`.
 
 = Tech-Stack

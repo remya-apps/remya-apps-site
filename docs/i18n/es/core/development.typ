@@ -22,7 +22,7 @@ Las ejecuciones de depuración que se inician con `--debug-root <repo>` leen `<r
 
 = NixOS
 
-El shell de desarrollo, una prueba de humo de D-Bus privada y cómo ejecutar Core junto a las aplicaciones en una máquina virtual de Hyprland se describen en #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[depuración en NixOS]. El brillo automático se puede comprobar con `python tests/auto_brightness_smoke.py`, que usa un sensor falso en buses aislados.
+El shell de desarrollo, una prueba de humo de D-Bus privada y cómo ejecutar Core junto a las aplicaciones en una máquina virtual de Hyprland se describen en #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/nixos-debug.md")[depuración en NixOS]. El brillo automático se puede comprobar con `python tests/auto_brightness_smoke.py`, que usa un sensor falso en buses aislados.
 
 = Comprobaciones
 

@@ -7,52 +7,52 @@
     "index": {
       "title": "概览",
       "description": "了解 Launcher 的功能与当前开发阶段。",
-      "sourceHash": "b3332eefc28c9892"
+      "sourceHash": "c08b657ac778727e"
     },
     "install": {
       "title": "安装与更新",
       "description": "安装 Launcher、启用后台辅助服务并配置 Hyprland 快捷键绑定。",
-      "sourceHash": "9af3c1564682c3ec"
+      "sourceHash": "d232b179769e6d20"
     },
     "search": {
       "title": "搜索与启动",
       "description": "在一个搜索框中查找并打开应用、文件、网页与窗口。",
-      "sourceHash": "0e52563b54aa0768"
+      "sourceHash": "2e9b5c03f3e45564"
     },
     "calculator": {
       "title": "计算器",
       "description": "直接在启动器中进行数学计算、单位换算与汇率转换。",
-      "sourceHash": "40b4a0124c0a5db8"
+      "sourceHash": "89abcf169af61290"
     },
     "emoji": {
       "title": "表情与符号",
       "description": "离线搜索表情符号与特殊字符，并直接复制或粘贴。",
-      "sourceHash": "f54a0c1f56f70285"
+      "sourceHash": "295c48189fefab75"
     },
     "clipboard": {
       "title": "剪贴板历史",
       "description": "浏览、置顶并重用您复制过的所有内容。",
-      "sourceHash": "2e2832be921df319"
+      "sourceHash": "45122689b68d0e57"
     },
     "settings": {
       "title": "设置",
-      "description": "调整剪贴板、表情、文件搜索、网页与主题选项。",
-      "sourceHash": "7910d7b514a0a967"
+      "description": "调整快捷键、语言、剪贴板、表情、文件搜索、网页与主题选项。",
+      "sourceHash": "9dc1a16fe27689e4"
     },
     "changelog": {
       "title": "更新日志",
       "description": "Launcher 各版本的更新内容。",
-      "sourceHash": "564c9b6cb8209fdc"
+      "sourceHash": "00b148e82929aeb0"
     },
     "benchmark": {
       "title": "性能测试",
-      "description": "发布性能测试的目的、启动时间、内存与 CPU 的测量方式，以及 v0.4.0 的结果。",
-      "sourceHash": "036b58cda4a387aa"
+      "description": "发布性能测试的目的、启动时间、内存与 CPU 的测量方式，以及 v0.5.0 的结果。",
+      "sourceHash": "733d6ff77bfcffbe"
     },
     "whats-next": {
       "title": "后续计划",
-      "description": "v0.4.0 之后暂缓的功能与接下来的工作方向。",
-      "sourceHash": "72d75ba53441fa57"
+      "description": "v0.5.0 之后暂缓的功能与接下来的工作方向。",
+      "sourceHash": "7659fa680c41ee30"
     },
     "cli": {
       "title": "命令行",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "配置与内部机制",
       "description": "后台服务、剪贴板存储、系统依赖以及技术栈。",
-      "sourceHash": "c9e57606c22e7c05"
+      "sourceHash": "d926b2f0a5e8bdd9"
     },
     "development": {
       "title": "开发",

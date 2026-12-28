@@ -32,6 +32,10 @@
 
 可在 *快速启动（Fast startup）*（默认）与 *按需启动（On demand）* 之间切换。快速启动会让 Screen Capture 在后台保持就绪状态，使截图/取色遮罩能够瞬间打开。
 
+= 语言
+
+界面语言通过 #link("/docs/core")[Remy'a Core] 与您的其他 Remy'a 应用共享。可从 20 种语言中选择，或保持系统语言。这一选择会应用到每一款 Remy'a 应用。
+
 = 主题
 
 Material 主题通过 #link("/docs/core")[Remy'a Core] 与您的其他 Remy'a 应用共享同步。

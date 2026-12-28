@@ -2,6 +2,16 @@
 
 #title[Registro de cambios]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- *Modo de edición*: mantén cualquier píldora pulsada 250 ms, o pulsa *Editar mosaicos* en Configuración rápida. Arrastra píldoras entre grupos, arrastra un grupo entero, elige qué grupo permanece centrado u oculta una píldora. La píldora de Configuración rápida no se puede ocultar. En el mismo modo, cambia el tamaño, reordena, añade o quita mosaicos de Configuración rápida. #kbd("Ctrl") + #kbd("Z") deshace y #kbd("Ctrl") + #kbd("Y") rehace mientras Configuración rápida tiene el foco. Las ediciones de mosaicos siguen siendo un borrador hasta *Listo* o #kbd("Escape"). Cerrar la barra lateral descarta las ediciones de mosaicos no guardadas.
+- *Idioma*: la interfaz sigue el idioma compartido de Core (20 idiomas). *Configuración → Idioma* (`remya_bar --settings language`) se aplica a todas las aplicaciones Remy'a.
+- *Tareas*: *Trabajando en*, *Hoy*, *Próximas* y *Más tarde*. Las tareas que vencen después del rango próximo (3, 7 o 14 días) aparecen en *Más tarde*.
+- *Batería*: los modos de energía muestran iconos. La etiqueta de rendimiento es *Perf*. El color sigue la carga, el ahorro de energía o la batería baja, y usa los mismos roles de color que la tarjeta del clima.
+- *Bandeja*: los menús se mantienen compactos y se desplazan cuando son largos.
+- *Cuota de IA*: `codexbar` se encuentra fuera del PATH de la sesión, incluidos Homebrew y `~/.local/bin`.
+- Requiere Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Notas de lanzamiento]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - *Estante*: pega una imagen del portapapeles con #kbd("Ctrl") + #kbd("V"). Edita el texto preparado en la vista previa y abre la ubicación de un archivo. Los botones de fila ya no esperan un doble clic.

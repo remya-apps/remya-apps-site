@@ -12,7 +12,7 @@
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Screen Capture и назначьте клавиши для скриншотов, записи и пипетки цвета в Hyprland.",
-      "sourceHash": "b6c525fd15ae17e0"
+      "sourceHash": "a37307d82afe0854"
     },
     "screenshots": {
       "title": "Скриншоты и редактирование",
@@ -36,38 +36,38 @@
     },
     "settings": {
       "title": "Настройки",
-      "description": "Задайте поведение записи, пипетки цвета и распознавания текста, а также тему приложения.",
-      "sourceHash": "2824d38bb0dcb4cd"
+      "description": "Задайте поведение записи, пипетки цвета и распознавания текста, общий язык интерфейса и тему приложения.",
+      "sourceHash": "4d36b8871f0462da"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Screen Capture.",
-      "sourceHash": "1e46a0cc83ecc312"
+      "sourceHash": "59941d5179881e75"
     },
     "benchmark": {
       "title": "Замер",
-      "description": "Зачем нужен замер релиза, как измеряются запуск оверлея, память и CPU, и результат v0.7.1.",
-      "sourceHash": "941b781275f5d8b6"
+      "description": "Зачем нужен замер релиза, как измеряются запуск оверлея, память и CPU, и результат v0.8.0.",
+      "sourceHash": "18d6884cdeddc5d5"
     },
     "whats-next": {
       "title": "Что дальше",
       "description": "Недавние обновления и где следить за дальнейшими планами.",
-      "sourceHash": "18dc4befa797ee66"
+      "sourceHash": "bc6fd3f259d07ed2"
     },
     "cli": {
       "title": "Командная строка",
       "description": "Подкоманды захвата, а также флаги настроек и фонового режима.",
-      "sourceHash": "ce8a3f6cd70e66f3"
+      "sourceHash": "3b43e15974dd777d"
     },
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Хранение параметров, зависимости, фоновый сервис и стек технологий.",
-      "sourceHash": "182da0ec5eb893d5"
+      "sourceHash": "aad3f06f7aa16294"
     },
     "development": {
       "title": "Разработка",
       "description": "Стек, структура репозитория, перегенерация моста, подготовка и проверки, которые нужно запустить.",
-      "sourceHash": "b9124a1d954c75b7"
+      "sourceHash": "260be8ccf7d2eb00"
     }
   }
 }

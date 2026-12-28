@@ -2,6 +2,15 @@
 
 #title[Änderungsprotokoll]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- Remy'a-Apps teilen sich eine Oberflächensprache. Der Standard folgt der Systemsprache. Die Wahl einer Sprache ändert nicht die System-Locale. Fehlende Übersetzungen bleiben Englisch.
+- Tastenkürzel können beim Drücken einer Taste oder beim Loslassen ausgeführt werden. Links- oder Rechts-Super allein ist nur als Loslassen-Kürzel erlaubt. Bestehende Tastenkürzel ohne Loslassen-Markierung bleiben Drücken-Kürzel.
+- Kameramessungen für die automatische Helligkeit können alle ganzen Minuten von 1 bis 120 laufen. Der Standard ist 5. Die bisherigen Optionen 1, 5, 15 und 30 funktionieren weiterhin.
+- Ein dunkler Raum wird sofort abgedunkelt: Die erste Kameramessung unter 1 Lux nutzt die Standardkurve, statt die aktuelle Helligkeit zu behalten.
+- Eine verdeckte Kamera stoppt geplante Messungen und lässt die Helligkeit unverändert. Die Messungen werden fortgesetzt, wenn die Pause endet (Bildschirme an, Deckel offen oder Aufwachen) oder wenn die automatische Helligkeit wieder eingeschaltet wird. Ein bereits geschlossener Datenschutzschalter wird nicht gestartet.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Versionshinweise]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - Die automatische Helligkeit kann dem Licht auf jedem unterstützten Display folgen. Sie ist aus, bis du sie einschaltest. Core nutzt einen Umgebungslichtsensor oder eine Tageslichtschätzung und eine Kamera nur, wenn du eine auswählst.

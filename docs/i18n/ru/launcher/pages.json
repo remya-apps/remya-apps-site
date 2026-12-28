@@ -7,52 +7,52 @@
     "index": {
       "title": "Обзор",
       "description": "Что умеет Launcher и на какой стадии разработки он находится сейчас.",
-      "sourceHash": "b3332eefc28c9892"
+      "sourceHash": "c08b657ac778727e"
     },
     "install": {
       "title": "Установка и обновление",
       "description": "Установите Launcher, включите фоновые службы и настройте горячие клавиши Hyprland.",
-      "sourceHash": "9af3c1564682c3ec"
+      "sourceHash": "d232b179769e6d20"
     },
     "search": {
       "title": "Поиск и запуск",
       "description": "Находите и открывайте приложения, файлы, сайты и окна из одной строки поиска.",
-      "sourceHash": "0e52563b54aa0768"
+      "sourceHash": "2e9b5c03f3e45564"
     },
     "calculator": {
       "title": "Калькулятор",
       "description": "Вычисления, конвертация единиц измерения и валют прямо в лаунчере.",
-      "sourceHash": "40b4a0124c0a5db8"
+      "sourceHash": "89abcf169af61290"
     },
     "emoji": {
       "title": "Эмодзи и символы",
       "description": "Ищите эмодзи и символы офлайн, копируйте или сразу вставляйте их.",
-      "sourceHash": "f54a0c1f56f70285"
+      "sourceHash": "295c48189fefab75"
     },
     "clipboard": {
       "title": "История буфера обмена",
       "description": "Просматривайте, закрепляйте и повторно используйте всё, что копировали.",
-      "sourceHash": "2e2832be921df319"
+      "sourceHash": "45122689b68d0e57"
     },
     "settings": {
       "title": "Настройки",
-      "description": "Настройте параметры буфера обмена, эмодзи, поиска файлов, веба и темы.",
-      "sourceHash": "7910d7b514a0a967"
+      "description": "Настройте сочетания клавиш, язык, буфер обмена, эмодзи, поиск файлов, веб и тему.",
+      "sourceHash": "9dc1a16fe27689e4"
     },
     "changelog": {
       "title": "Список изменений",
       "description": "Что изменилось в каждом релизе Launcher.",
-      "sourceHash": "564c9b6cb8209fdc"
+      "sourceHash": "00b148e82929aeb0"
     },
     "benchmark": {
       "title": "Замер",
-      "description": "Зачем нужен замер релиза, как измеряются время запуска, память и CPU, и результат v0.4.0.",
-      "sourceHash": "036b58cda4a387aa"
+      "description": "Зачем нужен замер релиза, как измеряются время запуска, память и CPU, и результат v0.5.0.",
+      "sourceHash": "733d6ff77bfcffbe"
     },
     "whats-next": {
       "title": "Что дальше",
-      "description": "Отложенные функции и предстоящая работа после v0.4.0.",
-      "sourceHash": "72d75ba53441fa57"
+      "description": "Отложенные функции и предстоящая работа после v0.5.0.",
+      "sourceHash": "7659fa680c41ee30"
     },
     "cli": {
       "title": "Командная строка",
@@ -62,7 +62,7 @@
     "internals": {
       "title": "Конфигурация и устройство",
       "description": "Фоновые сервисы, хранение буфера обмена, зависимости и стек технологий.",
-      "sourceHash": "c9e57606c22e7c05"
+      "sourceHash": "d926b2f0a5e8bdd9"
     },
     "development": {
       "title": "Разработка",

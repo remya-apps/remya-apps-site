@@ -31,6 +31,7 @@ Los comandos de temporizador, cronómetro y estante hablan con la barra que ya e
   [`notifications`], [Notificaciones],
   [`ai-ring`], [Anillos de cuota de IA],
   [`tasks`], [Tareas],
+  [`language`], [Idioma de interfaz compartido],
   [`material-theme`], [Tema Material compartido (sincronizado a través de Core)],
   [`account`], [Cuenta de Google y foto de perfil compartida],
   [`formats`], [Formatos de hora y fecha, compartidos con otras aplicaciones Remy'a],

@@ -10,7 +10,7 @@ Core は 1 つのアプリをインストールしただけで無関係なデス
   columns: 3,
   table.header([階層], [所有者], [永続化パス]),
   [System], [機能クレート（`display`、`input`、`network`、`power`、`sound`、...）], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared], [Material テーマ（`theme.toml`）、時刻と日付の形式（`formats.toml`）、フォント一覧（`typography.toml`）、コードテーマ（`code-theme.toml`）、壁紙アクセント（`accent.toml`）、AI エンドポイント（`ai.toml`）、任意の Google OAuth クライアント（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared], [Material テーマ（`theme.toml`）、時刻と日付の形式（`formats.toml`）、インターフェース言語（`interface.toml`）、フォント一覧（`typography.toml`）、コードテーマ（`code-theme.toml`）、壁紙アクセント（`accent.toml`）、AI エンドポイント（`ai.toml`）、任意の Google OAuth クライアント（`google-oauth-client.json`）], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App], [`remya/apps/<id>.json` 内の個別アプリ登録], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

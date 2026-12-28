@@ -22,7 +22,7 @@ Core 是一个不含 Flutter 的守护进程，外加一条编译好的 Dart 命
 
 = NixOS
 
-开发 shell、一次私有的 D-Bus 冒烟测试，以及在 Hyprland 虚拟机里让 Core 与各应用一起运行，写在 #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/nixos-debug.md")[NixOS 调试] 中。可以用 `python tests/auto_brightness_smoke.py` 检查自动亮度，该脚本在隔离的总线上使用模拟传感器。
+开发 shell、一次私有的 D-Bus 冒烟测试，以及在 Hyprland 虚拟机里让 Core 与各应用一起运行，写在 #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/nixos-debug.md")[NixOS 调试] 中。可以用 `python tests/auto_brightness_smoke.py` 检查自动亮度，该脚本在隔离的总线上使用模拟传感器。
 
 = 检查
 

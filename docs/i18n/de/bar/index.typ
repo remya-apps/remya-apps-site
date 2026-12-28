@@ -22,7 +22,7 @@ Remy'a Bar ist eine flüssige Statusleiste für Hyprland. Sie sitzt oben oder un
 - *Seitenleiste für Schnelleinstellungen*: Netzwerk, Bluetooth, Audio, Nachtlicht, Dunkelmodus, Nicht stören, Flugmodus, Energiesparmodus, Mikrofonstummschaltung, Energieaktionen, Verknüpfungen für Screenshot, Aufnahme, ein Bildschirmlineal, automatische Helligkeit und die Launcher-Zwischenablage sowie eine Bildschirmtastatur.
 - *Lautstärke- und Helligkeits-Pop-ups* mit ziehbaren Reglern, die auch über Vollbild-Apps sichtbar bleiben.
 - *Benachrichtigungsverlauf*, der Neustarts überdauert, mit gruppierten Meldungen, links- oder rechtsseitiger Einblendung, Nicht stören und Ruhezeiten.
-- *Positionierung oben oder unten*, zeilenweise Layout-Anpassung und ein gemeinsames Material-Design über alle Remy'a-Apps hinweg.
+- *Positionierung oben oder unten*, Bearbeitung des Layouts auf der Leiste sowie ein gemeinsames Material-Design und eine gemeinsame Oberflächensprache über alle Remy'a-Apps hinweg. Halte eine Pill oder drücke *Kacheln bearbeiten* in den Schnelleinstellungen, um Pills und Kacheln neu anzuordnen.
 
 #showcase-row(
   showcase("/showcase/bar/group-workspaces.svg", "Arbeitsbereich-Pills mit Fenstervorschauen", caption: [Arbeitsbereich-Pills zeigen die Fenster jedes Arbeitsbereichs in der Vorschau.]),

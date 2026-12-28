@@ -19,6 +19,7 @@ Remy'a Launcher is a keyboard-first launcher for Hyprland. One search box finds 
 - *Chars (Emoji & symbols)*: the full Emoji 18.0 set in 7 languages plus symbols, searchable offline by name, including everyday and LaTeX names.
 - *Clipboard history*: everything you copy, including images, with pinning.
 - *Optional fast startup*: keep Launcher resident in the background so it opens immediately.
+- *Your language and shortcuts*: the interface follows the shared Remy'a language. Desktop and in-app shortcuts can be changed in Settings. The combinations below are the defaults.
 
 Everything is reachable from the keyboard: switch scopes with #kbd("Ctrl") + #kbd("1")–#kbd("8") or a one-character prefix. Switching scopes with those shortcuts keeps the current query.
 

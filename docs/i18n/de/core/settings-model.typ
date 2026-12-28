@@ -10,7 +10,7 @@ Core teilt die Konfiguration in drei Ebenen auf, damit die Installation einer Ap
   columns: 3,
   table.header([Ebene], [Zuständigkeit], [Speicherpfad]),
   [System], [Feature-Crates (`display`, `input`, `network`, `power`, `sound`, ...)], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared], [Material-Design (`theme.toml`), Zeit- und Datumsformate (`formats.toml`), Schriftlisten (`typography.toml`), Code-Designs (`code-theme.toml`), Hintergrundbild-Akzent (`accent.toml`), KI-Endpunkte (`ai.toml`), optionaler Google-OAuth-Client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared], [Material-Design (`theme.toml`), Zeit- und Datumsformate (`formats.toml`), Oberflächensprache (`interface.toml`), Schriftlisten (`typography.toml`), Code-Designs (`code-theme.toml`), Hintergrundbild-Akzent (`accent.toml`), KI-Endpunkte (`ai.toml`), optionaler Google-OAuth-Client (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App], [Einzelne App-Registrierungen in `remya/apps/<id>.json`], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

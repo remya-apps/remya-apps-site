@@ -10,6 +10,8 @@
   columns: 2,
   table.header([页面 ID], [选项]),
   [`startup`], [启动模式：*按需启动*（关闭即退出）或 *快速启动*（后台常驻窗口）。],
+  [`shortcuts`], [用于切换、剪贴板与字符的桌面快捷键，以及应用内快捷键覆盖。],
+  [`language`], [共享界面语言。同一选择会应用到每一款 Remy'a 应用。],
   [`clipboard`], [启用历史记录、最大未置顶条目数（1–5000）、保留天数（1–365）。],
   [`emoji`], [`Ctrl+Enter` 粘贴到上一个 Hyprland 窗口；最近使用的表情列表。],
   [`files-search`], [搜索根目录与排除目录。],
@@ -48,7 +50,7 @@
 
 = 依赖项
 
-- *必需*：Remy'a Core `v0.6.0`、`gtk-layer-shell`、`inter-font`。
+- *必需*：Remy'a Core `v0.7.0`、`gtk-layer-shell`、`inter-font`。
 - *可选*：`ripgrep`、`wl-clipboard`。
 
 = 技术栈

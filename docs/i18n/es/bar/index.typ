@@ -22,7 +22,7 @@ Remy'a Bar es una barra de estado fluida para Hyprland. Se sitúa en el borde su
 - *Barra lateral de Configuración rápida*: red, Bluetooth, audio, luz nocturna, modo oscuro, No molestar, modo avión, ahorro de energía, silenciar micrófono, acciones de energía, capturas, grabación, una regla de pantalla, brillo automático, accesos directos del portapapeles de Launcher y un teclado en pantalla.
 - *Ventanas emergentes de volumen y brillo* con deslizadores arrastrables que siguen visibles incluso sobre aplicaciones en pantalla completa.
 - *Historial de notificaciones* que se conserva entre reinicios, con alertas agrupadas, ubicación emergente a la izquierda o derecha, No molestar y horas de silencio.
-- *Ubicación superior o inferior*, personalización del diseño fila por fila y un tema Material compartido entre todas las aplicaciones Remy'a.
+- *Ubicación superior o inferior*, edición del diseño en la barra y un tema Material y un idioma de interfaz compartidos entre todas las aplicaciones Remy'a. Mantén pulsada una píldora o pulsa *Editar mosaicos* en Configuración rápida para reordenar píldoras y mosaicos.
 
 #showcase-row(
   showcase("/showcase/bar/group-workspaces.svg", "Píldoras de espacios de trabajo que muestran vistas previas de las ventanas", caption: [Las píldoras de espacios de trabajo previsualizan las ventanas de cada espacio de trabajo.]),

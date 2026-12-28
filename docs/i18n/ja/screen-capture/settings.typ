@@ -32,6 +32,10 @@ Screen Capture のアプリエントリにある *Settings* アクションか�
 
 *Fast startup*（デフォルト）と *On demand* から選択します。Fast startup では Screen Capture がバックグラウンドで待機するため、キャプチャオーバーレイが即座に開きます。
 
+= 言語
+
+インターフェース言語は #link("/docs/core")[Remy'a Core] を通じて他の Remy'a アプリと共有されます。20 言語から選ぶか、システムの言語のままにします。この選択はすべての Remy'a アプリに適用されます。
+
 = テーマ
 
 Material テーマは #link("/docs/core")[Remy'a Core] を通じて他の Remy'a アプリと共有されます。

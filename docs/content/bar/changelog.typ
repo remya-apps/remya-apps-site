@@ -2,6 +2,16 @@
 
 #title[Changelog]
 
+= v0.7.0 #release-date("2026-12-28") #badge("beta", "Beta")
+
+- *Edit mode*: hold any pill for 250 ms, or press *Edit tiles* in Quick Settings. Drag pills between groups, drag a whole group, choose which group stays centered, or hide a pill. The Quick Settings pill cannot be hidden. In the same mode, resize, rearrange, add or remove Quick Settings tiles. #kbd("Ctrl") + #kbd("Z") undoes and #kbd("Ctrl") + #kbd("Y") redoes while Quick Settings has focus. Tile edits stay a draft until *Done* or #kbd("Escape"). Closing the sidebar drops unsaved tile edits.
+- *Language*: the interface follows Core's shared language (20 languages). *Settings → Language* (`remya_bar --settings language`) applies to every Remy'a app.
+- *Tasks*: *Working on*, *Today*, *Upcoming* and *Later*. Tasks due after the upcoming range (3, 7 or 14 days) appear under *Later*.
+- *Battery*: power modes show icons. The performance label is *Perf*. Color follows charge, power saver, or low battery, using the same color roles as the weather card.
+- *Tray*: menus stay compact and scroll when long.
+- *AI quota*: `codexbar` is found outside the session PATH, including Homebrew and `~/.local/bin`.
+- Requires Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Release notes]
+
 = v0.6.0 #release-date("2026-12-22") #badge("beta", "Beta")
 
 - *Shelf*: paste a clipboard image with #kbd("Ctrl") + #kbd("V"). Edit staged text in the preview, and open a file's location. Row buttons no longer wait for a double click.

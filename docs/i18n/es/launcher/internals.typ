@@ -10,6 +10,8 @@ Páginas registradas para `remya_launcher --settings <page>` (también mostradas
   columns: 2,
   table.header([ID de página], [Opciones]),
   [`startup`], [Modo de inicio: *Bajo demanda* (salir al cerrar) o *Inicio rápido* (ventana residente en segundo plano).],
+  [`shortcuts`], [Atajos de escritorio para alternar, portapapeles y caracteres, además de sustituciones de atajos dentro de la aplicación.],
+  [`language`], [Idioma de interfaz compartido. La misma elección se aplica a todas las aplicaciones Remy'a.],
   [`clipboard`], [Activar historial, máximo de elementos sin fijar (1–5000), días de retención (1–365).],
   [`emoji`], [Pegado con `Ctrl+Enter` en la ventana anterior de Hyprland; lista de emojis recientes.],
   [`files-search`], [Raíces de búsqueda y exclusiones.],
@@ -48,7 +50,7 @@ Páginas registradas para `remya_launcher --settings <page>` (también mostradas
 
 = Dependencias
 
-- *Requeridas*: Remy'a Core `v0.6.0`, `gtk-layer-shell`, `inter-font`.
+- *Requeridas*: Remy'a Core `v0.7.0`, `gtk-layer-shell`, `inter-font`.
 - *Opcionales*: `ripgrep`, `wl-clipboard`.
 
 = Pila tecnológica

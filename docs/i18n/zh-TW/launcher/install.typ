@@ -4,7 +4,7 @@
 
 #app-meta("launcher")
 
-Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。請先安裝或更新 Core，再安裝 Launcher。NixOS 模組已內含 Core。
+Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.7.0`。請先安裝或更新 Core，再安裝 Launcher。NixOS 模組已內含 Core。
 
 = 安裝
 
@@ -25,7 +25,7 @@ Launcher 需要 #link("/docs/core")[Remy'a Core] `v0.6.0`。請先安裝或更�
     `ripgrep`、`wl-clipboard` 與其他輔助工具已隨套件提供。
   ]),
   tab("其他 Linux（發布封存檔）", [
-    請先安裝 Core `v0.6.0`，再從 #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.4.0")[GitHub Releases] 下載 `remya_launcher-0.4.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
+    請先安裝 Core `v0.7.0`，再從 #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases] 下載 `remya_launcher-0.5.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`，並執行：
     #archive-install("launcher")
     請確認系統已安裝 `gtk-layer-shell` 與 `inter-font`；若需使用檔案內容搜尋與 *複製檔案* 功能，請一併安裝 `ripgrep` 與 `wl-clipboard`。
   ]),
@@ -39,7 +39,7 @@ Launcher 透過背景使用者服務來維持已安裝應用程式清單的最�
 
 = 設定鍵盤快捷鍵
 
-將以下內容加入您的 Hyprland 設定檔（`~/.config/hypr/hyprland.lua`）。單擊 #kbd("Super") 鍵即可開啟或關閉 Launcher，按下 #kbd("Super") + #kbd("V") 則可開啟剪貼簿歷史記錄：
+以 `remya_launcher --settings shortcuts` 開啟 *快捷鍵*，並在那裡錄製桌面快捷鍵。單獨輕點 Super 會儲存為放開快捷鍵。您也可以在 Hyprland（`~/.config/hypr/hyprland.lua`）中手動加入相同的綁定。單擊 #kbd("Super") 鍵即可開啟或關閉 Launcher，按下 #kbd("Super") + #kbd("V") 則可開啟剪貼簿歷史記錄：
 
 ```lua
 local launcher = '"$HOME/.local/bin/remya_launcher"'
@@ -58,7 +58,7 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd(launcher .. " --clipboard"),
   在 NixOS 與 AUR 套件中，Launcher 已位於您的 `PATH`。請將第一行改為 `local launcher = "remya_launcher"`。
 ]
 
-Launcher 內部的操作快捷鍵請參閱 #link("/docs/launcher/search")[搜尋與啟動] 頁面。
+Launcher 內部的操作快捷鍵請參閱 #link("/docs/launcher/search")[搜尋與啟動] 頁面。這些組合鍵是預設值，您可以在同一個快捷鍵頁面變更它們。
 
 = 更新
 

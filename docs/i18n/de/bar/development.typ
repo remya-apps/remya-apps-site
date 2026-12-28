@@ -6,7 +6,7 @@ Wie das Bar-Repository aufgebaut ist, was du zum Bauen brauchst und welche Prüf
 
 = Stack
 
-- *Flutter* ist mit FVM auf 3.47.9 festgelegt, und die UI ist Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 kann beim Darstellen eines Wayland-Frames mit Mesa EGL abstürzen. Erhöhe die festgelegte Version nicht, bevor #link("https://github.com/remya-apps/remya-bar/blob/v0.6.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] auf einer laufenden Hyprland-Sitzung ausgeführt wurde.
+- *Flutter* ist mit FVM auf 3.47.9 festgelegt, und die UI ist Material Design 3 Expressive (`material_ui`). Flutter 3.50.2 kann beim Darstellen eines Wayland-Frames mit Mesa EGL abstürzen. Erhöhe die festgelegte Version nicht, bevor #link("https://github.com/remya-apps/remya-bar/blob/v0.7.0/test/bar_window_smoke.py")[`test/bar_window_smoke.py`] auf einer laufenden Hyprland-Sitzung ausgeführt wurde.
 - *Rust* ist die Edition 2024, in einem Cargo-Workspace an der Repository-Wurzel, auf dem Kanal aus `rust-toolchain.toml`.
 - *`flutter_rust_bridge` 2.13.0* verbindet zwei handgeschriebene Crates mit Flutter: `remya_bar_hyprland` (Hyprland-IPC) und `remya_bar_system` (zwischengespeichertes `/proc`, sysfs, GPU und MPRIS). Generierten Bridge-Code bearbeitest du nicht von Hand.
 - *GTK und `gtk-layer-shell`* übernehmen die Leistenfenster je Monitor, die schwebenden `BarPopup`-Hosts und das eigenständige `--settings`-Fenster. Die Layer-Shell-Bibliothek ist LGPL und bleibt dynamisch gelinkt.

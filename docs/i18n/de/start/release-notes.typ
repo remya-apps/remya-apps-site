@@ -4,6 +4,32 @@
 
 Veröffentlichungsverlauf über die gesamte Suite, neueste Versionen zuerst. Jede App hat zudem ihr eigenes Änderungsprotokoll: #link("/docs/core/changelog")[Core], #link("/docs/bar/changelog")[Bar], #link("/docs/screen-capture/changelog")[Screen Capture], #link("/docs/launcher/changelog")[Launcher], #link("/docs/settings/changelog")[Settings].
 
+= 2026-12-28
+
+== Remy'a Screen Capture v0.8.0 #badge("beta", "Beta")
+
+- Die Oberfläche folgt der gemeinsamen Sprache von Remy'a. Aufnahme, Bildschirmaufnahme und der Farbwähler funktionieren wie in v0.7.1.
+- Erfordert Core `v0.7.0`. #link("https://github.com/remya-apps/remya-screen-capture/releases/tag/v0.8.0")[Versionshinweise], #link("/docs/screen-capture")[Screen-Capture-Doku]
+
+== Remy'a Launcher v0.5.0 #badge("beta", "Beta")
+
+- Passe die Desktop-Tastenkürzel an, die Launcher, den Zwischenablageverlauf und Zeichen öffnen, sowie die Tastenkürzel innerhalb von Launcher.
+- Die Oberfläche folgt der gemeinsamen Sprache von Remy'a.
+- Erfordert Core `v0.7.0`. #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[Versionshinweise], #link("/docs/launcher")[Launcher-Doku]
+
+== Remy'a Bar v0.7.0 #badge("beta", "Beta")
+
+- Halte eine Pill, um die Leiste und die Schnelleinstellungen gemeinsam zu bearbeiten. Ziehe Pills und Gruppen, wähle die zentrierte Gruppe und mache diese Bearbeitungen rückgängig oder wiederhole sie.
+- Die Oberfläche folgt der gemeinsamen Sprache von Remy'a. Aufgaben, die nach dem Zeitraum für „Demnächst“ fällig sind, bleiben in einem Bereich Später.
+- Erfordert Core `v0.7.0`. #link("https://github.com/remya-apps/remya-bar/releases/tag/v0.7.0")[Versionshinweise], #link("/docs/bar")[Bar-Doku]
+
+== Remy'a Core v0.7.0 #badge("beta", "Beta")
+
+- Remy'a-Apps teilen sich eine Oberflächensprache. Sie folgen der Systemsprache, bis du eine andere wählst.
+- Ein Tastenkürzel kann beim Loslassen der Taste ausgeführt werden, einschließlich der linken oder rechten Super-Taste allein.
+- Die automatische Helligkeit per Kamera kann alle 1 bis 120 Minuten messen. Eine verdeckte Kamera pausiert diese Messungen, und ein dunkler Raum wird sofort abgedunkelt.
+- #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[Versionshinweise], #link("/docs/core")[Core-Doku]
+
 = 2026-12-26
 
 == Remy'a Screen Capture v0.7.1 #badge("beta", "Beta")

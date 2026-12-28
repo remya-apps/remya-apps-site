@@ -20,7 +20,7 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("その他の Linux（リリースアーカイブ）", [
-    #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[GitHub Releases] から `remya_core-0.6.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードします。ダウンロードを検証して展開し、インストーラーを実行します:
+    #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[GitHub Releases] から `remya_core-0.7.0-linux-x86_64.tar.zst` と `SHA256SUMS` をダウンロードします。ダウンロードを検証して展開し、インストーラーを実行します:
     #archive-install("core")
     オプションのシステムアップデーターもインストールする場合:
     #raw("sudo python tool/install_system_updater.py", block: true, lang: "fish")
@@ -36,5 +36,5 @@ AUR からインストールした場合は、通常どおり AUR ヘルパー�
 NixOS では、`flake.nix` のリリース URL にあるバージョンを変更して再ビルドします。複数の Remy'a アプリを使う場合は、同じ Core を共有するようまとめて更新してください。任意のシステムアップデーターは Arch Linux 専用です。
 
 #note[
-  *以前のオールインワン Settings パッケージからの移行ですか？* 既存の設定は自動的に引き継がれません。#link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] の手順に従って手動でファイルを移動してください。
+  *以前のオールインワン Settings パッケージからの移行ですか？* 既存の設定は自動的に引き継がれません。#link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/xdg-layout.md#moving-existing-configuration")[Moving existing configuration] の手順に従って手動でファイルを移動してください。
 ]

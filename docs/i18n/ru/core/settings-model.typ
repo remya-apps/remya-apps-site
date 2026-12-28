@@ -10,7 +10,7 @@ Core разделяет конфигурацию на три уровня, чт�
   columns: 3,
   table.header([Уровень], [Владелец], [Путь хранения]),
   [System], [Функциональные крейты (`display`, `input`, `network`, `power`, `sound`, ...)], [`$XDG_CONFIG_HOME/remya/system/`],
-  [Shared], [Тема Material (`theme.toml`), форматы времени и даты (`formats.toml`), списки шрифтов (`typography.toml`), темы кода (`code-theme.toml`), акцент обоев (`accent.toml`), конечные точки ИИ (`ai.toml`), опциональный клиент Google OAuth (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
+  [Shared], [Тема Material (`theme.toml`), форматы времени и даты (`formats.toml`), язык интерфейса (`interface.toml`), списки шрифтов (`typography.toml`), темы кода (`code-theme.toml`), акцент обоев (`accent.toml`), конечные точки ИИ (`ai.toml`), опциональный клиент Google OAuth (`google-oauth-client.json`)], [`$XDG_CONFIG_HOME/remya/shared/`],
   [App], [Регистрации отдельных приложений в `remya/apps/<id>.json`], [`$XDG_CONFIG_HOME/remya/<app>/settings.toml`],
 )
 

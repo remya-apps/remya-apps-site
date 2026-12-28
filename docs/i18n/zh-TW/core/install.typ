@@ -20,7 +20,7 @@
     #raw("sudo nixos-rebuild switch --flake .#my-host", block: true, lang: "fish")
   ]),
   tab("其他 Linux（發布封存檔）", [
-    從 #link("https://github.com/remya-apps/remya-core/releases/tag/v0.6.0")[GitHub Releases] 下載 `remya_core-0.6.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
+    從 #link("https://github.com/remya-apps/remya-core/releases/tag/v0.7.0")[GitHub Releases] 下載 `remya_core-0.7.0-linux-x86_64.tar.zst` 與 `SHA256SUMS`。驗證下載檔案、解壓縮並執行安裝程式：
     #archive-install("core")
     若要一併安裝選用的系統更新輔助程式：
     #raw("sudo python tool/install_system_updater.py", block: true, lang: "fish")
@@ -36,5 +36,5 @@ Core 會隨您的桌面工作階段自動啟動，無需進行其他設定。以
 在 NixOS 上，請修改 `flake.nix` 中發行版 URL 的版本並重新建置。若您同時使用多款 Remy'a 應用程式，請一併更新，讓它們共用同一個 Core。選用的系統更新輔助程式僅適用於 Arch Linux。
 
 #note[
-  *從舊版整合式 Settings 套件升級而來嗎？* 現有的設定檔不會自動遷移。請依照 #link("https://github.com/remya-apps/remya-core/blob/v0.6.0/docs/xdg-layout.md#moving-existing-configuration")[遷移現有設定] 手動搬移檔案。
+  *從舊版整合式 Settings 套件升級而來嗎？* 現有的設定檔不會自動遷移。請依照 #link("https://github.com/remya-apps/remya-core/blob/v0.7.0/docs/xdg-layout.md#moving-existing-configuration")[遷移現有設定] 手動搬移檔案。
 ]

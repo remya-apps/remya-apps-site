@@ -11,9 +11,9 @@
 - *`flutter_rust_bridge` 2.13.0* открывает крейты `capture` и `ocr`. `capture` захватывает кадры Wayland, кодирует PNG, декодирует QR и склеивает прокрутку. `ocr` запускает офлайн PP-OCRv6. Сгенерированный код моста вручную не правят.
 - *GTK и `gtk-layer-shell`* отвечают за оверлеи на каждом мониторе, плавающие панели инструментов и окна редактора и настроек без оформления.
 - Запись использует GPU Screen Recorder. Видеоредактор использует `libmpv` через `media_kit` для предпросмотра и FFmpeg для миниатюр и экспорта.
-- *Remy'a Core* доступен как `top.remya.Core1` через `remya_client` и `remya_ui`: общая тема, шрифты и параметры Screen Capture.
+- *Remy'a Core* доступен как `top.remya.Core1` через `remya_client` и `remya_ui`: общая тема, шрифты, язык интерфейса и параметры Screen Capture.
 
-#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, preferences", block: true)
+#raw("Flutter UI (overlays, editors, ruler, settings)\n        │  flutter_rust_bridge 2.13.0\nRust workspace\n  capture    Wayland frames, PNG, QR, scrolling stitches\n  ocr        offline PP-OCRv6\n        │  D-Bus top.remya.Core1\nremyad     theme, fonts, language, preferences", block: true)
 
 = Репозиторий
 
@@ -28,7 +28,7 @@
 
 - FVM с SDK Flutter, закреплённым в `.fvmrc`.
 - Rust из `rustup`.
-- Соседний checkout `../remya-core` на Core `v0.6.0` на время разработки, для `remya_client` и `remya_ui`. Релизному бандлу он не нужен.
+- Соседний checkout `../remya-core` на Core `v0.7.0` на время разработки, для `remya_client` и `remya_ui`. Релизному бандлу он не нужен.
 - Установленный и работающий Remy'a Core для настоящей сессии.
 
 #table(

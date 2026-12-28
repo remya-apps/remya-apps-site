@@ -14,6 +14,7 @@
   [`color-picker`], [取色后动作（`copyAndOpen`、`copyOnly`、`openOnly`）、默认格式、启用的格式列表、大写输出与历史记录数量上限（0–128）。],
   [`text-recognition`], [动作（`copyAndShow`、`copyOnly`、`openOnly`）、版式（`auto`、`lines`、`paragraph`、`code`）、符号还原、模型（`tiny`、`small`、`medium`）以及下载源。],
   [`startup`], [启动模式（`resident-startup` 布尔值，默认为 `true`），控制 `top.remya.screen_capture.gui.service` 是否在后台保持预热运行。],
+  [`language`], [共享界面语言（20 种语言，默认为系统语言）。这一选择通过 #link("/docs/core")[Remy'a Core] 应用到每一款 Remy'a 应用。],
   [`material-theme`], [通过 #link("/docs/core")[Remy'a Core] 同步的共享 Material 主题。],
 )
 

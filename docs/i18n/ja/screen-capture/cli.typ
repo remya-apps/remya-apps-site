@@ -15,7 +15,7 @@
   [`remya_screen_capture record`], [録画領域の設定を開くか、実行中の録画セッションを切り替えます。],
   [`remya_screen_capture color`], [カラーピッカーモードで直接起動します。],
   [`remya_screen_capture ruler`], [ポインター下の画面で距離と面積を測ります。],
-  [`remya_screen_capture --settings [page]`], [設定を開きます。任意でページを指定できます: `recording`、`color-picker`、`text-recognition`、`screenshot`、`startup`、`material-theme`。],
+  [`remya_screen_capture --settings [page]`], [設定を開きます。任意でページを指定できます: `recording`、`color-picker`、`text-recognition`、`screenshot`、`startup`、`language`、`material-theme`。],
   [`remya_screen_capture --background`], [高速起動が有効な場合に `top.remya.screen_capture.gui.service` が使用する常駐ウォームプロセスを起動します。],
 )
 
