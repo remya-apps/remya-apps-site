@@ -14,8 +14,8 @@ Launcher requires #link("/docs/core")[Remy'a Core] `v0.7.0`. Install or update C
     #raw("paru -S remya-core-bin remya-launcher-bin", block: true, lang: "fish")
     Or build from source:
     #raw("paru -S remya-core remya-launcher", block: true, lang: "fish")
-    Install the required system packages and optional helpers (`ripgrep` lets you search inside file contents; `wl-clipboard` enables the *Copy file* action):
-    #raw("sudo pacman -S gtk-layer-shell inter-font ripgrep wl-clipboard", block: true, lang: "fish")
+    The packages bring `ripgrep` for searching inside file contents and `wl-clipboard` for the *Copy file* action. Optionally add the default display font:
+    #raw("sudo pacman -S --needed inter-font", block: true, lang: "fish")
   ]),
   tab("NixOS (flake)", [
     Add the Launcher release to the inputs of your system's `flake.nix` and its module to your `modules` list. The module already includes the matching Core, so you don't add Core yourself:
@@ -25,9 +25,12 @@ Launcher requires #link("/docs/core")[Remy'a Core] `v0.7.0`. Install or update C
     `ripgrep`, `wl-clipboard` and the other helpers come with the package.
   ]),
   tab("Other Linux (Release archive)", [
-    Install Core `v0.7.0` first, then download `remya_launcher-0.5.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases], and run:
+    Install Core `v0.7.0` first. On Arch Linux, also install the packages Launcher needs (`ripgrep` lets you search inside file contents; `wl-clipboard` enables the *Copy file* action):
+    #raw("sudo pacman -S --needed gtk3 gtk-layer-shell fontconfig ripgrep wl-clipboard xdg-utils wayland libxkbcommon", block: true, lang: "fish")
+    On other distributions, install the same packages. `inter-font` is optional and provides the default display font.
+
+    Then download `remya_launcher-0.5.0-linux-x86_64.tar.zst` and `SHA256SUMS` from #link("https://github.com/remya-apps/remya-launcher/releases/tag/v0.5.0")[GitHub Releases], and run:
     #archive-install("launcher")
-    Make sure `gtk-layer-shell` and `inter-font` are installed on your system, plus `ripgrep` and `wl-clipboard` if you want file-content search and *Copy file*.
   ]),
 )
 
@@ -39,7 +42,7 @@ Launcher uses background user services to keep your installed-apps list up to da
 
 = Set up keyboard bindings
 
-Open *Shortcuts* with `remya_launcher --settings shortcuts` and record the desktop shortcuts there. A tap of Super on its own is saved as a release shortcut. You can also add the same bindings by hand in Hyprland (`~/.config/hypr/hyprland.lua`). A tap of #kbd("Super") on its own opens or closes Launcher, and #kbd("Super") + #kbd("V") opens clipboard history:
+Open *Shortcuts* with `remya_launcher --settings shortcuts` and record desktop shortcuts for Launcher, clipboard history and characters. A tap of Super on its own is saved as a release shortcut. You can also add the same bindings by hand in Hyprland (`~/.config/hypr/hyprland.lua`). A tap of #kbd("Super") on its own opens or closes Launcher, and #kbd("Super") + #kbd("V") opens clipboard history:
 
 ```lua
 local launcher = '"$HOME/.local/bin/remya_launcher"'

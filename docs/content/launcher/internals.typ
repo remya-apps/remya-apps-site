@@ -95,8 +95,8 @@ Each source keeps its own choices under the same user: Apps and Files up to 365 
 
 = Dependencies
 
-- *Required*: Remy'a Core `v0.7.0`, `gtk-layer-shell`, `inter-font`.
-- *Optional*: `ripgrep`, `wl-clipboard`.
+- *Required*: Remy'a Core `v0.7.0`, `gtk3`, `gtk-layer-shell`, `fontconfig`, `wayland`, `libxkbcommon`, `xdg-utils`, `ripgrep`, `wl-clipboard`.
+- *Optional*: `inter-font`.
 
 = Tech stack
 
