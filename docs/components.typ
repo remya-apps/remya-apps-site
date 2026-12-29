@@ -263,15 +263,21 @@
   matches.at(0)
 }
 
-#let archive-install(slug) = {
+// In HTML, #release-archive opens the tab that holds these commands, in every locale.
+#let archive-install(slug) = context {
   let archive = _find-app(slug).archiveName
   let directory = archive.trim(".tar.zst", at: end)
-  raw((
+  let commands = raw((
     "sha256sum " + archive + " | grep -Fxf - SHA256SUMS",
     "tar --zstd -xf " + archive,
     "env -C ./" + directory + " python tool/install.py",
     "cd ./" + directory,
   ).join(" &&\n"), block: true, lang: "fish")
+  if target() == "html" {
+    html.elem("div", attrs: (id: "release-archive"), commands)
+  } else {
+    commands
+  }
 }
 
 // Flake inputs and modules for the given apps. Each release ships a Nix asset named after its repository.

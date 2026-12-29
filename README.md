@@ -128,7 +128,8 @@ automatically. Use tabs for alternative instructions:
 ```
 
 The website enhances the panels as accessible tabs. All panels remain readable
-without JavaScript.
+without JavaScript. A link to an anchor inside a panel opens that panel:
+`#archive-install("bar")` adds `#release-archive` to every install page.
 
 ### Architecture and tradeoffs
 

@@ -335,6 +335,14 @@ export function DocsEnhancements({ labels }: { labels: DocsEnhancementLabels }) 
     });
 
     // The HTML is useful without JS: all panels are readable until enhanced.
+    let linked: Element | null = null;
+    try {
+      linked = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    } catch {
+      // A malformed fragment links nowhere.
+    }
+    let landing = linked && article.contains(linked) ? linked : null;
+    let collapsed = false;
     article
       .querySelectorAll<HTMLElement>(".docs-tabs")
       .forEach((group, groupIndex) => {
@@ -389,8 +397,14 @@ export function DocsEnhancements({ labels }: { labels: DocsEnhancementLabels }) 
           });
         });
         group.prepend(tabList);
-        select(0);
+        collapsed = true;
+        // A fragment inside a panel opens that panel and shows the whole tab group.
+        const linkedIndex = panes.findIndex((pane) => pane.contains(linked));
+        if (linkedIndex >= 0) landing = group;
+        select(Math.max(linkedIndex, 0));
       });
+    // Hiding panels moves the content below them, so return to the linked section.
+    if (collapsed) landing?.scrollIntoView({ behavior: "instant" });
   }, [labels]);
   return null;
 }

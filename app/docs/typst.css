@@ -1,8 +1,9 @@
 /* Typst-generated HTML and its progressive enhancements, in M3 Expressive roles. */
+/* Anchors land below the sticky 4rem site header. */
 .docs-typst-content { color: var(--md-on-surface); line-height: 1.7; }
 .docs-typst-content > h1 { margin: 0 0 1.5rem; font-size: clamp(2.25rem, 4vw, 2.8125rem); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; }
-.docs-typst-content h2 { margin: 2.5rem 0 0.75rem; font-size: 1.5rem; line-height: 2rem; font-weight: 500; scroll-margin-top: 1.5rem; }
-.docs-typst-content h3 { margin: 1.75rem 0 0.5rem; font-size: 1.375rem; line-height: 1.75rem; font-weight: 500; scroll-margin-top: 1.5rem; }
+.docs-typst-content h2 { margin: 2.5rem 0 0.75rem; font-size: 1.5rem; line-height: 2rem; font-weight: 500; scroll-margin-top: 5.5rem; }
+.docs-typst-content h3 { margin: 1.75rem 0 0.5rem; font-size: 1.375rem; line-height: 1.75rem; font-weight: 500; scroll-margin-top: 5.5rem; }
 .docs-typst-content :is(h2, h3) { border-radius: 8px; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
@@ -148,7 +149,7 @@
 .docs-callout p:last-child { margin-block-end: 0; }
 
 /* Tabs: M3 secondary tabs. */
-.docs-tabs { margin-block: 1.25rem; border-radius: 16px; overflow: hidden; background: var(--md-surface-container-low); }
+.docs-tabs { margin-block: 1.25rem; scroll-margin-top: 5.5rem; border-radius: 16px; overflow: hidden; background: var(--md-surface-container-low); }
 .docs-tabs > section { padding: 0.75rem 1rem; }
 .docs-tabs > section[hidden] { display: none; }
 .docs-tabs:not([data-enhanced]) > section::before { display: block; content: attr(data-tab-label); font-weight: 600; margin-block-end: 0.5rem; }
